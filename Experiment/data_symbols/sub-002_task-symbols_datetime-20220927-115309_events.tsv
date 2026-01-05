@@ -1,0 +1,4 @@
+trial_nr	onset	event_type	phase	response	nr_frames	stimulus_symbol_left	stimulus_symbol_right	color_right	color_left	block_nr	p_win_left	p_win_right	val_left	val_right	cue	n_trs	onset_abs	duration	gender	age
+-1	0.0006713680049870163	waiting_for_scanner	-1		0												1.2881229050108232	639.3382880400022		
+-1	639.3090620080038	pulse	-1														640.5965135450097			
+0	639.3389594080072	fix_cross_1	0		0	D	x	68,57,131	49,104,142	0.0	0.7	0.3	80.0	100.0		10.0	640.626410945013	0.015589570990414359		

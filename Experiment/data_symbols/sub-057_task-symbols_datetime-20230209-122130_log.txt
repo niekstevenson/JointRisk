@@ -1,0 +1,1330 @@
+12.0431 	WARNING 	Actual framerate: 59.32039 (1 frame = 0.01686)
+12.0629 	EXP 	Created unnamed Circle = Circle(__class__=<class 'psychopy.visual.circle.Circle'>, autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace=None, contrast=1.0, depth=0, fillColor=array([1., 1., 1.]), fillColorSpace='rgb', fillRGB=array([1., 1., 1.]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1., 1., 1.]), lineWidth=1.5, name='unnamed Circle', opacity=1.0, ori=array(0.), pos=array([0., 0.]), size=array([1., 1.]), units='deg', vertices=ndarray(...), win=Window(...))
+12.0984 	EXP 	Created unnamed Circle = Circle(__class__=<class 'psychopy.visual.circle.Circle'>, autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace=None, contrast=1.0, depth=0, fillColor='black', fillColorSpace='named', fillRGB=array([0., 0., 0.]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1., 1., 1.]), lineWidth=1.5, name='unnamed Circle', opacity=1.0, ori=array(0.), pos=array([0., 0.]), size=array([1., 1.]), units='deg', vertices=ndarray(...), win=Window(...))
+12.0999 	EXP 	Created unnamed Rect = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace=None, contrast=1.0, depth=0, fillColor=array([1., 1., 1.]), fillColorSpace='rgb', fillRGB=array([1., 1., 1.]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1., 1., 1.]), lineWidth=1.5, name='unnamed Rect', opacity=1.0, ori=array(0.), pos=array([0., 0.]), size=array([1., 1.]), units='deg', vertices=ndarray(...), win=Window(...))
+12.1014 	EXP 	Created unnamed Rect = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace=None, contrast=1.0, depth=0, fillColor=array([1., 1., 1.]), fillColorSpace='rgb', fillRGB=array([1., 1., 1.]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1., 1., 1.]), lineWidth=1.5, name='unnamed Rect', opacity=1.0, ori=array(0.), pos=array([0., 0.]), size=array([1., 1.]), units='deg', vertices=ndarray(...), win=Window(...))
+12.1029 	EXP 	Created unnamed Circle = Circle(__class__=<class 'psychopy.visual.circle.Circle'>, autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace=None, contrast=1.0, depth=0, fillColor='black', fillColorSpace='named', fillRGB=array([0., 0., 0.]), interpolate=True, lineColor='black', lineColorSpace='named', lineRGB=array([0., 0., 0.]), lineWidth=1.5, name='unnamed Circle', opacity=1.0, ori=array(0.), pos=array([0., 0.]), size=array([1., 1.]), units='deg', vertices=ndarray(...), win=Window(...))
+12.1035 	EXP 	Created unnamed Rect = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace=None, contrast=1.0, depth=0, fillColor='black', fillColorSpace='named', fillRGB=array([0., 0., 0.]), interpolate=True, lineColor='black', lineColorSpace='named', lineRGB=array([0., 0., 0.]), lineWidth=1.5, name='unnamed Rect', opacity=1.0, ori=array(0.), pos=array([0., 0.]), size=array([1., 1.]), units='deg', vertices=ndarray(...), win=Window(...))
+12.1393 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='D', units='deg', win=Window(...), wrapWidth=15.0)
+12.1413 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='D', units='deg', win=Window(...), wrapWidth=15.0)
+12.1431 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='D', units='deg', win=Window(...), wrapWidth=15.0)
+12.1448 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='D', units='deg', win=Window(...), wrapWidth=15.0)
+12.1474 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='D', units='deg', win=Window(...), wrapWidth=15.0)
+12.1491 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='D', units='deg', win=Window(...), wrapWidth=15.0)
+12.1508 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='D', units='deg', win=Window(...), wrapWidth=15.0)
+12.1525 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='D', units='deg', win=Window(...), wrapWidth=15.0)
+12.1541 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='D', units='deg', win=Window(...), wrapWidth=15.0)
+12.1559 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='D', units='deg', win=Window(...), wrapWidth=15.0)
+12.1583 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='s', units='deg', win=Window(...), wrapWidth=15.0)
+12.1599 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='s', units='deg', win=Window(...), wrapWidth=15.0)
+12.1616 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='s', units='deg', win=Window(...), wrapWidth=15.0)
+12.1633 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='s', units='deg', win=Window(...), wrapWidth=15.0)
+12.1650 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='s', units='deg', win=Window(...), wrapWidth=15.0)
+12.1667 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='s', units='deg', win=Window(...), wrapWidth=15.0)
+12.1684 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='s', units='deg', win=Window(...), wrapWidth=15.0)
+12.1701 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='s', units='deg', win=Window(...), wrapWidth=15.0)
+12.1717 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='s', units='deg', win=Window(...), wrapWidth=15.0)
+12.1735 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='s', units='deg', win=Window(...), wrapWidth=15.0)
+12.1759 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='R', units='deg', win=Window(...), wrapWidth=15.0)
+12.1776 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='R', units='deg', win=Window(...), wrapWidth=15.0)
+12.1793 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='R', units='deg', win=Window(...), wrapWidth=15.0)
+12.1809 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='R', units='deg', win=Window(...), wrapWidth=15.0)
+12.1827 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='R', units='deg', win=Window(...), wrapWidth=15.0)
+12.1844 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='R', units='deg', win=Window(...), wrapWidth=15.0)
+12.1860 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='R', units='deg', win=Window(...), wrapWidth=15.0)
+12.1877 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='R', units='deg', win=Window(...), wrapWidth=15.0)
+12.1894 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='R', units='deg', win=Window(...), wrapWidth=15.0)
+12.1911 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='R', units='deg', win=Window(...), wrapWidth=15.0)
+12.1934 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='N', units='deg', win=Window(...), wrapWidth=15.0)
+12.1951 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='N', units='deg', win=Window(...), wrapWidth=15.0)
+12.1968 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='N', units='deg', win=Window(...), wrapWidth=15.0)
+12.1985 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='N', units='deg', win=Window(...), wrapWidth=15.0)
+12.2002 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='N', units='deg', win=Window(...), wrapWidth=15.0)
+12.2020 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='N', units='deg', win=Window(...), wrapWidth=15.0)
+12.2036 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='N', units='deg', win=Window(...), wrapWidth=15.0)
+12.2053 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='N', units='deg', win=Window(...), wrapWidth=15.0)
+12.2070 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='N', units='deg', win=Window(...), wrapWidth=15.0)
+12.2086 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='N', units='deg', win=Window(...), wrapWidth=15.0)
+12.2110 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='Q', units='deg', win=Window(...), wrapWidth=15.0)
+12.2126 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='Q', units='deg', win=Window(...), wrapWidth=15.0)
+12.2143 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='Q', units='deg', win=Window(...), wrapWidth=15.0)
+12.2159 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='Q', units='deg', win=Window(...), wrapWidth=15.0)
+12.2176 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='Q', units='deg', win=Window(...), wrapWidth=15.0)
+12.2193 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='Q', units='deg', win=Window(...), wrapWidth=15.0)
+12.2209 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='Q', units='deg', win=Window(...), wrapWidth=15.0)
+12.2225 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='Q', units='deg', win=Window(...), wrapWidth=15.0)
+12.2242 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='Q', units='deg', win=Window(...), wrapWidth=15.0)
+12.2259 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='Q', units='deg', win=Window(...), wrapWidth=15.0)
+12.2283 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='m', units='deg', win=Window(...), wrapWidth=15.0)
+12.2300 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='m', units='deg', win=Window(...), wrapWidth=15.0)
+12.2316 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='m', units='deg', win=Window(...), wrapWidth=15.0)
+12.2333 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='m', units='deg', win=Window(...), wrapWidth=15.0)
+12.2350 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='m', units='deg', win=Window(...), wrapWidth=15.0)
+12.2366 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='m', units='deg', win=Window(...), wrapWidth=15.0)
+12.2383 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='m', units='deg', win=Window(...), wrapWidth=15.0)
+12.2399 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='m', units='deg', win=Window(...), wrapWidth=15.0)
+12.2416 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='m', units='deg', win=Window(...), wrapWidth=15.0)
+12.2433 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='m', units='deg', win=Window(...), wrapWidth=15.0)
+12.2456 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='x', units='deg', win=Window(...), wrapWidth=15.0)
+12.2472 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='x', units='deg', win=Window(...), wrapWidth=15.0)
+12.2489 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='x', units='deg', win=Window(...), wrapWidth=15.0)
+12.2505 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='x', units='deg', win=Window(...), wrapWidth=15.0)
+12.2526 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='x', units='deg', win=Window(...), wrapWidth=15.0)
+12.2542 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='x', units='deg', win=Window(...), wrapWidth=15.0)
+12.2559 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='x', units='deg', win=Window(...), wrapWidth=15.0)
+12.2575 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='x', units='deg', win=Window(...), wrapWidth=15.0)
+12.2591 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='x', units='deg', win=Window(...), wrapWidth=15.0)
+12.2608 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='x', units='deg', win=Window(...), wrapWidth=15.0)
+12.2633 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='f', units='deg', win=Window(...), wrapWidth=15.0)
+12.2649 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='f', units='deg', win=Window(...), wrapWidth=15.0)
+12.2666 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='f', units='deg', win=Window(...), wrapWidth=15.0)
+12.2682 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='f', units='deg', win=Window(...), wrapWidth=15.0)
+12.2699 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='f', units='deg', win=Window(...), wrapWidth=15.0)
+12.2716 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='f', units='deg', win=Window(...), wrapWidth=15.0)
+12.2732 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='f', units='deg', win=Window(...), wrapWidth=15.0)
+12.2749 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='f', units='deg', win=Window(...), wrapWidth=15.0)
+12.2765 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='f', units='deg', win=Window(...), wrapWidth=15.0)
+12.2782 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='f', units='deg', win=Window(...), wrapWidth=15.0)
+12.2805 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='T', units='deg', win=Window(...), wrapWidth=15.0)
+12.2822 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='T', units='deg', win=Window(...), wrapWidth=15.0)
+12.2839 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='T', units='deg', win=Window(...), wrapWidth=15.0)
+12.2855 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='T', units='deg', win=Window(...), wrapWidth=15.0)
+12.2872 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='T', units='deg', win=Window(...), wrapWidth=15.0)
+12.2889 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='T', units='deg', win=Window(...), wrapWidth=15.0)
+12.2905 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='T', units='deg', win=Window(...), wrapWidth=15.0)
+12.2921 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='T', units='deg', win=Window(...), wrapWidth=15.0)
+12.2938 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='T', units='deg', win=Window(...), wrapWidth=15.0)
+12.2956 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='T', units='deg', win=Window(...), wrapWidth=15.0)
+12.2979 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='t', units='deg', win=Window(...), wrapWidth=15.0)
+12.2995 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='t', units='deg', win=Window(...), wrapWidth=15.0)
+12.3012 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='t', units='deg', win=Window(...), wrapWidth=15.0)
+12.3028 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='t', units='deg', win=Window(...), wrapWidth=15.0)
+12.3045 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='t', units='deg', win=Window(...), wrapWidth=15.0)
+12.3062 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='t', units='deg', win=Window(...), wrapWidth=15.0)
+12.3078 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='t', units='deg', win=Window(...), wrapWidth=15.0)
+12.3095 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='t', units='deg', win=Window(...), wrapWidth=15.0)
+12.3111 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='t', units='deg', win=Window(...), wrapWidth=15.0)
+12.3128 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='t', units='deg', win=Window(...), wrapWidth=15.0)
+12.3151 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='j', units='deg', win=Window(...), wrapWidth=15.0)
+12.3168 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='j', units='deg', win=Window(...), wrapWidth=15.0)
+12.3184 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='j', units='deg', win=Window(...), wrapWidth=15.0)
+12.3201 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='j', units='deg', win=Window(...), wrapWidth=15.0)
+12.3218 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='j', units='deg', win=Window(...), wrapWidth=15.0)
+12.3234 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='j', units='deg', win=Window(...), wrapWidth=15.0)
+12.3251 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='j', units='deg', win=Window(...), wrapWidth=15.0)
+12.3267 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='j', units='deg', win=Window(...), wrapWidth=15.0)
+12.3283 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='j', units='deg', win=Window(...), wrapWidth=15.0)
+12.3300 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='j', units='deg', win=Window(...), wrapWidth=15.0)
+12.3429 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='C', units='deg', win=Window(...), wrapWidth=15.0)
+12.3448 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='C', units='deg', win=Window(...), wrapWidth=15.0)
+12.3465 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='C', units='deg', win=Window(...), wrapWidth=15.0)
+12.3482 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='C', units='deg', win=Window(...), wrapWidth=15.0)
+12.3499 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([-4.,  0.]), rgb=array([1., 1., 1.]), text='C', units='deg', win=Window(...), wrapWidth=15.0)
+12.3515 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='C', units='deg', win=Window(...), wrapWidth=15.0)
+12.3532 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='C', units='deg', win=Window(...), wrapWidth=15.0)
+12.3549 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='C', units='deg', win=Window(...), wrapWidth=15.0)
+12.3566 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='C', units='deg', win=Window(...), wrapWidth=15.0)
+12.3583 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Agathodaimon', fontFiles=['./lib/AGATHODA.TTF'], height=3, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([4., 0.]), rgb=array([1., 1., 1.]), text='C', units='deg', win=Window(...), wrapWidth=15.0)
+12.3590 	EXP 	Created unnamed Rect = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace=None, contrast=1.0, depth=0, fillColor=None, fillColorSpace='rgb', fillRGB=None, interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1., 1., 1.]), lineWidth=10, name='unnamed Rect', opacity=1.0, ori=array(0.), pos=array([-4.,  0.]), size=array([1., 1.]), units='deg', vertices=ndarray(...), win=Window(...))
+12.3596 	EXP 	Created unnamed Rect = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace=None, contrast=1.0, depth=0, fillColor=None, fillColorSpace='rgb', fillRGB=None, interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1., 1., 1.]), lineWidth=10, name='unnamed Rect', opacity=1.0, ori=array(0.), pos=array([4., 0.]), size=array([1., 1.]), units='deg', vertices=ndarray(...), win=Window(...))
+12.3665 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([255., 255., 255.]), text='Reward: 0', units='deg', win=Window(...), wrapWidth=15.0)
+12.3696 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([255., 255., 255.]), text='Reward: +100', units='deg', win=Window(...), wrapWidth=15.0)
+12.3721 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([255., 255., 255.]), text='Reward: +80', units='deg', win=Window(...), wrapWidth=15.0)
+12.3744 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([255., 255., 255.]), text='Reward: +60', units='deg', win=Window(...), wrapWidth=15.0)
+12.3768 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([255., 255., 255.]), text='Reward: +40', units='deg', win=Window(...), wrapWidth=15.0)
+12.3792 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([255., 255., 255.]), text='Reward: +20', units='deg', win=Window(...), wrapWidth=15.0)
+12.3822 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([255., 255., 255.]), text='No choice made', units='deg', win=Window(...), wrapWidth=15.0)
+12.3846 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([255., 255., 255.]), text='Reward: +50', units='deg', win=Window(...), wrapWidth=15.0)
+12.3867 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([ 0., -2.]), rgb=array([255., 255., 255.]), text='Reward: 0', units='deg', win=Window(...), wrapWidth=15.0)
+12.3891 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([ 0., -2.]), rgb=array([255., 255., 255.]), text='Reward: +100', units='deg', win=Window(...), wrapWidth=15.0)
+12.3913 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([ 0., -2.]), rgb=array([255., 255., 255.]), text='Reward: +80', units='deg', win=Window(...), wrapWidth=15.0)
+12.3935 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([ 0., -2.]), rgb=array([255., 255., 255.]), text='Reward: +60', units='deg', win=Window(...), wrapWidth=15.0)
+12.3958 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([ 0., -2.]), rgb=array([255., 255., 255.]), text='Reward: +40', units='deg', win=Window(...), wrapWidth=15.0)
+12.3980 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([ 0., -2.]), rgb=array([255., 255., 255.]), text='Reward: +20', units='deg', win=Window(...), wrapWidth=15.0)
+12.4002 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([ 0., -2.]), rgb=array([255., 255., 255.]), text='Reward: 0', units='deg', win=Window(...), wrapWidth=15.0)
+12.4024 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([ 0., -2.]), rgb=array([255., 255., 255.]), text='Reward: +50', units='deg', win=Window(...), wrapWidth=15.0)
+12.4056 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([255., 255., 255.]), text='Too slow!', units='deg', win=Window(...), wrapWidth=15.0)
+12.4084 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color='white', colorSpace='named', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([255., 255., 255.]), text='Too fast!', units='deg', win=Window(...), wrapWidth=15.0)
+12.4103 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([1., 1., 1.]), text='SPD', units='deg', win=Window(...), wrapWidth=15.0)
+12.4121 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([1., 1., 1.]), text='ACC', units='deg', win=Window(...), wrapWidth=15.0)
+12.4195 	EXP 	Created scanner_wait_screen = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='Helvetica Neue', fontFiles=[], height=1, italic=True, languageStyle='LTR', name='scanner_wait_screen', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([1., 1., 1.]), text='Waiting for scanner...', units='deg', win=Window(...), wrapWidth=15.0)
+12.4334 	EXP 	window1: recordFrameIntervals = True
+12.4392 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1.0, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([1., 1., 1.]), text='Waiting for scanner', units='deg', win=Window(...), wrapWidth=15.0)
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('53', '183', '121')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('33', '145', '140')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('49', '104', '142')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('144', '215', '67')
+12.4459 	EXP 	unnamed TextStim: colorSpace = 'rgb255'
+12.4459 	EXP 	unnamed TextStim: color = ('68', '57', '131')
+58.5895 	DATA 	Keypress: s
+58.5950 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1.0, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([1., 1., 1.]), text='Waiting for scanner', units='deg', win=Window(...), wrapWidth=15.0)
+58.6011 	WARNING 	t of last frame was 46155.16ms (=1/0)
+59.9679 	DATA 	Keypress: s
+59.9729 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1.0, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([1., 1., 1.]), text='Waiting for scanner', units='deg', win=Window(...), wrapWidth=15.0)
+59.9793 	WARNING 	t of last frame was 1378.23ms (=1/0)
+61.3440 	DATA 	Keypress: s
+61.3493 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=1.0, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([1., 1., 1.]), text='Waiting for scanner', units='deg', win=Window(...), wrapWidth=15.0)
+61.3558 	WARNING 	t of last frame was 1376.42ms (=1/0)
+62.7281 	DATA 	Keypress: s
+62.7563 	WARNING 	t of last frame was 1400.59ms (=1/0)
+64.1099 	DATA 	Keypress: s
+64.1351 	WARNING 	Multiple dropped frames have occurred - I'll stop bothering you about them!
+65.4933 	DATA 	Keypress: s
+66.8701 	DATA 	Keypress: s
+68.2534 	DATA 	Keypress: s
+69.6367 	DATA 	Keypress: s
+71.0101 	DATA 	Keypress: s
+71.7151 	DATA 	Keypress: r
+72.4099 	DATA 	Keypress: s
+73.7701 	DATA 	Keypress: s
+75.1536 	DATA 	Keypress: s
+76.5369 	DATA 	Keypress: s
+77.9101 	DATA 	Keypress: s
+78.3610 	DATA 	Keypress: b
+79.2951 	DATA 	Keypress: s
+80.6702 	DATA 	Keypress: s
+82.0535 	DATA 	Keypress: s
+83.4266 	DATA 	Keypress: s
+84.8100 	DATA 	Keypress: s
+86.1869 	DATA 	Keypress: s
+86.6424 	DATA 	Keypress: b
+87.5826 	DATA 	Keypress: s
+88.9535 	DATA 	Keypress: s
+90.3370 	DATA 	Keypress: s
+91.7203 	DATA 	Keypress: s
+93.0932 	DATA 	Keypress: s
+94.4702 	DATA 	Keypress: s
+95.5257 	DATA 	Keypress: r
+95.8626 	DATA 	Keypress: s
+97.2267 	DATA 	Keypress: s
+98.6101 	DATA 	Keypress: s
+99.9868 	DATA 	Keypress: s
+101.3702 	DATA 	Keypress: s
+102.7537 	DATA 	Keypress: s
+103.1432 	DATA 	Keypress: r
+104.1454 	DATA 	Keypress: s
+105.5097 	DATA 	Keypress: s
+106.8933 	DATA 	Keypress: s
+108.2766 	DATA 	Keypress: s
+109.6536 	DATA 	Keypress: s
+111.0371 	DATA 	Keypress: s
+111.2437 	DATA 	Keypress: r
+112.4253 	DATA 	Keypress: s
+113.7867 	DATA 	Keypress: s
+115.1703 	DATA 	Keypress: s
+116.5536 	DATA 	Keypress: s
+117.9370 	DATA 	Keypress: s
+119.3103 	DATA 	Keypress: s
+120.2629 	DATA 	Keypress: b
+120.6970 	DATA 	Keypress: s
+122.0705 	DATA 	Keypress: s
+123.4536 	DATA 	Keypress: s
+124.8268 	DATA 	Keypress: s
+126.2102 	DATA 	Keypress: s
+127.5935 	DATA 	Keypress: s
+128.9705 	DATA 	Keypress: s
+129.4430 	DATA 	Keypress: b
+130.3590 	DATA 	Keypress: s
+131.7372 	DATA 	Keypress: s
+133.1205 	DATA 	Keypress: s
+134.4934 	DATA 	Keypress: s
+135.8706 	DATA 	Keypress: s
+137.0316 	DATA 	Keypress: r
+137.2628 	DATA 	Keypress: s
+138.6269 	DATA 	Keypress: s
+140.0104 	DATA 	Keypress: s
+141.3871 	DATA 	Keypress: s
+142.7704 	DATA 	Keypress: s
+144.1538 	DATA 	Keypress: s
+145.2587 	DATA 	Keypress: b
+145.5458 	DATA 	Keypress: s
+146.9204 	DATA 	Keypress: s
+148.2934 	DATA 	Keypress: s
+149.6768 	DATA 	Keypress: s
+151.0539 	DATA 	Keypress: s
+152.4373 	DATA 	Keypress: s
+152.6958 	DATA 	Keypress: r
+153.8157 	DATA 	Keypress: s
+155.1871 	DATA 	Keypress: s
+156.5705 	DATA 	Keypress: s
+157.9539 	DATA 	Keypress: s
+159.3370 	DATA 	Keypress: s
+160.7102 	DATA 	Keypress: s
+162.0936 	DATA 	Keypress: s
+163.4705 	DATA 	Keypress: s
+164.8539 	DATA 	Keypress: s
+166.2372 	DATA 	Keypress: s
+167.6105 	DATA 	Keypress: s
+168.9938 	DATA 	Keypress: s
+170.3707 	DATA 	Keypress: s
+170.5872 	DATA 	Keypress: b
+171.7593 	DATA 	Keypress: s
+173.1374 	DATA 	Keypress: s
+174.5207 	DATA 	Keypress: s
+175.8936 	DATA 	Keypress: s
+177.1120 	DATA 	Keypress: r
+177.2788 	DATA 	Keypress: s
+178.6540 	DATA 	Keypress: s
+180.0271 	DATA 	Keypress: s
+181.4106 	DATA 	Keypress: s
+182.7872 	DATA 	Keypress: s
+184.1706 	DATA 	Keypress: s
+185.5540 	DATA 	Keypress: s
+186.9376 	DATA 	Keypress: s
+187.5760 	DATA 	Keypress: b
+188.3268 	DATA 	Keypress: s
+189.6937 	DATA 	Keypress: s
+191.0770 	DATA 	Keypress: s
+192.4540 	DATA 	Keypress: s
+193.8375 	DATA 	Keypress: s
+194.8631 	DATA 	Keypress: b
+195.2173 	DATA 	Keypress: s
+196.5872 	DATA 	Keypress: s
+197.9707 	DATA 	Keypress: s
+199.3541 	DATA 	Keypress: s
+200.7375 	DATA 	Keypress: s
+202.1111 	DATA 	Keypress: s
+202.1268 	DATA 	Keypress: b
+203.4940 	DATA 	Keypress: s
+204.8771 	DATA 	Keypress: s
+206.2541 	DATA 	Keypress: s
+207.6375 	DATA 	Keypress: s
+209.0108 	DATA 	Keypress: s
+210.3942 	DATA 	Keypress: s
+211.7709 	DATA 	Keypress: s
+211.9323 	DATA 	Keypress: r
+213.1594 	DATA 	Keypress: s
+214.5375 	DATA 	Keypress: s
+215.9105 	DATA 	Keypress: s
+217.2939 	DATA 	Keypress: s
+218.6262 	DATA 	Keypress: r
+218.6706 	DATA 	Keypress: s
+220.0543 	DATA 	Keypress: s
+221.4269 	DATA 	Keypress: s
+222.8108 	DATA 	Keypress: s
+224.1939 	DATA 	Keypress: s
+225.5709 	DATA 	Keypress: s
+226.9543 	DATA 	Keypress: s
+227.2972 	DATA 	Keypress: b
+228.3449 	DATA 	Keypress: s
+229.7209 	DATA 	Keypress: s
+231.0939 	DATA 	Keypress: s
+232.4773 	DATA 	Keypress: s
+233.8543 	DATA 	Keypress: s
+235.2377 	DATA 	Keypress: s
+236.3107 	DATA 	Keypress: r
+236.6176 	DATA 	Keypress: s
+237.9877 	DATA 	Keypress: s
+239.3709 	DATA 	Keypress: s
+240.7543 	DATA 	Keypress: s
+242.1376 	DATA 	Keypress: s
+243.5211 	DATA 	Keypress: s
+244.8939 	DATA 	Keypress: s
+246.2775 	DATA 	Keypress: s
+247.6544 	DATA 	Keypress: s
+249.0376 	DATA 	Keypress: s
+250.4109 	DATA 	Keypress: s
+251.7943 	DATA 	Keypress: s
+253.1711 	DATA 	Keypress: s
+253.3941 	DATA 	Keypress: b
+254.5636 	DATA 	Keypress: s
+255.9377 	DATA 	Keypress: s
+257.3109 	DATA 	Keypress: s
+258.6941 	DATA 	Keypress: s
+260.0712 	DATA 	Keypress: s
+260.1607 	DATA 	Keypress: b
+261.4601 	DATA 	Keypress: s
+262.8275 	DATA 	Keypress: s
+264.2108 	DATA 	Keypress: s
+265.5943 	DATA 	Keypress: s
+266.9711 	DATA 	Keypress: s
+268.3545 	DATA 	Keypress: s
+269.5964 	DATA 	Keypress: b
+269.7444 	DATA 	Keypress: s
+271.1209 	DATA 	Keypress: s
+272.4942 	DATA 	Keypress: s
+273.8777 	DATA 	Keypress: s
+275.2544 	DATA 	Keypress: s
+276.6279 	DATA 	Keypress: s
+277.2805 	DATA 	Keypress: b
+278.0160 	DATA 	Keypress: s
+279.3878 	DATA 	Keypress: s
+280.7711 	DATA 	Keypress: s
+282.1545 	DATA 	Keypress: s
+283.5377 	DATA 	Keypress: s
+284.9214 	DATA 	Keypress: s
+285.6122 	DATA 	Keypress: r
+286.2955 	DATA 	Keypress: s
+287.6776 	DATA 	Keypress: s
+289.0546 	DATA 	Keypress: s
+290.4379 	DATA 	Keypress: s
+291.8110 	DATA 	Keypress: s
+293.1946 	DATA 	Keypress: s
+293.3493 	DATA 	Keypress: b
+294.5757 	DATA 	Keypress: s
+295.9552 	DATA 	Keypress: s
+297.3320 	DATA 	Keypress: s
+298.7156 	DATA 	Keypress: s
+300.0988 	DATA 	Keypress: s
+301.4714 	DATA 	Keypress: s
+302.8546 	DATA 	Keypress: s
+302.8905 	DATA 	Keypress: b
+304.2377 	DATA 	Keypress: s
+305.6111 	DATA 	Keypress: s
+306.9946 	DATA 	Keypress: s
+308.3713 	DATA 	Keypress: s
+309.7547 	DATA 	Keypress: s
+311.1380 	DATA 	Keypress: s
+311.4444 	DATA 	Keypress: b
+312.5285 	DATA 	Keypress: s
+313.8943 	DATA 	Keypress: s
+315.2778 	DATA 	Keypress: s
+316.6547 	DATA 	Keypress: s
+318.0281 	DATA 	Keypress: s
+318.7135 	DATA 	Keypress: r
+319.4159 	DATA 	Keypress: s
+320.7880 	DATA 	Keypress: s
+322.1713 	DATA 	Keypress: s
+323.5546 	DATA 	Keypress: s
+324.9380 	DATA 	Keypress: s
+326.3216 	DATA 	Keypress: s
+327.5145 	DATA 	Keypress: b
+327.6954 	DATA 	Keypress: s
+329.0779 	DATA 	Keypress: s
+330.4548 	DATA 	Keypress: s
+331.8381 	DATA 	Keypress: s
+333.2114 	DATA 	Keypress: s
+334.5947 	DATA 	Keypress: s
+334.6626 	DATA 	Keypress: b
+335.9807 	DATA 	Keypress: s
+337.3549 	DATA 	Keypress: s
+338.7381 	DATA 	Keypress: s
+340.1113 	DATA 	Keypress: s
+341.4945 	DATA 	Keypress: s
+342.8780 	DATA 	Keypress: s
+344.1435 	DATA 	Keypress: b
+344.2643 	DATA 	Keypress: s
+345.6383 	DATA 	Keypress: s
+347.0112 	DATA 	Keypress: s
+348.3947 	DATA 	Keypress: s
+349.7714 	DATA 	Keypress: s
+351.1548 	DATA 	Keypress: s
+352.5382 	DATA 	Keypress: s
+353.9215 	DATA 	Keypress: s
+355.2948 	DATA 	Keypress: s
+356.6778 	DATA 	Keypress: s
+358.0548 	DATA 	Keypress: s
+359.4282 	DATA 	Keypress: s
+360.3636 	DATA 	Keypress: r
+360.8180 	DATA 	Keypress: s
+362.1941 	DATA 	Keypress: s
+363.5714 	DATA 	Keypress: s
+364.9549 	DATA 	Keypress: s
+366.3382 	DATA 	Keypress: s
+367.7218 	DATA 	Keypress: s
+367.8945 	DATA 	Keypress: b
+369.0957 	DATA 	Keypress: s
+370.4779 	DATA 	Keypress: s
+371.8549 	DATA 	Keypress: s
+373.2384 	DATA 	Keypress: s
+374.6114 	DATA 	Keypress: s
+375.9950 	DATA 	Keypress: s
+377.2610 	DATA 	Keypress: b
+377.3792 	DATA 	Keypress: s
+378.7548 	DATA 	Keypress: s
+380.1383 	DATA 	Keypress: s
+381.5217 	DATA 	Keypress: s
+382.8947 	DATA 	Keypress: s
+384.2782 	DATA 	Keypress: s
+385.1961 	DATA 	Keypress: r
+385.6605 	DATA 	Keypress: s
+387.0382 	DATA 	Keypress: s
+388.4115 	DATA 	Keypress: s
+389.7949 	DATA 	Keypress: s
+391.1716 	DATA 	Keypress: s
+392.5551 	DATA 	Keypress: s
+393.5144 	DATA 	Keypress: b
+393.9463 	DATA 	Keypress: s
+395.3217 	DATA 	Keypress: s
+396.6948 	DATA 	Keypress: s
+398.0781 	DATA 	Keypress: s
+399.4553 	DATA 	Keypress: s
+400.8384 	DATA 	Keypress: s
+401.6110 	DATA 	Keypress: b
+402.2178 	DATA 	Keypress: s
+403.5950 	DATA 	Keypress: s
+404.9718 	DATA 	Keypress: s
+406.3550 	DATA 	Keypress: s
+407.7384 	DATA 	Keypress: s
+409.1218 	DATA 	Keypress: s
+410.4952 	DATA 	Keypress: s
+410.6668 	DATA 	Keypress: r
+411.8796 	DATA 	Keypress: s
+413.2552 	DATA 	Keypress: s
+414.6385 	DATA 	Keypress: s
+416.0117 	DATA 	Keypress: s
+417.3953 	DATA 	Keypress: s
+417.4133 	DATA 	Keypress: r
+418.7719 	DATA 	Keypress: s
+420.1551 	DATA 	Keypress: s
+421.5385 	DATA 	Keypress: s
+422.9219 	DATA 	Keypress: s
+424.2950 	DATA 	Keypress: s
+425.6785 	DATA 	Keypress: s
+426.1004 	DATA 	Keypress: r
+427.0604 	DATA 	Keypress: s
+428.4386 	DATA 	Keypress: s
+429.8117 	DATA 	Keypress: s
+431.1951 	DATA 	Keypress: s
+432.5716 	DATA 	Keypress: s
+433.9553 	DATA 	Keypress: s
+434.4116 	DATA 	Keypress: b
+435.3458 	DATA 	Keypress: s
+436.7220 	DATA 	Keypress: s
+438.0951 	DATA 	Keypress: s
+439.4783 	DATA 	Keypress: s
+440.8553 	DATA 	Keypress: s
+442.2387 	DATA 	Keypress: s
+442.5806 	DATA 	Keypress: b
+443.6183 	DATA 	Keypress: s
+444.9953 	DATA 	Keypress: s
+446.3719 	DATA 	Keypress: s
+447.7554 	DATA 	Keypress: s
+449.1387 	DATA 	Keypress: s
+450.5220 	DATA 	Keypress: s
+451.8952 	DATA 	Keypress: s
+453.2784 	DATA 	Keypress: s
+454.6554 	DATA 	Keypress: s
+456.0387 	DATA 	Keypress: s
+457.4119 	DATA 	Keypress: s
+458.7957 	DATA 	Keypress: s
+460.1776 	DATA 	Keypress: s
+461.5553 	DATA 	Keypress: s
+462.9389 	DATA 	Keypress: s
+464.3220 	DATA 	Keypress: s
+465.6952 	DATA 	Keypress: s
+467.0285 	DATA 	Keypress: r
+467.0780 	DATA 	Keypress: s
+468.4556 	DATA 	Keypress: s
+469.8388 	DATA 	Keypress: s
+471.2119 	DATA 	Keypress: s
+472.5953 	DATA 	Keypress: s
+473.9722 	DATA 	Keypress: s
+475.3554 	DATA 	Keypress: s
+476.7451 	DATA 	Keypress: s
+476.7451 	DATA 	Keypress: b
+478.1223 	DATA 	Keypress: s
+479.5057 	DATA 	Keypress: s
+480.8785 	DATA 	Keypress: s
+482.2555 	DATA 	Keypress: s
+483.6390 	DATA 	Keypress: s
+484.2627 	DATA 	Keypress: b
+485.0165 	DATA 	Keypress: s
+486.3955 	DATA 	Keypress: s
+487.7722 	DATA 	Keypress: s
+489.1556 	DATA 	Keypress: s
+490.5388 	DATA 	Keypress: s
+491.9223 	DATA 	Keypress: s
+493.2956 	DATA 	Keypress: s
+493.8966 	DATA 	Keypress: r
+494.6822 	DATA 	Keypress: s
+496.0556 	DATA 	Keypress: s
+497.4389 	DATA 	Keypress: s
+498.8223 	DATA 	Keypress: s
+500.1957 	DATA 	Keypress: s
+501.5722 	DATA 	Keypress: s
+501.6956 	DATA 	Keypress: b
+502.9637 	DATA 	Keypress: s
+504.3389 	DATA 	Keypress: s
+505.7223 	DATA 	Keypress: s
+507.0953 	DATA 	Keypress: s
+508.4787 	DATA 	Keypress: s
+509.8557 	DATA 	Keypress: s
+511.2390 	DATA 	Keypress: s
+512.6122 	DATA 	Keypress: s
+513.9956 	DATA 	Keypress: s
+515.3723 	DATA 	Keypress: s
+516.7557 	DATA 	Keypress: s
+518.1390 	DATA 	Keypress: s
+518.5796 	DATA 	Keypress: r
+519.5296 	DATA 	Keypress: s
+520.9057 	DATA 	Keypress: s
+522.2788 	DATA 	Keypress: s
+523.6557 	DATA 	Keypress: s
+525.0392 	DATA 	Keypress: s
+526.3957 	DATA 	Keypress: r
+526.4156 	DATA 	Keypress: s
+527.7956 	DATA 	Keypress: s
+529.1723 	DATA 	Keypress: s
+530.5557 	DATA 	Keypress: s
+531.9391 	DATA 	Keypress: s
+533.3225 	DATA 	Keypress: s
+533.3986 	DATA 	Keypress: r
+534.6959 	DATA 	Keypress: s
+536.0789 	DATA 	Keypress: s
+537.4621 	DATA 	Keypress: s
+538.8391 	DATA 	Keypress: s
+540.2224 	DATA 	Keypress: s
+541.5958 	DATA 	Keypress: s
+542.9725 	DATA 	Keypress: s
+543.5617 	DATA 	Keypress: b
+544.3649 	DATA 	Keypress: s
+545.7391 	DATA 	Keypress: s
+547.1225 	DATA 	Keypress: s
+548.4957 	DATA 	Keypress: s
+549.7946 	DATA 	Keypress: r
+549.8788 	DATA 	Keypress: s
+551.2560 	DATA 	Keypress: s
+552.6393 	DATA 	Keypress: s
+554.0121 	DATA 	Keypress: s
+555.3957 	DATA 	Keypress: s
+556.7789 	DATA 	Keypress: s
+558.1559 	DATA 	Keypress: s
+559.0808 	DATA 	Keypress: r
+559.5443 	DATA 	Keypress: s
+560.9227 	DATA 	Keypress: s
+562.2957 	DATA 	Keypress: s
+563.6789 	DATA 	Keypress: s
+565.0559 	DATA 	Keypress: s
+566.4394 	DATA 	Keypress: s
+567.6617 	DATA 	Keypress: b
+567.8155 	DATA 	Keypress: s
+569.1960 	DATA 	Keypress: s
+570.5726 	DATA 	Keypress: s
+571.9559 	DATA 	Keypress: s
+573.3393 	DATA 	Keypress: s
+574.5500 	DATA 	Keypress: b
+574.7277 	DATA 	Keypress: s
+576.1001 	DATA 	Keypress: s
+577.4792 	DATA 	Keypress: s
+578.8625 	DATA 	Keypress: s
+580.2394 	DATA 	Keypress: s
+581.6227 	DATA 	Keypress: s
+582.7966 	DATA 	Keypress: r
+583.0024 	DATA 	Keypress: s
+584.3728 	DATA 	Keypress: s
+585.7559 	DATA 	Keypress: s
+587.1394 	DATA 	Keypress: s
+588.5227 	DATA 	Keypress: s
+589.8959 	DATA 	Keypress: s
+591.1149 	DATA 	Keypress: b
+591.2793 	DATA 	Keypress: s
+592.6561 	DATA 	Keypress: s
+594.0395 	DATA 	Keypress: s
+595.4227 	DATA 	Keypress: s
+596.7959 	DATA 	Keypress: s
+598.1793 	DATA 	Keypress: s
+599.5560 	DATA 	Keypress: s
+599.6121 	DATA 	Keypress: r
+600.9395 	DATA 	Keypress: s
+602.3229 	DATA 	Keypress: s
+603.6959 	DATA 	Keypress: s
+605.0791 	DATA 	Keypress: s
+606.4562 	DATA 	Keypress: s
+607.8395 	DATA 	Keypress: s
+609.2126 	DATA 	Keypress: s
+610.5960 	DATA 	Keypress: s
+611.9728 	DATA 	Keypress: s
+613.3561 	DATA 	Keypress: s
+614.7394 	DATA 	Keypress: s
+616.1229 	DATA 	Keypress: s
+616.7782 	DATA 	Keypress: r
+617.5137 	DATA 	Keypress: s
+618.8794 	DATA 	Keypress: s
+620.2627 	DATA 	Keypress: s
+621.6396 	DATA 	Keypress: s
+623.0229 	DATA 	Keypress: s
+624.3962 	DATA 	Keypress: s
+624.9970 	DATA 	Keypress: r
+625.7810 	DATA 	Keypress: s
+627.1563 	DATA 	Keypress: s
+628.5395 	DATA 	Keypress: s
+629.9229 	DATA 	Keypress: s
+631.2960 	DATA 	Keypress: s
+632.6796 	DATA 	Keypress: s
+633.8848 	DATA 	Keypress: b
+634.0637 	DATA 	Keypress: s
+635.4398 	DATA 	Keypress: s
+636.8229 	DATA 	Keypress: s
+638.1960 	DATA 	Keypress: s
+639.5795 	DATA 	Keypress: s
+640.9564 	DATA 	Keypress: s
+641.4491 	DATA 	Keypress: r
+642.3520 	DATA 	Keypress: s
+643.7230 	DATA 	Keypress: s
+645.0960 	DATA 	Keypress: s
+646.4795 	DATA 	Keypress: s
+647.8564 	DATA 	Keypress: s
+649.2398 	DATA 	Keypress: s
+649.7970 	DATA 	Keypress: b
+650.6238 	DATA 	Keypress: s
+652.0004 	DATA 	Keypress: s
+653.3839 	DATA 	Keypress: s
+654.7568 	DATA 	Keypress: s
+656.1401 	DATA 	Keypress: s
+657.5231 	DATA 	Keypress: s
+657.9991 	DATA 	Keypress: b
+658.9141 	DATA 	Keypress: s
+660.2796 	DATA 	Keypress: s
+661.6628 	DATA 	Keypress: s
+663.0397 	DATA 	Keypress: s
+664.4127 	DATA 	Keypress: s
+665.7963 	DATA 	Keypress: s
+666.0612 	DATA 	Keypress: r
+667.1811 	DATA 	Keypress: s
+668.5562 	DATA 	Keypress: s
+669.9398 	DATA 	Keypress: s
+671.3229 	DATA 	Keypress: s
+672.7064 	DATA 	Keypress: s
+674.0798 	DATA 	Keypress: s
+674.2143 	DATA 	Keypress: b
+675.4637 	DATA 	Keypress: s
+676.8399 	DATA 	Keypress: s
+678.2232 	DATA 	Keypress: s
+679.5961 	DATA 	Keypress: s
+680.9797 	DATA 	Keypress: s
+682.3564 	DATA 	Keypress: s
+683.3818 	DATA 	Keypress: b
+683.7521 	DATA 	Keypress: s
+685.1232 	DATA 	Keypress: s
+686.4962 	DATA 	Keypress: s
+687.8798 	DATA 	Keypress: s
+689.2564 	DATA 	Keypress: s
+690.6400 	DATA 	Keypress: s
+691.3468 	DATA 	Keypress: b
+692.0319 	DATA 	Keypress: s
+693.3961 	DATA 	Keypress: s
+694.7798 	DATA 	Keypress: s
+696.1565 	DATA 	Keypress: s
+697.5398 	DATA 	Keypress: s
+698.9232 	DATA 	Keypress: s
+700.3066 	DATA 	Keypress: s
+701.6800 	DATA 	Keypress: s
+703.0630 	DATA 	Keypress: s
+704.4400 	DATA 	Keypress: s
+705.8129 	DATA 	Keypress: s
+707.1965 	DATA 	Keypress: s
+707.7630 	DATA 	Keypress: r
+708.5812 	DATA 	Keypress: s
+709.9565 	DATA 	Keypress: s
+711.3398 	DATA 	Keypress: s
+712.7233 	DATA 	Keypress: s
+714.1066 	DATA 	Keypress: s
+715.4799 	DATA 	Keypress: s
+716.8633 	DATA 	Keypress: s
+717.6481 	DATA 	Keypress: b
+718.2481 	DATA 	Keypress: s
+719.6234 	DATA 	Keypress: s
+720.9964 	DATA 	Keypress: s
+722.3801 	DATA 	Keypress: s
+723.7566 	DATA 	Keypress: s
+725.1401 	DATA 	Keypress: s
+725.9483 	DATA 	Keypress: b
+726.5312 	DATA 	Keypress: s
+727.8965 	DATA 	Keypress: s
+729.2798 	DATA 	Keypress: s
+730.6633 	DATA 	Keypress: s
+731.9480 	DATA 	Keypress: r
+732.0396 	DATA 	Keypress: s
+733.4234 	DATA 	Keypress: s
+734.7966 	DATA 	Keypress: s
+736.1800 	DATA 	Keypress: s
+737.5567 	DATA 	Keypress: s
+738.9402 	DATA 	Keypress: s
+740.2992 	DATA 	Keypress: r
+740.3192 	DATA 	Keypress: s
+741.7069 	DATA 	Keypress: s
+743.0798 	DATA 	Keypress: s
+744.4634 	DATA 	Keypress: s
+745.8402 	DATA 	Keypress: s
+747.2132 	DATA 	Keypress: s
+748.5967 	DATA 	Keypress: s
+748.7782 	DATA 	Keypress: b
+749.9812 	DATA 	Keypress: s
+751.3568 	DATA 	Keypress: s
+752.7401 	DATA 	Keypress: s
+754.1235 	DATA 	Keypress: s
+755.5068 	DATA 	Keypress: s
+756.8802 	DATA 	Keypress: s
+757.2962 	DATA 	Keypress: b
+758.2641 	DATA 	Keypress: s
+759.6403 	DATA 	Keypress: s
+761.0236 	DATA 	Keypress: s
+762.3966 	DATA 	Keypress: s
+763.7801 	DATA 	Keypress: s
+765.1570 	DATA 	Keypress: s
+765.4663 	DATA 	Keypress: r
+766.5465 	DATA 	Keypress: s
+767.9234 	DATA 	Keypress: s
+769.2965 	DATA 	Keypress: s
+770.6800 	DATA 	Keypress: s
+772.0633 	DATA 	Keypress: s
+773.4403 	DATA 	Keypress: s
+774.3322 	DATA 	Keypress: b
+774.8321 	DATA 	Keypress: s
+776.1966 	DATA 	Keypress: s
+777.5802 	DATA 	Keypress: s
+778.9569 	DATA 	Keypress: s
+780.3403 	DATA 	Keypress: s
+781.7237 	DATA 	Keypress: s
+782.3300 	DATA 	Keypress: r
+783.1141 	DATA 	Keypress: s
+784.4803 	DATA 	Keypress: s
+785.8633 	DATA 	Keypress: s
+787.2404 	DATA 	Keypress: s
+788.6134 	DATA 	Keypress: s
+789.9966 	DATA 	Keypress: s
+791.3802 	DATA 	Keypress: s
+792.7570 	DATA 	Keypress: s
+794.1404 	DATA 	Keypress: s
+795.5237 	DATA 	Keypress: s
+796.9071 	DATA 	Keypress: s
+798.2802 	DATA 	Keypress: s
+799.1982 	DATA 	Keypress: r
+799.6671 	DATA 	Keypress: s
+801.0404 	DATA 	Keypress: s
+802.4237 	DATA 	Keypress: s
+803.7969 	DATA 	Keypress: s
+805.1802 	DATA 	Keypress: s
+806.5572 	DATA 	Keypress: s
+807.1819 	DATA 	Keypress: r
+807.9461 	DATA 	Keypress: s
+809.3238 	DATA 	Keypress: s
+810.7073 	DATA 	Keypress: s
+812.0801 	DATA 	Keypress: s
+813.4636 	DATA 	Keypress: s
+814.8406 	DATA 	Keypress: s
+814.8652 	DATA 	Keypress: b
+816.2240 	DATA 	Keypress: s
+817.5969 	DATA 	Keypress: s
+818.9802 	DATA 	Keypress: s
+820.3572 	DATA 	Keypress: s
+821.7404 	DATA 	Keypress: s
+823.1240 	DATA 	Keypress: s
+823.1959 	DATA 	Keypress: b
+824.5143 	DATA 	Keypress: s
+825.8797 	DATA 	Keypress: s
+827.2573 	DATA 	Keypress: s
+828.6405 	DATA 	Keypress: s
+830.0239 	DATA 	Keypress: s
+831.3970 	DATA 	Keypress: s
+832.7805 	DATA 	Keypress: s
+833.6825 	DATA 	Keypress: r
+834.1655 	DATA 	Keypress: s
+835.5405 	DATA 	Keypress: s
+836.9240 	DATA 	Keypress: s
+838.3072 	DATA 	Keypress: s
+839.6805 	DATA 	Keypress: s
+840.4025 	DATA 	Keypress: b
+841.0671 	DATA 	Keypress: s
+842.4406 	DATA 	Keypress: s
+843.8239 	DATA 	Keypress: s
+845.1970 	DATA 	Keypress: s
+846.5803 	DATA 	Keypress: s
+847.9574 	DATA 	Keypress: s
+848.8483 	DATA 	Keypress: b
+849.3525 	DATA 	Keypress: s
+850.7241 	DATA 	Keypress: s
+852.1073 	DATA 	Keypress: s
+853.4803 	DATA 	Keypress: s
+854.8637 	DATA 	Keypress: s
+856.2409 	DATA 	Keypress: s
+856.3497 	DATA 	Keypress: b
+857.6296 	DATA 	Keypress: s
+858.9971 	DATA 	Keypress: s
+860.3804 	DATA 	Keypress: s
+861.7574 	DATA 	Keypress: s
+863.1406 	DATA 	Keypress: s
+864.5242 	DATA 	Keypress: s
+865.2297 	DATA 	Keypress: r
+865.9146 	DATA 	Keypress: s
+867.2907 	DATA 	Keypress: s
+868.6640 	DATA 	Keypress: s
+870.0407 	DATA 	Keypress: s
+871.4241 	DATA 	Keypress: s
+872.7972 	DATA 	Keypress: s
+874.1806 	DATA 	Keypress: s
+875.5574 	DATA 	Keypress: s
+876.9407 	DATA 	Keypress: s
+878.3241 	DATA 	Keypress: s
+879.7074 	DATA 	Keypress: s
+881.0807 	DATA 	Keypress: s
+881.5959 	DATA 	Keypress: r
+882.4648 	DATA 	Keypress: s
+883.8409 	DATA 	Keypress: s
+885.2242 	DATA 	Keypress: s
+886.6074 	DATA 	Keypress: s
+887.9805 	DATA 	Keypress: s
+889.3576 	DATA 	Keypress: s
+889.9806 	DATA 	Keypress: r
+890.7525 	DATA 	Keypress: s
+892.1241 	DATA 	Keypress: s
+893.5075 	DATA 	Keypress: s
+894.8807 	DATA 	Keypress: s
+896.2640 	DATA 	Keypress: s
+897.6410 	DATA 	Keypress: s
+897.8978 	DATA 	Keypress: b
+899.0297 	DATA 	Keypress: s
+900.3972 	DATA 	Keypress: s
+901.7806 	DATA 	Keypress: s
+903.1575 	DATA 	Keypress: s
+904.5409 	DATA 	Keypress: s
+905.9245 	DATA 	Keypress: s
+906.2797 	DATA 	Keypress: r
+907.3161 	DATA 	Keypress: s
+908.6910 	DATA 	Keypress: s
+910.0641 	DATA 	Keypress: s
+911.4410 	DATA 	Keypress: s
+912.8243 	DATA 	Keypress: s
+914.1976 	DATA 	Keypress: s
+915.3480 	DATA 	Keypress: r
+915.5871 	DATA 	Keypress: s
+916.9577 	DATA 	Keypress: s
+918.3410 	DATA 	Keypress: s
+919.7244 	DATA 	Keypress: s
+921.1079 	DATA 	Keypress: s
+922.4808 	DATA 	Keypress: s
+923.8644 	DATA 	Keypress: s
+924.3316 	DATA 	Keypress: b
+925.2498 	DATA 	Keypress: s
+926.6244 	DATA 	Keypress: s
+928.0076 	DATA 	Keypress: s
+929.3809 	DATA 	Keypress: s
+930.7576 	DATA 	Keypress: s
+930.8307 	DATA 	Keypress: r
+932.1500 	DATA 	Keypress: s
+933.5245 	DATA 	Keypress: s
+934.9077 	DATA 	Keypress: s
+936.2808 	DATA 	Keypress: s
+937.6640 	DATA 	Keypress: s
+939.0412 	DATA 	Keypress: s
+939.4162 	DATA 	Keypress: b
+940.4296 	DATA 	Keypress: s
+941.7974 	DATA 	Keypress: s
+943.1808 	DATA 	Keypress: s
+944.5578 	DATA 	Keypress: s
+945.9411 	DATA 	Keypress: s
+947.3246 	DATA 	Keypress: s
+948.7079 	DATA 	Keypress: s
+949.3490 	DATA 	Keypress: r
+950.0813 	DATA 	Keypress: s
+951.4642 	DATA 	Keypress: s
+952.8413 	DATA 	Keypress: s
+954.2246 	DATA 	Keypress: s
+955.5977 	DATA 	Keypress: s
+956.4799 	DATA 	Keypress: b
+956.9872 	DATA 	Keypress: s
+958.3578 	DATA 	Keypress: s
+959.7412 	DATA 	Keypress: s
+961.1246 	DATA 	Keypress: s
+962.5079 	DATA 	Keypress: s
+963.8809 	DATA 	Keypress: s
+965.2642 	DATA 	Keypress: s
+966.6478 	DATA 	Keypress: s
+968.0246 	DATA 	Keypress: s
+969.4079 	DATA 	Keypress: s
+970.7809 	DATA 	Keypress: s
+972.1580 	DATA 	Keypress: s
+972.5130 	DATA 	Keypress: b
+973.5501 	DATA 	Keypress: s
+974.9247 	DATA 	Keypress: s
+976.3079 	DATA 	Keypress: s
+977.6809 	DATA 	Keypress: s
+979.0644 	DATA 	Keypress: s
+980.3986 	DATA 	Keypress: b
+980.4350 	DATA 	Keypress: s
+981.8247 	DATA 	Keypress: s
+983.1978 	DATA 	Keypress: s
+984.5810 	DATA 	Keypress: s
+985.9644 	DATA 	Keypress: s
+987.3413 	DATA 	Keypress: s
+988.7148 	DATA 	Keypress: b
+988.7298 	DATA 	Keypress: s
+990.1081 	DATA 	Keypress: s
+991.4810 	DATA 	Keypress: s
+992.8644 	DATA 	Keypress: s
+994.2415 	DATA 	Keypress: s
+995.6248 	DATA 	Keypress: s
+996.9980 	DATA 	Keypress: s
+997.3998 	DATA 	Keypress: r
+998.3858 	DATA 	Keypress: s
+999.7580 	DATA 	Keypress: s
+1001.1413 	DATA 	Keypress: s
+1002.5249 	DATA 	Keypress: s
+1003.9081 	DATA 	Keypress: s
+1005.2916 	DATA 	Keypress: s
+1005.9474 	DATA 	Keypress: r
+1006.6648 	DATA 	Keypress: s
+1008.0479 	DATA 	Keypress: s
+1009.4250 	DATA 	Keypress: s
+1010.8081 	DATA 	Keypress: s
+1012.1812 	DATA 	Keypress: s
+1013.5582 	DATA 	Keypress: s
+1013.7309 	DATA 	Keypress: r
+1014.9501 	DATA 	Keypress: s
+1016.3246 	DATA 	Keypress: s
+1017.7082 	DATA 	Keypress: s
+1019.0812 	DATA 	Keypress: s
+1020.4645 	DATA 	Keypress: s
+1021.8416 	DATA 	Keypress: s
+1022.6486 	DATA 	Keypress: b
+1023.2330 	DATA 	Keypress: s
+1024.6083 	DATA 	Keypress: s
+1025.9813 	DATA 	Keypress: s
+1027.3647 	DATA 	Keypress: s
+1028.7414 	DATA 	Keypress: s
+1030.1248 	DATA 	Keypress: s
+1030.2158 	DATA 	Keypress: b
+1031.5147 	DATA 	Keypress: s
+1032.8812 	DATA 	Keypress: s
+1034.2647 	DATA 	Keypress: s
+1035.6415 	DATA 	Keypress: s
+1037.0250 	DATA 	Keypress: s
+1038.3982 	DATA 	Keypress: s
+1039.4972 	DATA 	Keypress: b
+1039.7874 	DATA 	Keypress: s
+1041.1582 	DATA 	Keypress: s
+1042.5415 	DATA 	Keypress: s
+1043.9249 	DATA 	Keypress: s
+1045.3083 	DATA 	Keypress: s
+1046.6917 	DATA 	Keypress: s
+1048.0649 	DATA 	Keypress: s
+1048.1971 	DATA 	Keypress: b
+1049.4481 	DATA 	Keypress: s
+1050.8251 	DATA 	Keypress: s
+1052.1979 	DATA 	Keypress: s
+1053.5813 	DATA 	Keypress: s
+1054.9585 	DATA 	Keypress: s
+1056.1137 	DATA 	Keypress: b
+1056.3530 	DATA 	Keypress: s
+1057.7251 	DATA 	Keypress: s
+1059.1083 	DATA 	Keypress: s
+1060.4814 	DATA 	Keypress: s
+1061.8646 	DATA 	Keypress: s
+1063.2481 	DATA 	Keypress: s
+1064.6251 	DATA 	Keypress: s
+1066.0083 	DATA 	Keypress: s
+1067.3814 	DATA 	Keypress: s
+1068.7649 	DATA 	Keypress: s
+1070.1416 	DATA 	Keypress: s
+1071.5251 	DATA 	Keypress: s
+1071.9842 	DATA 	Keypress: r
+1072.9151 	DATA 	Keypress: s
+1074.2813 	DATA 	Keypress: s
+1075.6649 	DATA 	Keypress: s
+1077.0417 	DATA 	Keypress: s
+1078.4252 	DATA 	Keypress: s
+1079.7984 	DATA 	Keypress: s
+1079.9141 	DATA 	Keypress: b
+1081.1856 	DATA 	Keypress: s
+1082.5649 	DATA 	Keypress: s
+1083.9418 	DATA 	Keypress: s
+1085.3252 	DATA 	Keypress: s
+1086.7086 	DATA 	Keypress: s
+1088.0921 	DATA 	Keypress: s
+1088.2012 	DATA 	Keypress: r
+1089.4653 	DATA 	Keypress: s
+1090.8477 	DATA 	Keypress: s
+1092.2252 	DATA 	Keypress: s
+1093.5983 	DATA 	Keypress: s
+1094.9816 	DATA 	Keypress: s
+1096.3587 	DATA 	Keypress: s
+1097.3642 	DATA 	Keypress: r
+1097.7530 	DATA 	Keypress: s
+1099.1254 	DATA 	Keypress: s
+1100.5086 	DATA 	Keypress: s
+1101.8919 	DATA 	Keypress: s
+1103.2650 	DATA 	Keypress: s
+1104.6484 	DATA 	Keypress: s
+1104.8681 	DATA 	Keypress: b
+1106.0303 	DATA 	Keypress: s
+1107.4087 	DATA 	Keypress: s
+1108.7816 	DATA 	Keypress: s
+1110.1650 	DATA 	Keypress: s
+1111.5419 	DATA 	Keypress: s
+1112.9253 	DATA 	Keypress: s
+1114.0992 	DATA 	Keypress: b
+1114.3162 	DATA 	Keypress: s
+1115.6756 	DATA 	Keypress: s
+1117.0650 	DATA 	Keypress: s
+1118.4420 	DATA 	Keypress: s
+1119.8254 	DATA 	Keypress: s
+1121.2087 	DATA 	Keypress: s
+1121.9812 	DATA 	Keypress: b
+1122.5858 	DATA 	Keypress: s
+1123.9651 	DATA 	Keypress: s
+1125.3422 	DATA 	Keypress: s
+1126.7252 	DATA 	Keypress: s
+1128.1088 	DATA 	Keypress: s
+1129.4922 	DATA 	Keypress: s
+1130.8653 	DATA 	Keypress: s
+1131.2632 	DATA 	Keypress: r
+1132.2486 	DATA 	Keypress: s
+1133.6255 	DATA 	Keypress: s
+1134.9984 	DATA 	Keypress: s
+1136.3818 	DATA 	Keypress: s
+1137.7484 	DATA 	Keypress: r
+1137.7633 	DATA 	Keypress: s
+1139.1422 	DATA 	Keypress: s
+1140.5253 	DATA 	Keypress: s
+1141.9090 	DATA 	Keypress: s
+1143.2922 	DATA 	Keypress: s
+1144.6652 	DATA 	Keypress: s
+1146.0488 	DATA 	Keypress: s
+1146.9170 	DATA 	Keypress: b
+1147.4332 	DATA 	Keypress: s
+1148.8086 	DATA 	Keypress: s
+1150.1819 	DATA 	Keypress: s
+1151.5652 	DATA 	Keypress: s
+1152.9421 	DATA 	Keypress: s
+1154.3256 	DATA 	Keypress: s
+1155.7089 	DATA 	Keypress: s
+1157.0757 	DATA 	Keypress: s
+1158.4652 	DATA 	Keypress: s
+1159.8422 	DATA 	Keypress: s
+1161.2256 	DATA 	Keypress: s
+1161.3417 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=0.35, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([0., 0.]), rgb=array([1., 1., 1.]), text='End of this block', units='deg', win=Window(...), wrapWidth=100)
+1161.3464 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=0.35, italic=False, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([ 0., -1.]), rgb=array([1., 1., 1.]), text='You earned 5060 points so far. Well done!', units='deg', win=Window(...), wrapWidth=100)
+1161.3546 	EXP 	Created unnamed TextStim = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz='center', alignVert='center', antialias=True, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0, flipHoriz=False, flipVert=False, font='', fontFiles=[], height=0.35, italic=True, languageStyle='LTR', name='unnamed TextStim', opacity=1.0, ori=0.0, pos=array([ 0., -2.]), rgb=array([1., 1., 1.]), text='Waiting for operator...', units='deg', win=Window(...), wrapWidth=15.0)
+1224.0092 	DATA 	Keypress: s
+1225.3926 	DATA 	Keypress: s
+1226.7656 	DATA 	Keypress: s
+1228.1491 	DATA 	Keypress: s
+1229.5258 	DATA 	Keypress: s
+1266.7665 	DATA 	Keypress: space
+1266.7821 	EXP 	window1: recordFrameIntervals = False
+1266.8789 	EXP 	window1: mouseVisible = True

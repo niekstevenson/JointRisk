@@ -1,0 +1,41 @@
+designLNR <- design(
+  factors=list(subjects=1,S=c("left","right")),Rlevels=c("left","right"),
+  matchfun=function(d) as.numeric(d$S)==as.numeric(d$lR),
+  model=LNR,
+  formula=list(m~lM,s~1,t0~1),
+)
+
+p_vector <- sampled_pars(designLNR,doMap = FALSE)
+p_vector[1:length(p_vector)] <- c(log(1), log(.5), log(1), log(0.2))
+
+# Big sample so should be great.
+dat <- make_data(p_vector,designLNR,n_trials=10000)
+
+# Lots of errors and reasonable rt
+# tapply(dat$S==dat$R,dat$S,mean)
+# tapply(dat$rt,dat$S,mean)
+
+emc <- make_emc(dat,designLNR,type="single")
+emc <- fit(emc)
+
+# Looks great
+print(recovery(emc,p_vector))
+
+# Now look at fit
+pemc <- predict(emc,n_cores = 9)
+
+# Looks terrible and adjust doesn't work, should it not be a ... pass through to density?
+plot_density(dat,pemc,factor="S",adjust=1)
+# Now this also looks bad.
+plot_cdf(dat,pemc,factor="S")
+
+# But the fits are actually really good to accuracy
+tapply(dat$S==dat$R,dat$S,mean)
+tapply(pemc$S==pemc$R,pemc$S,mean)
+
+# And RT deciles
+o <- tapply(dat$rt,dat$S,quantile,probs=c(1:9)/10)
+p <- tapply(pemc$rt,pemc$S,quantile,probs=c(1:9)/10)
+par(mfrow=c(1,2))
+plot(o$left,p$left); abline(a=0,b=1)
+plot(o$right,p$right); abline(a=0,b=1)

@@ -1,0 +1,634 @@
+\begin{thebibliography}{61}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\href}[2]{#2}
+\providecommand{\path}[1]{#1}
+\providecommand{\DOIprefix}{doi:}
+\providecommand{\ArXivprefix}{arXiv:}
+\providecommand{\URLprefix}{URL: }
+\providecommand{\Pubmedprefix}{pmid:}
+\providecommand{\doi}[1]{\href{http://dx.doi.org/#1}{\path{#1}}}
+\providecommand{\Pubmed}[1]{\href{pmid:#1}{\path{#1}}}
+\providecommand{\bibinfo}[2]{#2}
+\ifx\xfnm\relax \def\xfnm[#1]{\unskip,\space#1}\fi
+%Type = Article
+\bibitem[{Abraham et~al.(2014)Abraham, Pedregosa, Eickenberg, Gervais, Mueller,
+  Kossaifi, Gramfort, Thirion and Varoquaux}]{abrahamMachineLearning2014}
+\bibinfo{author}{Abraham, A.}, \bibinfo{author}{Pedregosa, F.},
+  \bibinfo{author}{Eickenberg, M.}, \bibinfo{author}{Gervais, P.},
+  \bibinfo{author}{Mueller, A.}, \bibinfo{author}{Kossaifi, J.},
+  \bibinfo{author}{Gramfort, A.}, \bibinfo{author}{Thirion, B.},
+  \bibinfo{author}{Varoquaux, G.}, \bibinfo{year}{2014}.
+\newblock \bibinfo{title}{Machine learning for neuroimaging with scikit-learn}.
+\newblock \bibinfo{journal}{Frontiers in Neuroinformatics} \bibinfo{volume}{8}.
+\newblock \DOIprefix\doi{10.3389/fninf.2014.00014}.
+%Type = Article
+\bibitem[{Barnard et~al.(2000)Barnard, McCulloch and
+  Meng}]{barnardModelingCovariance2000}
+\bibinfo{author}{Barnard, J.}, \bibinfo{author}{McCulloch, R.},
+  \bibinfo{author}{Meng, X.L.}, \bibinfo{year}{2000}.
+\newblock \bibinfo{title}{Modeling {{Covariance Matrices}} in {{Terms}} of
+  {{Standard Deviations}} and {{Correlations}}, with {{Application}} to
+  {{Shrinkage}}}.
+\newblock \bibinfo{journal}{Statistica Sinica} \bibinfo{volume}{10},
+  \bibinfo{pages}{1281--1311}.
+\newblock \href{http://arxiv.org/abs/24306780}{\tt arXiv:24306780}.
+%Type = Article
+\bibitem[{Batchelder and Riefer(1999)}]{batchelderTheoreticalEmpirical1999}
+\bibinfo{author}{Batchelder, W.H.}, \bibinfo{author}{Riefer, D.M.},
+  \bibinfo{year}{1999}.
+\newblock \bibinfo{title}{Theoretical and empirical review of multinomial
+  process tree modeling}.
+\newblock \bibinfo{journal}{Psychonomic Bulletin \& Review}
+  \bibinfo{volume}{6}, \bibinfo{pages}{57--86}.
+\newblock \DOIprefix\doi{10.3758/BF03210812}.
+%Type = Article
+\bibitem[{Britten et~al.(1992)Britten, Shadlen, Newsome and
+  Movshon}]{brittenAnalysisVisual1992}
+\bibinfo{author}{Britten, K.}, \bibinfo{author}{Shadlen, M.},
+  \bibinfo{author}{Newsome, W.}, \bibinfo{author}{Movshon, J.},
+  \bibinfo{year}{1992}.
+\newblock \bibinfo{title}{The analysis of visual motion: A comparison of
+  neuronal and psychophysical performance}.
+\newblock \bibinfo{journal}{The Journal of Neuroscience} \bibinfo{volume}{12},
+  \bibinfo{pages}{4745--4765}.
+\newblock \DOIprefix\doi{10.1523/JNEUROSCI.12-12-04745.1992}.
+%Type = Article
+\bibitem[{Brown and Heathcote(2008)}]{brownSimplestComplete2008}
+\bibinfo{author}{Brown, S.D.}, \bibinfo{author}{Heathcote, A.},
+  \bibinfo{year}{2008}.
+\newblock \bibinfo{title}{The simplest complete model of choice response time:
+  {{Linear}} ballistic accumulation}.
+\newblock \bibinfo{journal}{Cognitive Psychology} \bibinfo{volume}{57},
+  \bibinfo{pages}{153--178}.
+\newblock \DOIprefix\doi{10.1016/j.cogpsych.2007.12.002}.
+%Type = Article
+\bibitem[{Calhoun et~al.(2004)Calhoun, Stevens, Pearlson and
+  Kiehl}]{calhounFMRIAnalysis2004a}
+\bibinfo{author}{Calhoun, V.D.}, \bibinfo{author}{Stevens, M.C.},
+  \bibinfo{author}{Pearlson, G.D.}, \bibinfo{author}{Kiehl, K.A.},
+  \bibinfo{year}{2004}.
+\newblock \bibinfo{title}{{{fMRI}} analysis with the general linear model:
+  Removal of latency-induced amplitude bias by incorporation of hemodynamic
+  derivative terms}.
+\newblock \bibinfo{journal}{NeuroImage} \bibinfo{volume}{22},
+  \bibinfo{pages}{252--257}.
+\newblock \DOIprefix\doi{10.1016/j.neuroimage.2003.12.029}.
+%Type = Article
+\bibitem[{Chen et~al.(2021)Chen, Pine, Brotman, Smith, Cox and
+  Haller}]{chenTrialError2021}
+\bibinfo{author}{Chen, G.}, \bibinfo{author}{Pine, D.S.},
+  \bibinfo{author}{Brotman, M.A.}, \bibinfo{author}{Smith, A.R.},
+  \bibinfo{author}{Cox, R.W.}, \bibinfo{author}{Haller, S.P.},
+  \bibinfo{year}{2021}.
+\newblock \bibinfo{title}{Trial and error: {{A}} hierarchical modeling approach
+  to test-retest reliability}.
+\newblock \bibinfo{journal}{NeuroImage} \bibinfo{volume}{245},
+  \bibinfo{pages}{118647}.
+\newblock \DOIprefix\doi{10.1016/j.neuroimage.2021.118647}.
+%Type = Article
+\bibitem[{Chen et~al.(2017)Chen, Taylor, Haller, Kircanski, Stoddard, Pine,
+  Leibenluft, Brotman and Cox}]{chenIntraclassCorrelation2017}
+\bibinfo{author}{Chen, G.}, \bibinfo{author}{Taylor, P.A.},
+  \bibinfo{author}{Haller, S.P.}, \bibinfo{author}{Kircanski, K.},
+  \bibinfo{author}{Stoddard, J.}, \bibinfo{author}{Pine, D.S.},
+  \bibinfo{author}{Leibenluft, E.}, \bibinfo{author}{Brotman, M.A.},
+  \bibinfo{author}{Cox, R.W.}, \bibinfo{year}{2017}.
+\newblock \bibinfo{title}{Intraclass correlation: {{Improved}} modeling
+  approaches and applications for neuroimaging}.
+\newblock \bibinfo{journal}{Human Brain Mapping} \bibinfo{volume}{39},
+  \bibinfo{pages}{1187--1206}.
+\newblock \DOIprefix\doi{10.1002/hbm.23909}.
+%Type = Article
+\bibitem[{Dayan and Niv(2008)}]{dayanReinforcementLearning2008}
+\bibinfo{author}{Dayan, P.}, \bibinfo{author}{Niv, Y.}, \bibinfo{year}{2008}.
+\newblock \bibinfo{title}{Reinforcement learning: {{The Good}}, {{The Bad}} and
+  {{The Ugly}}}.
+\newblock \bibinfo{journal}{Current Opinion in Neurobiology}
+  \bibinfo{volume}{18}, \bibinfo{pages}{185--196}.
+\newblock \DOIprefix\doi{10.1016/j.conb.2008.08.003}.
+%Type = Article
+\bibitem[{Dickey and Lientz(1970)}]{dickeyWeightedLikelihood1970}
+\bibinfo{author}{Dickey, J.M.}, \bibinfo{author}{Lientz, B.P.},
+  \bibinfo{year}{1970}.
+\newblock \bibinfo{title}{The {{Weighted Likelihood Ratio}}, {{Sharp
+  Hypotheses}} about {{Chances}}, the {{Order}} of a {{Markov Chain}}}.
+\newblock \bibinfo{journal}{The Annals of Mathematical Statistics}
+  \bibinfo{volume}{41}, \bibinfo{pages}{214--226}.
+\newblock \href{http://arxiv.org/abs/2239734}{\tt arXiv:2239734}.
+%Type = Incollection
+\bibitem[{Donkin and Brown(2018)}]{donkinResponseTimes2018}
+\bibinfo{author}{Donkin, C.}, \bibinfo{author}{Brown, S.},
+  \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{Response {{Times}} and {{Decision}}-{{Making}}}, in:
+  \bibinfo{booktitle}{Stevens' {{Handbook}} of {{Experimental Psychology}} and
+  {{Cognitive Neuroscience}}}, pp. \bibinfo{pages}{1--33}.
+\newblock \DOIprefix\doi{10.1002/9781119170174.epcn509}.
+%Type = Misc
+\bibitem[{Donzallaz et~al.(2024)Donzallaz, Boehm, Heathcote, Donkin, Matzke and
+  Haaf}]{donzallazModelingChoices2024}
+\bibinfo{author}{Donzallaz, M.C.}, \bibinfo{author}{Boehm, U.},
+  \bibinfo{author}{Heathcote, A.}, \bibinfo{author}{Donkin, C.},
+  \bibinfo{author}{Matzke, D.}, \bibinfo{author}{Haaf, J.M.},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Do modeling choices matter for the reliability of
+  individual difference measures in conflict tasks?}
+\newblock \DOIprefix\doi{10.31234/osf.io/dq7kw}.
+%Type = Article
+\bibitem[{Erdfelder et~al.(2009)Erdfelder, Auer, Hilbig, A{\ss}falg, Moshagen
+  and Nadarevic}]{erdfelderMultinomialProcessing2009}
+\bibinfo{author}{Erdfelder, E.}, \bibinfo{author}{Auer, T.S.},
+  \bibinfo{author}{Hilbig, B.E.}, \bibinfo{author}{A{\ss}falg, A.},
+  \bibinfo{author}{Moshagen, M.}, \bibinfo{author}{Nadarevic, L.},
+  \bibinfo{year}{2009}.
+\newblock \bibinfo{title}{Multinomial {{Processing Tree Models}}}.
+\newblock \bibinfo{journal}{Zeitschrift f{\"u}r Psychologie / Journal of
+  Psychology} \bibinfo{volume}{217}, \bibinfo{pages}{108--124}.
+\newblock \DOIprefix\doi{10.1027/0044-3409.217.3.108}.
+%Type = Article
+\bibitem[{Feinberg et~al.(2023)Feinberg, Beckett, Vu, Stockmann, Huber, Ma,
+  Ahn, Setsompop, Cao, Park, Liu, Wald, Polimeni, Mareyam, Gruber, Stirnberg,
+  Liao, Yacoub, Davids, Bell, Rummert, Koehler, Potthast, {Gonzalez-Insua},
+  Stocker, Gunamony and Dietz}]{feinbergNextgenerationMRI2023}
+\bibinfo{author}{Feinberg, D.A.}, \bibinfo{author}{Beckett, A.J.S.},
+  \bibinfo{author}{Vu, A.T.}, \bibinfo{author}{Stockmann, J.},
+  \bibinfo{author}{Huber, L.}, \bibinfo{author}{Ma, S.}, \bibinfo{author}{Ahn,
+  S.}, \bibinfo{author}{Setsompop, K.}, \bibinfo{author}{Cao, X.},
+  \bibinfo{author}{Park, S.}, \bibinfo{author}{Liu, C.}, \bibinfo{author}{Wald,
+  L.L.}, \bibinfo{author}{Polimeni, J.R.}, \bibinfo{author}{Mareyam, A.},
+  \bibinfo{author}{Gruber, B.}, \bibinfo{author}{Stirnberg, R.},
+  \bibinfo{author}{Liao, C.}, \bibinfo{author}{Yacoub, E.},
+  \bibinfo{author}{Davids, M.}, \bibinfo{author}{Bell, P.},
+  \bibinfo{author}{Rummert, E.}, \bibinfo{author}{Koehler, M.},
+  \bibinfo{author}{Potthast, A.}, \bibinfo{author}{{Gonzalez-Insua}, I.},
+  \bibinfo{author}{Stocker, S.}, \bibinfo{author}{Gunamony, S.},
+  \bibinfo{author}{Dietz, P.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{Next-generation {{MRI}} scanner designed for
+  ultra-high-resolution human brain imaging at 7 {{Tesla}}}.
+\newblock \bibinfo{journal}{Nature Methods} \bibinfo{volume}{20},
+  \bibinfo{pages}{2048--2057}.
+\newblock \DOIprefix\doi{10.1038/s41592-023-02068-7}.
+%Type = Article
+\bibitem[{Friston et~al.(1998)Friston, Fletcher, Josephs, Holmes, Rugg and
+  Turner}]{fristonEventRelatedFMRI1998}
+\bibinfo{author}{Friston, K.}, \bibinfo{author}{Fletcher, P.},
+  \bibinfo{author}{Josephs, O.}, \bibinfo{author}{Holmes, A.},
+  \bibinfo{author}{Rugg, M.}, \bibinfo{author}{Turner, R.},
+  \bibinfo{year}{1998}.
+\newblock \bibinfo{title}{Event-{{Related fMRI}}: {{Characterizing Differential
+  Responses}}}.
+\newblock \bibinfo{journal}{NeuroImage} \bibinfo{volume}{7},
+  \bibinfo{pages}{30--40}.
+\newblock \DOIprefix\doi{10.1006/nimg.1997.0306}.
+%Type = Article
+\bibitem[{Friston et~al.(1994)Friston, Holmes, Worsley, Poline, Frith and
+  Frackowiak}]{fristonStatisticalParametric1994}
+\bibinfo{author}{Friston, K.J.}, \bibinfo{author}{Holmes, A.P.},
+  \bibinfo{author}{Worsley, K.J.}, \bibinfo{author}{Poline, J.P.},
+  \bibinfo{author}{Frith, C.D.}, \bibinfo{author}{Frackowiak, R.S.J.},
+  \bibinfo{year}{1994}.
+\newblock \bibinfo{title}{Statistical parametric maps in functional imaging:
+  {{A}} general linear approach}.
+\newblock \bibinfo{journal}{Human Brain Mapping} \bibinfo{volume}{2},
+  \bibinfo{pages}{189--210}.
+\newblock \DOIprefix\doi{10.1002/hbm.460020402}.
+%Type = Article
+\bibitem[{Gelman(2006)}]{gelmanPriorDistributions2006}
+\bibinfo{author}{Gelman, A.}, \bibinfo{year}{2006}.
+\newblock \bibinfo{title}{Prior distributions for variance parameters in
+  hierarchical models (comment on article by {{Browne}} and {{Draper}})}.
+\newblock \bibinfo{journal}{Bayesian Analysis} \bibinfo{volume}{1},
+  \bibinfo{pages}{515--534}.
+\newblock \DOIprefix\doi{10.1214/06-BA117A}.
+%Type = Book
+\bibitem[{Gelman and Hill(2007)}]{gelmanDataAnalysis2007}
+\bibinfo{author}{Gelman, A.}, \bibinfo{author}{Hill, J.}, \bibinfo{year}{2007}.
+\newblock \bibinfo{title}{Data {{Analysis Using Regression}} and
+  {{Multilevel}}/{{Hierarchical Models}}}.
+\newblock \bibinfo{publisher}{Cambridge University Press}.
+%Type = Article
+\bibitem[{Gelman and Rubin(1992)}]{gelmanInferenceIterative1992}
+\bibinfo{author}{Gelman, A.}, \bibinfo{author}{Rubin, D.B.},
+  \bibinfo{year}{1992}.
+\newblock \bibinfo{title}{Inference from {{Iterative Simulation Using Multiple
+  Sequences}}}.
+\newblock \bibinfo{journal}{Statistical Science} \bibinfo{volume}{7},
+  \bibinfo{pages}{457--472}.
+\newblock \DOIprefix\doi{10.1214/ss/1177011136}.
+%Type = Article
+\bibitem[{{Ghaderi-Kangavari} et~al.(2023){Ghaderi-Kangavari}, Rad and
+  Nunez}]{ghaderi-kangavariGeneralIntegrative2023}
+\bibinfo{author}{{Ghaderi-Kangavari}, A.}, \bibinfo{author}{Rad, J.A.},
+  \bibinfo{author}{Nunez, M.D.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{A {{General Integrative Neurocognitive Modeling
+  Framework}} to {{Jointly Describe EEG}} and {{Decision-making}} on {{Single
+  Trials}}}.
+\newblock \bibinfo{journal}{Computational Brain \& Behavior}
+  \bibinfo{volume}{6}, \bibinfo{pages}{317--376}.
+\newblock \DOIprefix\doi{10.1007/s42113-023-00167-4}.
+%Type = Article
+\bibitem[{Glover(1999)}]{gloverDeconvolutionImpulse1999}
+\bibinfo{author}{Glover, G.H.}, \bibinfo{year}{1999}.
+\newblock \bibinfo{title}{Deconvolution of {{Impulse Response}} in
+  {{Event-Related BOLD fMRI1}}}.
+\newblock \bibinfo{journal}{NeuroImage} \bibinfo{volume}{9},
+  \bibinfo{pages}{416--429}.
+\newblock \DOIprefix\doi{10.1006/nimg.1998.0419}.
+%Type = Book
+\bibitem[{Green and Swets(1966)}]{greenSignalDetection1966}
+\bibinfo{author}{Green, D.M.}, \bibinfo{author}{Swets, J.A.},
+  \bibinfo{year}{1966}.
+\newblock \bibinfo{title}{Signal Detection Theory and Psychophysics}.
+\newblock Signal Detection Theory and Psychophysics, \bibinfo{publisher}{John
+  Wiley}, \bibinfo{address}{Oxford, England}.
+%Type = Article
+\bibitem[{Gronau et~al.(2020)Gronau, Heathcote and
+  Matzke}]{gronauComputingBayes2020}
+\bibinfo{author}{Gronau, Q.F.}, \bibinfo{author}{Heathcote, A.},
+  \bibinfo{author}{Matzke, D.}, \bibinfo{year}{2020}.
+\newblock \bibinfo{title}{Computing {{Bayes}} factors for evidence-accumulation
+  models using {{Warp-III}} bridge sampling}.
+\newblock \bibinfo{journal}{Behavior Research Methods} \bibinfo{volume}{52},
+  \bibinfo{pages}{918--937}.
+\newblock \DOIprefix\doi{10.3758/s13428-019-01290-6}.
+%Type = Article
+\bibitem[{Guggenmos et~al.(2016)Guggenmos, Wilbertz, Hebart and
+  Sterzer}]{guggenmosMesolimbicConfidence2016}
+\bibinfo{author}{Guggenmos, M.}, \bibinfo{author}{Wilbertz, G.},
+  \bibinfo{author}{Hebart, M.N.}, \bibinfo{author}{Sterzer, P.},
+  \bibinfo{year}{2016}.
+\newblock \bibinfo{title}{Mesolimbic confidence signals guide perceptual
+  learning in the absence of external feedback}.
+\newblock \bibinfo{journal}{eLife} \bibinfo{volume}{5},
+  \bibinfo{pages}{e13388}.
+\newblock \DOIprefix\doi{10.7554/eLife.13388}.
+%Type = Article
+\bibitem[{Gunawan et~al.(2020)Gunawan, Hawkins, Tran, Kohn and
+  Brown}]{gunawanNewEstimation2020}
+\bibinfo{author}{Gunawan, D.}, \bibinfo{author}{Hawkins, G.E.},
+  \bibinfo{author}{Tran, M.N.}, \bibinfo{author}{Kohn, R.},
+  \bibinfo{author}{Brown, S.D.}, \bibinfo{year}{2020}.
+\newblock \bibinfo{title}{New estimation approaches for the hierarchical
+  {{Linear Ballistic Accumulator}} model}.
+\newblock \bibinfo{journal}{Journal of Mathematical Psychology}
+  \bibinfo{volume}{96}, \bibinfo{pages}{102368}.
+\newblock \DOIprefix\doi{10.1016/j.jmp.2020.102368}.
+%Type = Article
+\bibitem[{Heathcote and Matzke(2022)}]{heathcoteWinnerTakes2022}
+\bibinfo{author}{Heathcote, A.}, \bibinfo{author}{Matzke, D.},
+  \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{Winner {{Takes All}}! {{What Are Race Models}}, and
+  {{Why}} and {{How Should Psychologists Use Them}}?}
+\newblock \bibinfo{journal}{Current Directions in Psychological Science}
+  \bibinfo{volume}{31}, \bibinfo{pages}{383--394}.
+\newblock \DOIprefix\doi{10.1177/09637214221095852}.
+%Type = Article
+\bibitem[{Heck(2019)}]{heckCaveatSavage2019}
+\bibinfo{author}{Heck, D.W.}, \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{A caveat on the {{Savage}}--{{Dickey}} density ratio:
+  {{The}} case of computing {{Bayes}} factors for regression parameters}.
+\newblock \bibinfo{journal}{British Journal of Mathematical and Statistical
+  Psychology} \bibinfo{volume}{72}, \bibinfo{pages}{316--333}.
+\newblock \DOIprefix\doi{10.1111/bmsp.12150}.
+%Type = Article
+\bibitem[{Huang and Wand(2013)}]{huangSimpleMarginally2013}
+\bibinfo{author}{Huang, A.}, \bibinfo{author}{Wand, M.P.},
+  \bibinfo{year}{2013}.
+\newblock \bibinfo{title}{Simple {{Marginally Noninformative Prior
+  Distributions}} for {{Covariance Matrices}}}.
+\newblock \bibinfo{journal}{Bayesian Analysis} \bibinfo{volume}{8},
+  \bibinfo{pages}{439--452}.
+\newblock \DOIprefix\doi{10.1214/13-BA815}.
+%Type = Article
+\bibitem[{Kang et~al.(2022)Kang, Yi and Turner}]{kangRegularizationMethod2022}
+\bibinfo{author}{Kang, I.}, \bibinfo{author}{Yi, W.}, \bibinfo{author}{Turner,
+  B.M.}, \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{A regularization method for linking brain and
+  behavior.}
+\newblock \bibinfo{journal}{Psychological Methods} \bibinfo{volume}{27},
+  \bibinfo{pages}{400--425}.
+\newblock \DOIprefix\doi{10.1037/met0000387}.
+%Type = Article
+\bibitem[{Kass and Raftery(1995)}]{kassBayesFactors1995}
+\bibinfo{author}{Kass, R.E.}, \bibinfo{author}{Raftery, A.E.},
+  \bibinfo{year}{1995}.
+\newblock \bibinfo{title}{Bayes {{Factors}}}.
+\newblock \bibinfo{journal}{Journal of the American Statistical Association}
+  \bibinfo{volume}{90}, \bibinfo{pages}{773--795}.
+\newblock \DOIprefix\doi{10.2307/2291091},
+  \href{http://arxiv.org/abs/2291091}{\tt arXiv:2291091}.
+%Type = Book
+\bibitem[{Lewandowsky and Farrell(2011)}]{lewandowskyComputationalModeling2011}
+\bibinfo{author}{Lewandowsky, S.}, \bibinfo{author}{Farrell, S.},
+  \bibinfo{year}{2011}.
+\newblock \bibinfo{title}{Computational {{Modeling}} in {{Cognition}}:
+  {{Principles}} and {{Practice}}}.
+\newblock \bibinfo{address}{Thousand Oaks, California}.
+\newblock \DOIprefix\doi{10.4135/9781483349428}.
+%Type = Article
+\bibitem[{Lindquist et~al.(2009)Lindquist, Meng~Loh, Atlas and
+  Wager}]{lindquistModelingHemodynamic2009}
+\bibinfo{author}{Lindquist, M.A.}, \bibinfo{author}{Meng~Loh, J.},
+  \bibinfo{author}{Atlas, L.Y.}, \bibinfo{author}{Wager, T.D.},
+  \bibinfo{year}{2009}.
+\newblock \bibinfo{title}{Modeling the hemodynamic response function in
+  {{fMRI}}: {{Efficiency}}, bias and mis-modeling}.
+\newblock \bibinfo{journal}{NeuroImage} \bibinfo{volume}{45},
+  \bibinfo{pages}{S187--S198}.
+\newblock \DOIprefix\doi{10.1016/j.neuroimage.2008.10.065}.
+%Type = Article
+\bibitem[{Logothetis et~al.(2001)Logothetis, Pauls, Augath, Trinath and
+  Oeltermann}]{logothetisNeurophysiologicalInvestigation2001}
+\bibinfo{author}{Logothetis, N.K.}, \bibinfo{author}{Pauls, J.},
+  \bibinfo{author}{Augath, M.}, \bibinfo{author}{Trinath, T.},
+  \bibinfo{author}{Oeltermann, A.}, \bibinfo{year}{2001}.
+\newblock \bibinfo{title}{Neurophysiological investigation of the basis of the
+  {{fMRI}} signal}.
+\newblock \bibinfo{journal}{Nature} \bibinfo{volume}{412},
+  \bibinfo{pages}{150--157}.
+\newblock \DOIprefix\doi{10.1038/35084005}.
+%Type = Book
+\bibitem[{Macmillan and Creelman(2004)}]{macmillanDetectionTheory2004}
+\bibinfo{author}{Macmillan, N.A.}, \bibinfo{author}{Creelman, C.D.},
+  \bibinfo{year}{2004}.
+\newblock \bibinfo{title}{Detection {{Theory}}: {{A User}}'s {{Guide}}}.
+\newblock \bibinfo{edition}{2} ed., \bibinfo{publisher}{Psychology Press},
+  \bibinfo{address}{New York}.
+\newblock \DOIprefix\doi{10.4324/9781410611147}.
+%Type = Article
+\bibitem[{Matzke et~al.(2017)Matzke, Ly, Selker, Weeda, Scheibehenne, Lee and
+  Wagenmakers}]{matzkeBayesianInference2017}
+\bibinfo{author}{Matzke, D.}, \bibinfo{author}{Ly, A.},
+  \bibinfo{author}{Selker, R.}, \bibinfo{author}{Weeda, W.D.},
+  \bibinfo{author}{Scheibehenne, B.}, \bibinfo{author}{Lee, M.D.},
+  \bibinfo{author}{Wagenmakers, E.J.}, \bibinfo{year}{2017}.
+\newblock \bibinfo{title}{Bayesian {{Inference}} for {{Correlations}} in the
+  {{Presence}} of {{Measurement Error}} and {{Estimation Uncertainty}}}.
+\newblock \bibinfo{journal}{Collabra: Psychology} \bibinfo{volume}{3},
+  \bibinfo{pages}{25}.
+\newblock \DOIprefix\doi{10.1525/collabra.78}.
+%Type = Article
+\bibitem[{Mumford et~al.(2024)Mumford, Bissett, Jones, Shim, Rios and
+  Poldrack}]{mumfordResponseTime2024}
+\bibinfo{author}{Mumford, J.A.}, \bibinfo{author}{Bissett, P.G.},
+  \bibinfo{author}{Jones, H.M.}, \bibinfo{author}{Shim, S.},
+  \bibinfo{author}{Rios, J.A.H.}, \bibinfo{author}{Poldrack, R.A.},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{The response time paradox in functional magnetic
+  resonance imaging analyses}.
+\newblock \bibinfo{journal}{Nature Human Behaviour} \bibinfo{volume}{8},
+  \bibinfo{pages}{349--360}.
+\newblock \DOIprefix\doi{10.1038/s41562-023-01760-0}.
+%Type = Article
+\bibitem[{Nunez et~al.(2024)Nunez, Fernandez, Srinivasan and
+  Vandekerckhove}]{nunezTutorialFitting2024}
+\bibinfo{author}{Nunez, M.D.}, \bibinfo{author}{Fernandez, K.},
+  \bibinfo{author}{Srinivasan, R.}, \bibinfo{author}{Vandekerckhove, J.},
+  \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{A tutorial on fitting joint models of {{M}}/{{EEG}}
+  and behavior to understand cognition}.
+\newblock \bibinfo{journal}{Behavior Research Methods} \bibinfo{volume}{56},
+  \bibinfo{pages}{6020--6050}.
+\newblock \DOIprefix\doi{10.3758/s13428-023-02331-x}.
+%Type = Article
+\bibitem[{Olszowy et~al.(2019)Olszowy, Aston, Rua and
+  Williams}]{olszowyAccurateAutocorrelation2019}
+\bibinfo{author}{Olszowy, W.}, \bibinfo{author}{Aston, J.},
+  \bibinfo{author}{Rua, C.}, \bibinfo{author}{Williams, G.B.},
+  \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Accurate autocorrelation modeling substantially
+  improves {{fMRI}} reliability}.
+\newblock \bibinfo{journal}{Nature Communications} \bibinfo{volume}{10},
+  \bibinfo{pages}{1220}.
+\newblock \DOIprefix\doi{10.1038/s41467-019-09230-w}.
+%Type = Article
+\bibitem[{Palestro et~al.(2018)Palestro, Bahg, Sederberg, Lu, Steyvers and
+  Turner}]{palestroTutorialJoint2018}
+\bibinfo{author}{Palestro, J.J.}, \bibinfo{author}{Bahg, G.},
+  \bibinfo{author}{Sederberg, P.B.}, \bibinfo{author}{Lu, Z.L.},
+  \bibinfo{author}{Steyvers, M.}, \bibinfo{author}{Turner, B.M.},
+  \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{A tutorial on joint models of neural and behavioral
+  measures of cognition}.
+\newblock \bibinfo{journal}{Journal of Mathematical Psychology}
+  \bibinfo{volume}{84}, \bibinfo{pages}{20--48}.
+\newblock \DOIprefix\doi{10.1016/j.jmp.2018.03.003}.
+%Type = Article
+\bibitem[{Pereira et~al.(2020)Pereira, Faivre, Iturrate, Wirthlin, Serafini,
+  Martin, Desvachez, Blanke, Van De~Ville and
+  Mill{\'a}n}]{pereiraDisentanglingOrigins2020}
+\bibinfo{author}{Pereira, M.}, \bibinfo{author}{Faivre, N.},
+  \bibinfo{author}{Iturrate, I.}, \bibinfo{author}{Wirthlin, M.},
+  \bibinfo{author}{Serafini, L.}, \bibinfo{author}{Martin, S.},
+  \bibinfo{author}{Desvachez, A.}, \bibinfo{author}{Blanke, O.},
+  \bibinfo{author}{Van De~Ville, D.}, \bibinfo{author}{Mill{\'a}n, J.d.R.},
+  \bibinfo{year}{2020}.
+\newblock \bibinfo{title}{Disentangling the origins of confidence in speeded
+  perceptual judgments through multimodal imaging}.
+\newblock \bibinfo{journal}{Proceedings of the National Academy of Sciences}
+  \bibinfo{volume}{117}, \bibinfo{pages}{8382--8390}.
+\newblock \DOIprefix\doi{10.1073/pnas.1918335117}.
+%Type = Book
+\bibitem[{Poldrack et~al.(2024)Poldrack, Mumford and
+  Nichols}]{poldrackHandbookFunctional2024}
+\bibinfo{author}{Poldrack, R.A.}, \bibinfo{author}{Mumford, J.A.},
+  \bibinfo{author}{Nichols, T.E.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{Handbook of {{Functional MRI Data Analysis}}}.
+\newblock \bibinfo{publisher}{Cambridge University Press}.
+%Type = Article
+\bibitem[{Ratcliff(1978)}]{ratcliffTheoryMemory1978}
+\bibinfo{author}{Ratcliff, R.}, \bibinfo{year}{1978}.
+\newblock \bibinfo{title}{A theory of memory retrieval}.
+\newblock \bibinfo{journal}{Psychological Review} \bibinfo{volume}{85},
+  \bibinfo{pages}{59--108}.
+\newblock \DOIprefix\doi{10.1037/0033-295X.85.2.59}.
+%Type = Article
+\bibitem[{Ratcliff et~al.(2004)Ratcliff, Gomez and
+  McKoon}]{ratcliffDiffusionModel2004}
+\bibinfo{author}{Ratcliff, R.}, \bibinfo{author}{Gomez, P.},
+  \bibinfo{author}{McKoon, G.}, \bibinfo{year}{2004}.
+\newblock \bibinfo{title}{A {{Diffusion Model Account}} of the {{Lexical
+  Decision Task}}}.
+\newblock \bibinfo{journal}{Psychological review} \bibinfo{volume}{111},
+  \bibinfo{pages}{159--182}.
+\newblock \DOIprefix\doi{10.1037/0033-295X.111.1.159}.
+%Type = Article
+\bibitem[{Ratcliff et~al.(2016)Ratcliff, Smith, Brown and
+  McKoon}]{ratcliffDiffusionDecision2016}
+\bibinfo{author}{Ratcliff, R.}, \bibinfo{author}{Smith, P.L.},
+  \bibinfo{author}{Brown, S.D.}, \bibinfo{author}{McKoon, G.},
+  \bibinfo{year}{2016}.
+\newblock \bibinfo{title}{Diffusion {{Decision Model}}: {{Current Issues}} and
+  {{History}}}.
+\newblock \bibinfo{journal}{Trends in cognitive sciences} \bibinfo{volume}{20},
+  \bibinfo{pages}{260--281}.
+\newblock \DOIprefix\doi{10.1016/j.tics.2016.01.007}.
+%Type = Article
+\bibitem[{Rouder and Haaf(2019)}]{rouderPsychometricsIndividual2019}
+\bibinfo{author}{Rouder, J.N.}, \bibinfo{author}{Haaf, J.M.},
+  \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{A psychometrics of individual differences in
+  experimental tasks}.
+\newblock \bibinfo{journal}{Psychonomic Bulletin \& Review}
+  \bibinfo{volume}{26}, \bibinfo{pages}{452--467}.
+\newblock \DOIprefix\doi{10.3758/s13423-018-1558-y}.
+%Type = Article
+\bibitem[{Schall(2004)}]{schallBuildingBridge2004}
+\bibinfo{author}{Schall, J.D.}, \bibinfo{year}{2004}.
+\newblock \bibinfo{title}{On {{Building}} a {{Bridge Between Brain}} and
+  {{Behavior}}}.
+\newblock \bibinfo{journal}{Annual Review of Psychology} \bibinfo{volume}{55},
+  \bibinfo{pages}{23--50}.
+\newblock \DOIprefix\doi{10.1146/annurev.psych.55.090902.141907}.
+%Type = Article
+\bibitem[{Schwarze et~al.(2013)Schwarze, Bingel, Badre and
+  Sommer}]{schwarzeVentralStriatal2013}
+\bibinfo{author}{Schwarze, U.}, \bibinfo{author}{Bingel, U.},
+  \bibinfo{author}{Badre, D.}, \bibinfo{author}{Sommer, T.},
+  \bibinfo{year}{2013}.
+\newblock \bibinfo{title}{Ventral {{Striatal Activity Correlates}} with
+  {{Memory Confidence}} for {{Old-}} and {{New-Responses}} in a {{Difficult
+  Recognition Test}}}.
+\newblock \bibinfo{journal}{PLoS ONE} \bibinfo{volume}{8},
+  \bibinfo{pages}{e54324}.
+\newblock \DOIprefix\doi{10.1371/journal.pone.0054324}.
+%Type = Article
+\bibitem[{Spearman(1904)}]{spearmanProofMeasurement1904}
+\bibinfo{author}{Spearman, C.}, \bibinfo{year}{1904}.
+\newblock \bibinfo{title}{The {{Proof}} and {{Measurement}} of {{Association}}
+  between {{Two Things}}}.
+\newblock \bibinfo{journal}{The American Journal of Psychology}
+  \bibinfo{volume}{15}, \bibinfo{pages}{72--101}.
+\newblock \DOIprefix\doi{10.2307/1412159},
+  \href{http://arxiv.org/abs/1412159}{\tt arXiv:1412159}.
+%Type = Misc
+\bibitem[{Stevenson et~al.(2024a)Stevenson, Donzallaz, Innes, Forstmann, Matzke
+  and Heathcote}]{stevensonEMC2Package2024}
+\bibinfo{author}{Stevenson, N.}, \bibinfo{author}{Donzallaz, M.C.},
+  \bibinfo{author}{Innes, R.}, \bibinfo{author}{Forstmann, B.},
+  \bibinfo{author}{Matzke, D.}, \bibinfo{author}{Heathcote, A.},
+  \bibinfo{year}{2024}a.
+\newblock \bibinfo{title}{{{EMC2}}: {{An R Package}} for cognitive models of
+  choice}.
+\newblock \DOIprefix\doi{10.31234/osf.io/2e4dq}.
+%Type = Article
+\bibitem[{Stevenson et~al.(2024b)Stevenson, Innes, Gronau, Mileti{\'c},
+  Heathcote, Forstmann and Brown}]{stevensonUsingGroup2024}
+\bibinfo{author}{Stevenson, N.}, \bibinfo{author}{Innes, R.J.},
+  \bibinfo{author}{Gronau, Q.F.}, \bibinfo{author}{Mileti{\'c}, S.},
+  \bibinfo{author}{Heathcote, A.}, \bibinfo{author}{Forstmann, B.U.},
+  \bibinfo{author}{Brown, S.D.}, \bibinfo{year}{2024}b.
+\newblock \bibinfo{title}{Using group level factor models to resolve high
+  dimensionality in model-based sampling.}
+\newblock \bibinfo{journal}{Psychological Methods}
+  \DOIprefix\doi{10.1037/met0000618}.
+%Type = Book
+\bibitem[{Sutton and Barto(2018)}]{suttonReinforcementLearning2018}
+\bibinfo{author}{Sutton, R.S.}, \bibinfo{author}{Barto, A.G.},
+  \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{Reinforcement {{Learning}}: {{An Introduction}}}.
+\newblock \bibinfo{publisher}{MIT Press}.
+%Type = Article
+\bibitem[{Tanabe et~al.(2002)Tanabe, Miller, Tregellas, Freedman and
+  Meyer}]{tanabeComparisonDetrending2002}
+\bibinfo{author}{Tanabe, J.}, \bibinfo{author}{Miller, D.},
+  \bibinfo{author}{Tregellas, J.}, \bibinfo{author}{Freedman, R.},
+  \bibinfo{author}{Meyer, F.G.}, \bibinfo{year}{2002}.
+\newblock \bibinfo{title}{Comparison of {{Detrending Methods}} for {{Optimal
+  fMRI Preprocessing}}}.
+\newblock \bibinfo{journal}{NeuroImage} \bibinfo{volume}{15},
+  \bibinfo{pages}{902--907}.
+\newblock \DOIprefix\doi{10.1006/nimg.2002.1053}.
+%Type = Article
+\bibitem[{Teller(1984)}]{tellerLinkingPropositions1984}
+\bibinfo{author}{Teller, D.Y.}, \bibinfo{year}{1984}.
+\newblock \bibinfo{title}{Linking propositions}.
+\newblock \bibinfo{journal}{Vision Research} \bibinfo{volume}{24},
+  \bibinfo{pages}{1233--1246}.
+\newblock \DOIprefix\doi{10.1016/0042-6989(84)90178-0}.
+%Type = Book
+\bibitem[{Turner et~al.(2019)Turner, Forstmann and
+  Steyvers}]{turnerJointModels2019}
+\bibinfo{author}{Turner, B.M.}, \bibinfo{author}{Forstmann, B.U.},
+  \bibinfo{author}{Steyvers, M.}, \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Joint {{Models}} of {{Neural}} and {{Behavioral
+  Data}}}.
+\newblock Computational {{Approaches}} to {{Cognition}} and {{Perception}},
+  \bibinfo{publisher}{Springer International Publishing},
+  \bibinfo{address}{Cham}.
+\newblock \DOIprefix\doi{10.1007/978-3-030-03688-1}.
+%Type = Article
+\bibitem[{Turner et~al.(2013)Turner, Forstmann, Wagenmakers, Brown, Sederberg
+  and Steyvers}]{turnerBayesianFramework2013}
+\bibinfo{author}{Turner, B.M.}, \bibinfo{author}{Forstmann, B.U.},
+  \bibinfo{author}{Wagenmakers, E.J.}, \bibinfo{author}{Brown, S.D.},
+  \bibinfo{author}{Sederberg, P.B.}, \bibinfo{author}{Steyvers, M.},
+  \bibinfo{year}{2013}.
+\newblock \bibinfo{title}{A {{Bayesian}} framework for simultaneously modeling
+  neural and behavioral data}.
+\newblock \bibinfo{journal}{NeuroImage} \bibinfo{volume}{72},
+  \bibinfo{pages}{193--206}.
+\newblock \DOIprefix\doi{10.1016/j.neuroimage.2013.01.048}.
+%Type = Article
+\bibitem[{Turner et~al.(2017)Turner, Wang and
+  Merkle}]{turnerFactorAnalysis2017}
+\bibinfo{author}{Turner, B.M.}, \bibinfo{author}{Wang, T.},
+  \bibinfo{author}{Merkle, E.C.}, \bibinfo{year}{2017}.
+\newblock \bibinfo{title}{Factor analysis linking functions for simultaneously
+  modeling neural and behavioral data}.
+\newblock \bibinfo{journal}{NeuroImage} \bibinfo{volume}{153},
+  \bibinfo{pages}{28--48}.
+\newblock \DOIprefix\doi{10.1016/j.neuroimage.2017.03.044}.
+%Type = Article
+\bibitem[{{van Ravenzwaaij} et~al.(2018){van Ravenzwaaij}, Cassey and
+  Brown}]{vanravenzwaaijSimpleIntroduction2018}
+\bibinfo{author}{{van Ravenzwaaij}, D.}, \bibinfo{author}{Cassey, P.},
+  \bibinfo{author}{Brown, S.D.}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{A simple introduction to {{Markov Chain
+  Monte}}--{{Carlo}} sampling}.
+\newblock \bibinfo{journal}{Psychonomic Bulletin \& Review}
+  \bibinfo{volume}{25}, \bibinfo{pages}{143--154}.
+\newblock \DOIprefix\doi{10.3758/s13423-016-1015-8}.
+%Type = Article
+\bibitem[{Wagenmakers et~al.(2010)Wagenmakers, Lodewyckx, Kuriyal and
+  Grasman}]{wagenmakersBayesianHypothesis2010}
+\bibinfo{author}{Wagenmakers, E.J.}, \bibinfo{author}{Lodewyckx, T.},
+  \bibinfo{author}{Kuriyal, H.}, \bibinfo{author}{Grasman, R.},
+  \bibinfo{year}{2010}.
+\newblock \bibinfo{title}{Bayesian hypothesis testing for psychologists: {{A}}
+  tutorial on the {{Savage}}--{{Dickey}} method}.
+\newblock \bibinfo{journal}{Cognitive Psychology} \bibinfo{volume}{60},
+  \bibinfo{pages}{158--189}.
+\newblock \DOIprefix\doi{10.1016/j.cogpsych.2009.12.001}.
+%Type = Article
+\bibitem[{Wand et~al.(2011)Wand, Ormerod, Padoan and
+  Fuhrwirth}]{wandMeanField2011}
+\bibinfo{author}{Wand, M.}, \bibinfo{author}{Ormerod, J.},
+  \bibinfo{author}{Padoan, S.}, \bibinfo{author}{Fuhrwirth, R.},
+  \bibinfo{year}{2011}.
+\newblock \bibinfo{title}{Mean {{Field Variational Bayes}} for {{Elaborate
+  Distributions}}}.
+\newblock \bibinfo{journal}{Bayesian Analysis} \bibinfo{volume}{6}.
+\newblock \DOIprefix\doi{10.1214/11-BA631}.
+%Type = Article
+\bibitem[{Wilson and Collins(2019)}]{wilsonTenSimple2019}
+\bibinfo{author}{Wilson, R.C.}, \bibinfo{author}{Collins, A.G.},
+  \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Ten simple rules for the computational modeling of
+  behavioral data}.
+\newblock \bibinfo{journal}{eLife} \bibinfo{volume}{8},
+  \bibinfo{pages}{e49547}.
+\newblock \DOIprefix\doi{10.7554/eLife.49547}.
+%Type = Article
+\bibitem[{Zorzos et~al.(2021)Zorzos, Kakkos, Ventouras and
+  Matsopoulos}]{zorzosAdvancesElectrical2021}
+\bibinfo{author}{Zorzos, I.}, \bibinfo{author}{Kakkos, I.},
+  \bibinfo{author}{Ventouras, E.M.}, \bibinfo{author}{Matsopoulos, G.K.},
+  \bibinfo{year}{2021}.
+\newblock \bibinfo{title}{Advances in {{Electrical Source Imaging}}: {{A
+  Review}} of the {{Current Approaches}}, {{Applications}} and {{Challenges}}}.
+\newblock \bibinfo{journal}{Signals} \bibinfo{volume}{2},
+  \bibinfo{pages}{378--391}.
+\newblock \DOIprefix\doi{10.3390/signals2030024}.
+
+\end{thebibliography}

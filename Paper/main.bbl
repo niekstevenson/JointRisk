@@ -1,4 +1,4 @@
-\begin{thebibliography}{25}
+\begin{thebibliography}{68}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
 \providecommand{\url}[1]{\texttt{#1}}
 \providecommand{\href}[2]{#2}
@@ -12,11 +12,53 @@
 \providecommand{\bibinfo}[2]{#2}
 \ifx\xfnm\relax \def\xfnm[#1]{\unskip,\space#1}\fi
 %Type = Article
+\bibitem[{Ballard and McClure(2019)}]{ballardJointModeling2019}
+\bibinfo{author}{Ballard, I.C.}, \bibinfo{author}{McClure, S.M.}, \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Joint modeling of reaction times and choice improves parameter identifiability in reinforcement learning models}.
+\newblock \bibinfo{journal}{Journal of Neuroscience Methods} \bibinfo{volume}{317}, \bibinfo{pages}{37--44}.
+\newblock \DOIprefix\doi{10.1016/j.jneumeth.2019.01.006}.
+%Type = Article
+\bibitem[{Barberis(2013)}]{barberisThirtyYears2013}
+\bibinfo{author}{Barberis, N.C.}, \bibinfo{year}{2013}.
+\newblock \bibinfo{title}{Thirty {{Years}} of {{Prospect Theory}} in {{Economics}}: {{A Review}} and {{Assessment}}}.
+\newblock \bibinfo{journal}{Journal of Economic Perspectives} \bibinfo{volume}{27}, \bibinfo{pages}{173--196}.
+\newblock \DOIprefix\doi{10.1257/jep.27.1.173}.
+%Type = Article
+\bibitem[{Bazin et~al.(2020)Bazin, Alkemade, Mulder, Henry and Forstmann}]{bazinMulticontrastAnatomical2020}
+\bibinfo{author}{Bazin, P.L.}, \bibinfo{author}{Alkemade, A.}, \bibinfo{author}{Mulder, M.J.}, \bibinfo{author}{Henry, A.G.}, \bibinfo{author}{Forstmann, B.U.}, \bibinfo{year}{2020}.
+\newblock \bibinfo{title}{Multi-contrast anatomical subcortical structures parcellation}.
+\newblock \bibinfo{journal}{eLife} \bibinfo{volume}{9}, \bibinfo{pages}{e59430}.
+\newblock \DOIprefix\doi{10.7554/eLife.59430}.
+%Type = Article
+\bibitem[{Brown and Heathcote(2008)}]{brownSimplestComplete2008}
+\bibinfo{author}{Brown, S.D.}, \bibinfo{author}{Heathcote, A.}, \bibinfo{year}{2008}.
+\newblock \bibinfo{title}{The simplest complete model of choice response time: {{Linear}} ballistic accumulation}.
+\newblock \bibinfo{journal}{Cognitive Psychology} \bibinfo{volume}{57}, \bibinfo{pages}{153--178}.
+\newblock \DOIprefix\doi{10.1016/j.cogpsych.2007.12.002}.
+%Type = Article
 \bibitem[{Bunzeck and D{\"u}zel(2006)}]{bunzeckAbsoluteCoding2006}
 \bibinfo{author}{Bunzeck, N.}, \bibinfo{author}{D{\"u}zel, E.}, \bibinfo{year}{2006}.
 \newblock \bibinfo{title}{Absolute {{Coding}} of {{Stimulus Novelty}} in the {{Human Substantia Nigra}}/{{VTA}}}.
 \newblock \bibinfo{journal}{Neuron} \bibinfo{volume}{51}, \bibinfo{pages}{369--379}.
 \newblock \DOIprefix\doi{10.1016/j.neuron.2006.06.021}.
+%Type = Article
+\bibitem[{Carter et~al.(2009)Carter, MacInnes, Huettel and Adcock}]{carterActivationVTA2009}
+\bibinfo{author}{Carter, R.M.}, \bibinfo{author}{MacInnes, J.J.}, \bibinfo{author}{Huettel, S.A.}, \bibinfo{author}{Adcock, R.A.}, \bibinfo{year}{2009}.
+\newblock \bibinfo{title}{Activation in the {{VTA}} and nucleus accumbens increases in anticipation of both gains and losses}.
+\newblock \bibinfo{journal}{Frontiers in Behavioral Neuroscience} \bibinfo{volume}{3}.
+\newblock \DOIprefix\doi{10.3389/neuro.08.021.2009}.
+%Type = Article
+\bibitem[{Chen et~al.(2017)Chen, Taylor, Haller, Kircanski, Stoddard, Pine, Leibenluft, Brotman and Cox}]{chenIntraclassCorrelation2017}
+\bibinfo{author}{Chen, G.}, \bibinfo{author}{Taylor, P.A.}, \bibinfo{author}{Haller, S.P.}, \bibinfo{author}{Kircanski, K.}, \bibinfo{author}{Stoddard, J.}, \bibinfo{author}{Pine, D.S.}, \bibinfo{author}{Leibenluft, E.}, \bibinfo{author}{Brotman, M.A.}, \bibinfo{author}{Cox, R.W.}, \bibinfo{year}{2017}.
+\newblock \bibinfo{title}{Intraclass correlation: {{Improved}} modeling approaches and applications for neuroimaging}.
+\newblock \bibinfo{journal}{Human Brain Mapping} \bibinfo{volume}{39}, \bibinfo{pages}{1187--1206}.
+\newblock \DOIprefix\doi{10.1002/hbm.23909}.
+%Type = Article
+\bibitem[{Cockburn et~al.(2022)Cockburn, Man, Cunningham and O'Doherty}]{cockburnNoveltyUncertainty2022}
+\bibinfo{author}{Cockburn, J.}, \bibinfo{author}{Man, V.}, \bibinfo{author}{Cunningham, W.A.}, \bibinfo{author}{O'Doherty, J.P.}, \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{Novelty and uncertainty regulate the balance between exploration and exploitation through distinct mechanisms in the human brain}.
+\newblock \bibinfo{journal}{Neuron} \bibinfo{volume}{110}, \bibinfo{pages}{2691--2702.e8}.
+\newblock \DOIprefix\doi{10.1016/j.neuron.2022.05.025}.
 %Type = Article
 \bibitem[{Costa et~al.(2014)Costa, Tran, Turchi and Averbeck}]{costaDopamineModulates2014}
 \bibinfo{author}{Costa, V.D.}, \bibinfo{author}{Tran, V.L.}, \bibinfo{author}{Turchi, J.}, \bibinfo{author}{Averbeck, B.B.}, \bibinfo{year}{2014}.
@@ -24,17 +66,52 @@
 \newblock \bibinfo{journal}{Behavioral Neuroscience} \bibinfo{volume}{128}, \bibinfo{pages}{556--566}.
 \newblock \DOIprefix\doi{10.1037/a0037128}.
 %Type = Article
+\bibitem[{Dayan and Daw(2008)}]{dayanDecisionTheory2008}
+\bibinfo{author}{Dayan, P.}, \bibinfo{author}{Daw, N.D.}, \bibinfo{year}{2008}.
+\newblock \bibinfo{title}{Decision theory, reinforcement learning, and the brain}.
+\newblock \bibinfo{journal}{Cognitive, Affective, \& Behavioral Neuroscience} \bibinfo{volume}{8}, \bibinfo{pages}{429--453}.
+\newblock \DOIprefix\doi{10.3758/CABN.8.4.429}.
+%Type = Article
+\bibitem[{{de Hollander} et~al.(2017){de Hollander}, Keuken, {van der Zwaag}, Forstmann and Trampel}]{dehollanderComparingFunctional2017}
+\bibinfo{author}{{de Hollander}, G.}, \bibinfo{author}{Keuken, M.C.}, \bibinfo{author}{{van der Zwaag}, W.}, \bibinfo{author}{Forstmann, B.U.}, \bibinfo{author}{Trampel, R.}, \bibinfo{year}{2017}.
+\newblock \bibinfo{title}{Comparing functional {{MRI}} protocols for small, iron-rich basal ganglia nuclei such as the subthalamic nucleus at 7 {{T}} and 3 {{T}}}.
+\newblock \bibinfo{journal}{Human Brain Mapping} \bibinfo{volume}{38}, \bibinfo{pages}{3226--3248}.
+\newblock \DOIprefix\doi{10.1002/hbm.23586}.
+%Type = Incollection
+\bibitem[{Donkin and Brown(2018)}]{donkinResponseTimes2018}
+\bibinfo{author}{Donkin, C.}, \bibinfo{author}{Brown, S.}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{Response {{Times}} and {{Decision}}-{{Making}}}, in: \bibinfo{booktitle}{Stevens' {{Handbook}} of {{Experimental Psychology}} and {{Cognitive Neuroscience}}}, pp. \bibinfo{pages}{1--33}.
+\newblock \DOIprefix\doi{10.1002/9781119170174.epcn509}.
+%Type = Article
 \bibitem[{Donkin et~al.(2009)Donkin, Brown and Heathcote}]{donkinOverconstraintResponse2009}
 \bibinfo{author}{Donkin, C.}, \bibinfo{author}{Brown, S.D.}, \bibinfo{author}{Heathcote, A.}, \bibinfo{year}{2009}.
 \newblock \bibinfo{title}{The overconstraint of response time models: {{Rethinking}} the scaling problem}.
 \newblock \bibinfo{journal}{Psychonomic Bulletin \& Review} \bibinfo{volume}{16}, \bibinfo{pages}{1129--1135}.
 \newblock \DOIprefix\doi{10.3758/PBR.16.6.1129}.
 %Type = Article
+\bibitem[{Feng et~al.(2022)Feng, Zhang, Peng, Yang, Wang, Wu and Zou}]{fengBrainNetworks2022}
+\bibinfo{author}{Feng, S.}, \bibinfo{author}{Zhang, M.}, \bibinfo{author}{Peng, Y.}, \bibinfo{author}{Yang, S.}, \bibinfo{author}{Wang, Y.}, \bibinfo{author}{Wu, X.}, \bibinfo{author}{Zou, F.}, \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{Brain networks under uncertainty: {{A}} coordinate-based meta-analysis of brain imaging studies}.
+\newblock \bibinfo{journal}{Journal of Affective Disorders} \bibinfo{volume}{319}, \bibinfo{pages}{627--637}.
+\newblock \DOIprefix\doi{10.1016/j.jad.2022.09.099}.
+%Type = Article
 \bibitem[{Fontanesi et~al.(2019)Fontanesi, Gluth, Spektor and Rieskamp}]{fontanesiReinforcementLearning2019}
 \bibinfo{author}{Fontanesi, L.}, \bibinfo{author}{Gluth, S.}, \bibinfo{author}{Spektor, M.S.}, \bibinfo{author}{Rieskamp, J.}, \bibinfo{year}{2019}.
 \newblock \bibinfo{title}{A reinforcement learning diffusion decision model for value-based decisions}.
 \newblock \bibinfo{journal}{Psychonomic Bulletin \& Review} \bibinfo{volume}{26}, \bibinfo{pages}{1099--1121}.
 \newblock \DOIprefix\doi{10.3758/s13423-018-1554-2}.
+%Type = Article
+\bibitem[{Forstmann et~al.(2017)Forstmann, {de Hollander}, {van Maanen}, Alkemade and Keuken}]{forstmannMechanisticUnderstanding2017}
+\bibinfo{author}{Forstmann, B.U.}, \bibinfo{author}{{de Hollander}, G.}, \bibinfo{author}{{van Maanen}, L.}, \bibinfo{author}{Alkemade, A.}, \bibinfo{author}{Keuken, M.C.}, \bibinfo{year}{2017}.
+\newblock \bibinfo{title}{Towards a mechanistic understanding of the human subcortex}.
+\newblock \bibinfo{journal}{Nature Reviews Neuroscience} \bibinfo{volume}{18}, \bibinfo{pages}{57--65}.
+\newblock \DOIprefix\doi{10.1038/nrn.2016.163}.
+%Type = Article
+\bibitem[{Frank et~al.(2004)Frank, Seeberger and O'Reilly}]{frankCarrotStick2004}
+\bibinfo{author}{Frank, M.J.}, \bibinfo{author}{Seeberger, L.C.}, \bibinfo{author}{O'Reilly, R.C.}, \bibinfo{year}{2004}.
+\newblock \bibinfo{title}{By {{Carrot}} or by {{Stick}}: {{Cognitive Reinforcement Learning}} in {{Parkinsonism}}}.
+\newblock \bibinfo{journal}{Science} \bibinfo{volume}{306}, \bibinfo{pages}{1940--1943}.
+\newblock \DOIprefix\doi{10.1126/science.1102941}.
 %Type = Article
 \bibitem[{Friston et~al.(1998)Friston, Fletcher, Josephs, Holmes, Rugg and Turner}]{fristonEventRelatedFMRI1998}
 \bibinfo{author}{Friston, K.}, \bibinfo{author}{Fletcher, P.}, \bibinfo{author}{Josephs, O.}, \bibinfo{author}{Holmes, A.}, \bibinfo{author}{Rugg, M.}, \bibinfo{author}{Turner, R.}, \bibinfo{year}{1998}.
@@ -54,17 +131,77 @@
 \newblock \bibinfo{journal}{Bayesian Analysis} \bibinfo{volume}{1}, \bibinfo{pages}{515--534}.
 \newblock \DOIprefix\doi{10.1214/06-BA117A}.
 %Type = Article
+\bibitem[{Gelman and Pardoe(2006)}]{GelmanBayesianMeasures2006}
+\bibinfo{author}{Gelman, A.}, \bibinfo{author}{Pardoe, I.}, \bibinfo{year}{2006}.
+\newblock \bibinfo{title}{Bayesian {{Measures}} of {{Explained Variance}} and {{Pooling}} in {{Multilevel}} ({{Hierarchical}}) {{Models}}}.
+\newblock \bibinfo{journal}{Technometrics} \bibinfo{volume}{48}, \bibinfo{pages}{241--251}.
+\newblock \DOIprefix\doi{10.1198/004017005000000517}.
+%Type = Article
+\bibitem[{Glover(1999)}]{gloverDeconvolutionImpulse1999}
+\bibinfo{author}{Glover, G.H.}, \bibinfo{year}{1999}.
+\newblock \bibinfo{title}{Deconvolution of {{Impulse Response}} in {{Event-Related BOLD fMRI1}}}.
+\newblock \bibinfo{journal}{NeuroImage} \bibinfo{volume}{9}, \bibinfo{pages}{416--429}.
+\newblock \DOIprefix\doi{10.1006/nimg.1998.0419}.
+%Type = Article
+\bibitem[{Groot et~al.(2024)Groot, Miletic, Isherwood, Tse, Habli, H{\aa}berg, Bazin, Mittner and Forstmann}]{grootHighresolution72024}
+\bibinfo{author}{Groot, J.M.}, \bibinfo{author}{Miletic, S.}, \bibinfo{author}{Isherwood, S.J.S.}, \bibinfo{author}{Tse, D.H.Y.}, \bibinfo{author}{Habli, S.}, \bibinfo{author}{H{\aa}berg, A.K.}, \bibinfo{author}{Bazin, P.L.}, \bibinfo{author}{Mittner, M.}, \bibinfo{author}{Forstmann, B.U.}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{A high-resolution 7 {{Tesla}} resting-state {{fMRI}} dataset optimized for studying the subcortex}.
+\newblock \bibinfo{journal}{Data in Brief} \bibinfo{volume}{55}, \bibinfo{pages}{110668}.
+\newblock \DOIprefix\doi{10.1016/j.dib.2024.110668}.
+%Type = Article
+\bibitem[{Hu et~al.(2025)Hu, Lepp{\"a}nen and Franco}]{huIntuitionDecision2025}
+\bibinfo{author}{Hu, T.}, \bibinfo{author}{Lepp{\"a}nen, I.}, \bibinfo{author}{Franco, L.A.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Intuition in {{Decision Making}}: {{Insights From Drift Diffusion Modeling}}}.
+\newblock \bibinfo{journal}{Journal of Behavioral Decision Making} \bibinfo{volume}{38}, \bibinfo{pages}{e70033}.
+\newblock \DOIprefix\doi{10.1002/bdm.70033}.
+%Type = Article
 \bibitem[{Huang and Wand(2013)}]{huangSimpleMarginally2013}
 \bibinfo{author}{Huang, A.}, \bibinfo{author}{Wand, M.P.}, \bibinfo{year}{2013}.
 \newblock \bibinfo{title}{Simple {{Marginally Noninformative Prior Distributions}} for {{Covariance Matrices}}}.
 \newblock \bibinfo{journal}{Bayesian Analysis} \bibinfo{volume}{8}, \bibinfo{pages}{439--452}.
 \newblock \DOIprefix\doi{10.1214/13-BA815}.
 %Type = Article
+\bibitem[{Isherwood et~al.(2023)Isherwood, Bazin, Mileti{\'c}, Stevenson, Trutti, Tse, Heathcote, Matzke, Innes, Habli, Soko{\l}owski, Alkemade, H{\aa}berg and Forstmann}]{isherwoodInvestigatingIntraIndividual2023}
+\bibinfo{author}{Isherwood, S.J.S.}, \bibinfo{author}{Bazin, {\relax PL}.}, \bibinfo{author}{Mileti{\'c}, S.}, \bibinfo{author}{Stevenson, N.R.}, \bibinfo{author}{Trutti, A.C.}, \bibinfo{author}{Tse, D.H.Y.}, \bibinfo{author}{Heathcote, A.}, \bibinfo{author}{Matzke, D.}, \bibinfo{author}{Innes, R.J.}, \bibinfo{author}{Habli, S.}, \bibinfo{author}{Soko{\l}owski, D.R.}, \bibinfo{author}{Alkemade, A.}, \bibinfo{author}{H{\aa}berg, A.K.}, \bibinfo{author}{Forstmann, B.U.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{Investigating {{Intra-Individual Networks}} of {{Response Inhibition}} and {{Interference Resolution}} using {{7T MRI}}}.
+\newblock \bibinfo{journal}{NeuroImage} \bibinfo{volume}{271}, \bibinfo{pages}{119988}.
+\newblock \DOIprefix\doi{10.1016/j.neuroimage.2023.119988}.
+%Type = Article
+\bibitem[{Johnson and Busemeyer(2016)}]{johnsonComputationalModel2016}
+\bibinfo{author}{Johnson, J.G.}, \bibinfo{author}{Busemeyer, J.R.}, \bibinfo{year}{2016}.
+\newblock \bibinfo{title}{A computational model of the attention process in risky choice}.
+\newblock \bibinfo{journal}{Decision} \bibinfo{volume}{3}, \bibinfo{pages}{254--280}.
+\newblock \DOIprefix\doi{10.1037/dec0000050}.
+%Type = Article
+\bibitem[{Jung et~al.(2018)Jung, Lee, Lerman and Kable}]{jungAmygdalaFunctional2018}
+\bibinfo{author}{Jung, W.H.}, \bibinfo{author}{Lee, S.}, \bibinfo{author}{Lerman, C.}, \bibinfo{author}{Kable, J.W.}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{Amygdala {{Functional}} and {{Structural Connectivity Predicts Individual Risk Tolerance}}}.
+\newblock \bibinfo{journal}{Neuron} \bibinfo{volume}{98}, \bibinfo{pages}{394--404.e4}.
+\newblock \DOIprefix\doi{10.1016/j.neuron.2018.03.019}.
+%Type = Article
 \bibitem[{Kafkas and Montaldi(2018)}]{kafkasHowMemory2018}
 \bibinfo{author}{Kafkas, A.}, \bibinfo{author}{Montaldi, D.}, \bibinfo{year}{2018}.
 \newblock \bibinfo{title}{How do memory systems detect and respond to novelty?}
 \newblock \bibinfo{journal}{Neuroscience Letters} \bibinfo{volume}{680}, \bibinfo{pages}{60--68}.
 \newblock \DOIprefix\doi{10.1016/j.neulet.2018.01.053}.
+%Type = Article
+\bibitem[{Kahneman and Tversky(1979)}]{kahnemanProspectTheory1979}
+\bibinfo{author}{Kahneman, D.}, \bibinfo{author}{Tversky, A.}, \bibinfo{year}{1979}.
+\newblock \bibinfo{title}{Prospect {{Theory}}: {{An Analysis}} of {{Decision}} under {{Risk}}}.
+\newblock \bibinfo{journal}{Econometrica} \bibinfo{volume}{47}, \bibinfo{pages}{263--291}.
+\newblock \DOIprefix\doi{10.2307/1914185}, \href{http://arxiv.org/abs/1914185}{\tt arXiv:1914185}.
+%Type = Article
+\bibitem[{Kim et~al.(2025)Kim, Zangemeister, Tobler, Schultz and Grabenhorst}]{kimSocialRisk2025}
+\bibinfo{author}{Kim, J.C.}, \bibinfo{author}{Zangemeister, L.}, \bibinfo{author}{Tobler, P.N.}, \bibinfo{author}{Schultz, W.}, \bibinfo{author}{Grabenhorst, F.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Social {{Risk Coding}} by {{Amygdala Activity}} and {{Connectivity}} with the {{Dorsal Anterior Cingulate Cortex}}}.
+\newblock \bibinfo{journal}{The Journal of Neuroscience} \bibinfo{volume}{45}, \bibinfo{pages}{e1149242024}.
+\newblock \DOIprefix\doi{10.1523/JNEUROSCI.1149-24.2024}.
+%Type = Article
+\bibitem[{Kohno et~al.(2014)Kohno, Morales, Ghahremani, Hellemann and London}]{kohnoRiskyDecision2014}
+\bibinfo{author}{Kohno, M.}, \bibinfo{author}{Morales, A.M.}, \bibinfo{author}{Ghahremani, D.G.}, \bibinfo{author}{Hellemann, G.}, \bibinfo{author}{London, E.D.}, \bibinfo{year}{2014}.
+\newblock \bibinfo{title}{Risky decision making, prefrontal cortex, and mesocorticolimbic functional connectivity in methamphetamine dependence}.
+\newblock \bibinfo{journal}{JAMA psychiatry} \bibinfo{volume}{71}, \bibinfo{pages}{812--820}.
+\newblock \DOIprefix\doi{10.1001/jamapsychiatry.2014.399}.
 %Type = Article
 \bibitem[{Krebs et~al.(2011)Krebs, Heipertz, Schuetze and Duzel}]{krebsNoveltyIncreases2011}
 \bibinfo{author}{Krebs, R.M.}, \bibinfo{author}{Heipertz, D.}, \bibinfo{author}{Schuetze, H.}, \bibinfo{author}{Duzel, E.}, \bibinfo{year}{2011}.
@@ -78,8 +215,14 @@
 \newblock \bibinfo{journal}{Psychonomic Bulletin \& Review} \bibinfo{volume}{28}, \bibinfo{pages}{20--39}.
 \newblock \DOIprefix\doi{10.3758/s13423-020-01774-z}.
 %Type = Article
-\bibitem[{Mileti{\'c} et~al.(2020)Mileti{\'c}, Boag and Forstmann}]{mileticMutualBenefits2020}
-\bibinfo{author}{Mileti{\'c}, S.}, \bibinfo{author}{Boag, R.J.}, \bibinfo{author}{Forstmann, B.U.}, \bibinfo{year}{2020}.
+\bibitem[{Mileti{\'c} et~al.(2020a)Mileti{\'c}, Bazin, Weiskopf, {van der Zwaag}, Forstmann and Trampel}]{mileticFMRIProtocol2020}
+\bibinfo{author}{Mileti{\'c}, S.}, \bibinfo{author}{Bazin, P.L.}, \bibinfo{author}{Weiskopf, N.}, \bibinfo{author}{{van der Zwaag}, W.}, \bibinfo{author}{Forstmann, B.U.}, \bibinfo{author}{Trampel, R.}, \bibinfo{year}{2020}a.
+\newblock \bibinfo{title}{{{fMRI}} protocol optimization for simultaneously studying small subcortical and cortical areas at 7~\hspace{0pt}{{T}}}.
+\newblock \bibinfo{journal}{NeuroImage} \bibinfo{volume}{219}, \bibinfo{pages}{116992}.
+\newblock \DOIprefix\doi{10.1016/j.neuroimage.2020.116992}.
+%Type = Article
+\bibitem[{Mileti{\'c} et~al.(2020b)Mileti{\'c}, Boag and Forstmann}]{mileticMutualBenefits2020}
+\bibinfo{author}{Mileti{\'c}, S.}, \bibinfo{author}{Boag, R.J.}, \bibinfo{author}{Forstmann, B.U.}, \bibinfo{year}{2020}b.
 \newblock \bibinfo{title}{Mutual benefits: {{Combining}} reinforcement learning with sequential sampling models}.
 \newblock \bibinfo{journal}{Neuropsychologia} \bibinfo{volume}{136}, \bibinfo{pages}{107261}.
 \newblock \DOIprefix\doi{10.1016/j.neuropsychologia.2019.107261}.
@@ -96,11 +239,63 @@
 \newblock \bibinfo{journal}{Proceedings of the National Academy of Sciences} \bibinfo{volume}{122}, \bibinfo{pages}{e2502269122}.
 \newblock \DOIprefix\doi{10.1073/pnas.2502269122}.
 %Type = Article
+\bibitem[{Nilsson et~al.(2011)Nilsson, Rieskamp and Wagenmakers}]{nilssonHierarchicalBayesian2011}
+\bibinfo{author}{Nilsson, H.}, \bibinfo{author}{Rieskamp, J.}, \bibinfo{author}{Wagenmakers, E.J.}, \bibinfo{year}{2011}.
+\newblock \bibinfo{title}{Hierarchical {{Bayesian}} parameter estimation for cumulative prospect theory}.
+\newblock \bibinfo{journal}{Journal of Mathematical Psychology} \bibinfo{volume}{55}, \bibinfo{pages}{84--93}.
+\newblock \DOIprefix\doi{10.1016/j.jmp.2010.08.006}.
+%Type = Article
+\bibitem[{Orsini et~al.(2015)Orsini, Moorman, Young, Setlow and Floresco}]{orsiniNeuralMechanisms2015}
+\bibinfo{author}{Orsini, C.A.}, \bibinfo{author}{Moorman, D.E.}, \bibinfo{author}{Young, J.W.}, \bibinfo{author}{Setlow, B.}, \bibinfo{author}{Floresco, S.B.}, \bibinfo{year}{2015}.
+\newblock \bibinfo{title}{Neural mechanisms regulating different forms of risk-related decision-making: {{Insights}} from animal models}.
+\newblock \bibinfo{journal}{Neuroscience and biobehavioral reviews} \bibinfo{volume}{58}, \bibinfo{pages}{147--167}.
+\newblock \DOIprefix\doi{10.1016/j.neubiorev.2015.04.009}.
+%Type = Article
+\bibitem[{Palestro et~al.(2018)Palestro, Bahg, Sederberg, Lu, Steyvers and Turner}]{palestroTutorialJoint2018}
+\bibinfo{author}{Palestro, J.J.}, \bibinfo{author}{Bahg, G.}, \bibinfo{author}{Sederberg, P.B.}, \bibinfo{author}{Lu, Z.L.}, \bibinfo{author}{Steyvers, M.}, \bibinfo{author}{Turner, B.M.}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{A tutorial on joint models of neural and behavioral measures of cognition}.
+\newblock \bibinfo{journal}{Journal of Mathematical Psychology} \bibinfo{volume}{84}, \bibinfo{pages}{20--48}.
+\newblock \DOIprefix\doi{10.1016/j.jmp.2018.03.003}.
+%Type = Article
 \bibitem[{Pedersen et~al.(2017)Pedersen, Frank and Biele}]{pedersenDriftDiffusion2017}
 \bibinfo{author}{Pedersen, M.L.}, \bibinfo{author}{Frank, M.J.}, \bibinfo{author}{Biele, G.}, \bibinfo{year}{2017}.
 \newblock \bibinfo{title}{The drift diffusion model as the choice rule in reinforcement learning}.
 \newblock \bibinfo{journal}{Psychonomic Bulletin \& Review} \bibinfo{volume}{24}, \bibinfo{pages}{1234--1251}.
 \newblock \DOIprefix\doi{10.3758/s13423-016-1199-y}.
+%Type = Article
+\bibitem[{Poisson et~al.(2021)Poisson, Engel and Saunders}]{poissonDopamineCircuit2021}
+\bibinfo{author}{Poisson, C.L.}, \bibinfo{author}{Engel, L.}, \bibinfo{author}{Saunders, B.T.}, \bibinfo{year}{2021}.
+\newblock \bibinfo{title}{Dopamine {{Circuit Mechanisms}} of {{Addiction-Like Behaviors}}}.
+\newblock \bibinfo{journal}{Frontiers in Neural Circuits} \bibinfo{volume}{15}.
+\newblock \DOIprefix\doi{10.3389/fncir.2021.752420}.
+%Type = Inproceedings
+\bibitem[{Prashanth et~al.(2015)Prashanth, Jie, Fu, Marcus and Szepesvari}]{prashanthCumulativeProspect2015}
+\bibinfo{author}{Prashanth, L.}, \bibinfo{author}{Jie, C.}, \bibinfo{author}{Fu, M.}, \bibinfo{author}{Marcus, S.}, \bibinfo{author}{Szepesvari, C.}, \bibinfo{year}{2015}.
+\newblock \bibinfo{title}{Cumulative {{Prospect Theory Meets Reinforcement Learning}}: {{Prediction}} and {{Control}}}, in: \bibinfo{booktitle}{International {{Conference}} on {{Machine Learning}}}.
+%Type = Article
+\bibitem[{Ratcliff(1978)}]{ratcliffTheoryMemory1978}
+\bibinfo{author}{Ratcliff, R.}, \bibinfo{year}{1978}.
+\newblock \bibinfo{title}{A theory of memory retrieval}.
+\newblock \bibinfo{journal}{Psychological Review} \bibinfo{volume}{85}, \bibinfo{pages}{59--108}.
+\newblock \DOIprefix\doi{10.1037/0033-295X.85.2.59}.
+%Type = Article
+\bibitem[{Ratcliff and McKoon(2008)}]{ratcliffDiffusionDecision2008}
+\bibinfo{author}{Ratcliff, R.}, \bibinfo{author}{McKoon, G.}, \bibinfo{year}{2008}.
+\newblock \bibinfo{title}{The {{Diffusion Decision Model}}: {{Theory}} and {{Data}} for {{Two-Choice Decision Tasks}}}.
+\newblock \bibinfo{journal}{Neural computation} \bibinfo{volume}{20}, \bibinfo{pages}{873--922}.
+\newblock \DOIprefix\doi{10.1162/neco.2008.12-06-420}.
+%Type = Article
+\bibitem[{Rouder and Haaf(2019)}]{rouderPsychometricsIndividual2019}
+\bibinfo{author}{Rouder, J.N.}, \bibinfo{author}{Haaf, J.M.}, \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{A psychometrics of individual differences in experimental tasks}.
+\newblock \bibinfo{journal}{Psychonomic Bulletin \& Review} \bibinfo{volume}{26}, \bibinfo{pages}{452--467}.
+\newblock \DOIprefix\doi{10.3758/s13423-018-1558-y}.
+%Type = Article
+\bibitem[{Schreuders et~al.(2018)Schreuders, Braams, Blankenstein, Peper, G{\"u}ro{\u g}lu and Crone}]{schreudersContributionsReward2018}
+\bibinfo{author}{Schreuders, E.}, \bibinfo{author}{Braams, B.R.}, \bibinfo{author}{Blankenstein, N.E.}, \bibinfo{author}{Peper, J.S.}, \bibinfo{author}{G{\"u}ro{\u g}lu, B.}, \bibinfo{author}{Crone, E.A.}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{Contributions of {{Reward Sensitivity}} to {{Ventral Striatum Activity Across Adolescence}} and {{Early Adulthood}}}.
+\newblock \bibinfo{journal}{Child Development} \bibinfo{volume}{89}, \bibinfo{pages}{797--810}.
+\newblock \DOIprefix\doi{10.1111/cdev.13056}.
 %Type = Article
 \bibitem[{Schultz(2010)}]{schultzDopamineSignals2010}
 \bibinfo{author}{Schultz, W.}, \bibinfo{year}{2010}.
@@ -114,10 +309,50 @@
 \newblock \bibinfo{journal}{Brain} \bibinfo{volume}{141}, \bibinfo{pages}{1545--1557}.
 \newblock \DOIprefix\doi{10.1093/brain/awy048}.
 %Type = Article
-\bibitem[{Stevenson et~al.(2024)Stevenson, Innes, Gronau, Mileti{\'c}, Heathcote, Forstmann and Brown}]{stevensonUsingGroup2024}
-\bibinfo{author}{Stevenson, N.}, \bibinfo{author}{Innes, R.J.}, \bibinfo{author}{Gronau, Q.F.}, \bibinfo{author}{Mileti{\'c}, S.}, \bibinfo{author}{Heathcote, A.}, \bibinfo{author}{Forstmann, B.U.}, \bibinfo{author}{Brown, S.D.}, \bibinfo{year}{2024}.
+\bibitem[{Shahar et~al.(2019)Shahar, Hauser, Moutoussis, Moran, Keramati, {NSPN consortium} and Dolan}]{shaharImprovingReliability2019}
+\bibinfo{author}{Shahar, N.}, \bibinfo{author}{Hauser, T.U.}, \bibinfo{author}{Moutoussis, M.}, \bibinfo{author}{Moran, R.}, \bibinfo{author}{Keramati, M.}, \bibinfo{author}{{NSPN consortium}}, \bibinfo{author}{Dolan, R.J.}, \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Improving the reliability of model-based decision-making estimates in the two-stage decision task with reaction-times and drift-diffusion modeling}.
+\newblock \bibinfo{journal}{PLOS Computational Biology} \bibinfo{volume}{15}, \bibinfo{pages}{e1006803}.
+\newblock \DOIprefix\doi{10.1371/journal.pcbi.1006803}.
+%Type = Article
+\bibitem[{Smith et~al.(2009)Smith, Mitchell, Hardin, Jazbec, Fridberg, Blair and Ernst}]{smithNeuralSubstrates2009}
+\bibinfo{author}{Smith, B.W.}, \bibinfo{author}{Mitchell, D.G.V.}, \bibinfo{author}{Hardin, M.G.}, \bibinfo{author}{Jazbec, S.}, \bibinfo{author}{Fridberg, D.}, \bibinfo{author}{Blair, R.J.R.}, \bibinfo{author}{Ernst, M.}, \bibinfo{year}{2009}.
+\newblock \bibinfo{title}{Neural substrates of reward magnitude, probability, and risk during a wheel of fortune decision-making task}.
+\newblock \bibinfo{journal}{NeuroImage} \bibinfo{volume}{44}, \bibinfo{pages}{600--609}.
+\newblock \DOIprefix\doi{10.1016/j.neuroimage.2008.08.016}.
+%Type = Article
+\bibitem[{Spektor and Kellen(2018)}]{spektorRelativeMerit2018}
+\bibinfo{author}{Spektor, M.S.}, \bibinfo{author}{Kellen, D.}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{The relative merit of empirical priors in non-identifiable and sloppy models: {{Applications}} to models of learning and decision-making}.
+\newblock \bibinfo{journal}{Psychonomic Bulletin \& Review} \bibinfo{volume}{25}, \bibinfo{pages}{2047--2068}.
+\newblock \DOIprefix\doi{10.3758/s13423-018-1446-5}.
+%Type = Misc
+\bibitem[{Stevenson et~al.(2024a)Stevenson, Donzallaz, Innes, Forstmann, Matzke and Heathcote}]{stevensonEMC2Package2024}
+\bibinfo{author}{Stevenson, N.}, \bibinfo{author}{Donzallaz, M.C.}, \bibinfo{author}{Innes, R.}, \bibinfo{author}{Forstmann, B.}, \bibinfo{author}{Matzke, D.}, \bibinfo{author}{Heathcote, A.}, \bibinfo{year}{2024}a.
+\newblock \bibinfo{title}{{{EMC2}}: {{An R Package}} for cognitive models of choice}.
+\newblock \DOIprefix\doi{10.31234/osf.io/2e4dq}.
+%Type = Article
+\bibitem[{Stevenson et~al.(2024b)Stevenson, Innes, Gronau, Mileti{\'c}, Heathcote, Forstmann and Brown}]{stevensonUsingGroup2024}
+\bibinfo{author}{Stevenson, N.}, \bibinfo{author}{Innes, R.J.}, \bibinfo{author}{Gronau, Q.F.}, \bibinfo{author}{Mileti{\'c}, S.}, \bibinfo{author}{Heathcote, A.}, \bibinfo{author}{Forstmann, B.U.}, \bibinfo{author}{Brown, S.D.}, \bibinfo{year}{2024}b.
 \newblock \bibinfo{title}{Using group level factor models to resolve high dimensionality in model-based sampling.}
 \newblock \bibinfo{journal}{Psychological Methods} \DOIprefix\doi{10.1037/met0000618}.
+%Type = Book
+\bibitem[{Sutton and Barto(2018)}]{suttonReinforcementLearning2018}
+\bibinfo{author}{Sutton, R.S.}, \bibinfo{author}{Barto, A.G.}, \bibinfo{year}{2018}.
+\newblock \bibinfo{title}{Reinforcement {{Learning}}: {{An Introduction}}}.
+\newblock \bibinfo{publisher}{MIT Press}.
+%Type = Article
+\bibitem[{Timashkov et~al.(2025)Timashkov, Anderson and Zinchenko}]{timashkovNeuralCorrelates2025}
+\bibinfo{author}{Timashkov, A.}, \bibinfo{author}{Anderson, S.}, \bibinfo{author}{Zinchenko, O.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Neural correlates of uncertainty processing: Meta-analysis of {{fMRI}} studies}.
+\newblock \bibinfo{journal}{Frontiers in Neuroscience} \bibinfo{volume}{19}.
+\newblock \DOIprefix\doi{10.3389/fnins.2025.1662272}.
+%Type = Article
+\bibitem[{Trutti et~al.(2025)Trutti, Sjoerds, Boag, Walstra, Mileti{\'c}, Isherwood, Bazin, Hommel, Habli, Tse, H{\aa}berg and Forstmann}]{truttiInvestigatingWorking2025}
+\bibinfo{author}{Trutti, A.C.}, \bibinfo{author}{Sjoerds, Z.}, \bibinfo{author}{Boag, R.J.}, \bibinfo{author}{Walstra, S.L.}, \bibinfo{author}{Mileti{\'c}, S.}, \bibinfo{author}{Isherwood, S.J.}, \bibinfo{author}{Bazin, P.L.}, \bibinfo{author}{Hommel, B.}, \bibinfo{author}{Habli, S.}, \bibinfo{author}{Tse, D.H.}, \bibinfo{author}{H{\aa}berg, A.K.}, \bibinfo{author}{Forstmann, B.U.}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Investigating working memory updating processes of the human subcortex using {{7T MRI}}}.
+\newblock \bibinfo{journal}{eLife} \bibinfo{volume}{13}, \bibinfo{pages}{RP97874}.
+\newblock \DOIprefix\doi{10.7554/eLife.97874}.
 %Type = Article
 \bibitem[{Tuerlinckx and Boeck(2005)}]{tuerlinckxTwoInterpretations2005}
 \bibinfo{author}{Tuerlinckx, F.}, \bibinfo{author}{Boeck, P.D.}, \bibinfo{year}{2005}.
@@ -136,6 +371,12 @@
 \newblock \bibinfo{title}{Approaches to analysis in model-based cognitive neuroscience}.
 \newblock \bibinfo{journal}{Journal of Mathematical Psychology} \bibinfo{volume}{76}, \bibinfo{pages}{65--79}.
 \newblock \DOIprefix\doi{10.1016/j.jmp.2016.01.001}.
+%Type = Book
+\bibitem[{Turner et~al.(2019)Turner, Forstmann and Steyvers}]{turnerJointModels2019}
+\bibinfo{author}{Turner, B.M.}, \bibinfo{author}{Forstmann, B.U.}, \bibinfo{author}{Steyvers, M.}, \bibinfo{year}{2019}.
+\newblock \bibinfo{title}{Joint {{Models}} of {{Neural}} and {{Behavioral Data}}}.
+\newblock Computational {{Approaches}} to {{Cognition}} and {{Perception}}, \bibinfo{publisher}{Springer International Publishing}, \bibinfo{address}{Cham}.
+\newblock \DOIprefix\doi{10.1007/978-3-030-03688-1}.
 %Type = Article
 \bibitem[{Turner et~al.(2013)Turner, Forstmann, Wagenmakers, Brown, Sederberg and Steyvers}]{turnerBayesianFramework2013}
 \bibinfo{author}{Turner, B.M.}, \bibinfo{author}{Forstmann, B.U.}, \bibinfo{author}{Wagenmakers, E.J.}, \bibinfo{author}{Brown, S.D.}, \bibinfo{author}{Sederberg, P.B.}, \bibinfo{author}{Steyvers, M.}, \bibinfo{year}{2013}.
@@ -149,6 +390,12 @@
 \newblock \bibinfo{journal}{Psychological Review} \bibinfo{volume}{122}, \bibinfo{pages}{312--336}.
 \newblock \DOIprefix\doi{10.1037/a0038894}.
 %Type = Article
+\bibitem[{Tymula et~al.(2023)Tymula, Wang, Imaizumi, Kawai, Kunimatsu, Matsumoto and Yamada}]{tymulaDynamicProspect2023}
+\bibinfo{author}{Tymula, A.}, \bibinfo{author}{Wang, X.}, \bibinfo{author}{Imaizumi, Y.}, \bibinfo{author}{Kawai, T.}, \bibinfo{author}{Kunimatsu, J.}, \bibinfo{author}{Matsumoto, M.}, \bibinfo{author}{Yamada, H.}, \bibinfo{year}{2023}.
+\newblock \bibinfo{title}{Dynamic prospect theory: {{Two}} core decision theories coexist in the gambling behavior of monkeys and humans}.
+\newblock \bibinfo{journal}{Science Advances} \bibinfo{volume}{9}, \bibinfo{pages}{eade7972}.
+\newblock \DOIprefix\doi{10.1126/sciadv.ade7972}.
+%Type = Article
 \bibitem[{Wand et~al.(2011)Wand, Ormerod, Padoan and Fuhrwirth}]{wandMeanField2011}
 \bibinfo{author}{Wand, M.}, \bibinfo{author}{Ormerod, J.}, \bibinfo{author}{Padoan, S.}, \bibinfo{author}{Fuhrwirth, R.}, \bibinfo{year}{2011}.
 \newblock \bibinfo{title}{Mean {{Field Variational Bayes}} for {{Elaborate Distributions}}}.
@@ -160,5 +407,11 @@
 \newblock \bibinfo{title}{Dopamine encoding of novelty facilitates efficient uncertainty-driven exploration}.
 \newblock \bibinfo{journal}{PLOS Computational Biology} \bibinfo{volume}{20}, \bibinfo{pages}{e1011516}.
 \newblock \DOIprefix\doi{10.1371/journal.pcbi.1011516}.
+%Type = Article
+\bibitem[{Zilker and Pachur(2022)}]{zilkerAttentionalTurn2022}
+\bibinfo{author}{Zilker, V.}, \bibinfo{author}{Pachur, T.}, \bibinfo{year}{2022}.
+\newblock \bibinfo{title}{Toward an attentional turn in research on risky choice}.
+\newblock \bibinfo{journal}{Frontiers in Psychology} \bibinfo{volume}{13}.
+\newblock \DOIprefix\doi{10.3389/fpsyg.2022.953008}.
 
 \end{thebibliography}

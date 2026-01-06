@@ -1,6 +1,6 @@
 rm(list = ls())
 library(EMC2)
-load("Main/final_model.RData")
+load("Analysis/Main/samples/final_model_tight_prior_2pargroups.RData")
 credint(emc)
 
 # Filter
@@ -59,6 +59,11 @@ p2 <- plot_bar(d2, expression(Delta[M]), ylims)
 p3 <- plot_bar(d3, expression(Delta[N]), ylims)
 
 p1 + p2 + p3 + plot_layout(nrow = 1)
+
+pdf(file = "Paper/figs/neural_main_effects.pdf", width = 4, height =10)
+p1 + p2 + p3 + plot_layout(nrow = 3)
+dev.off()
+
 
 # Get Bayes Factors
 interest <- rownames(res)[non_nuisance]

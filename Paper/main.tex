@@ -45,7 +45,7 @@
 \shortauthors{N Stevenson et~al.}
 
 % Main title of the paper
-\title [mode = title]{Neural correlates of risk: A joint modeling approach}                      
+\title [mode = title]{Joint models reveal neural and behavioral correlates of risk and novelty}                      
 
 % First author
 %
@@ -115,76 +115,50 @@ In this study, we explore the shared neural correlates of two distinct types of 
 Risk entails balances reward probability and reward magnitude. Novelty entails choosing between familiar and unfamiliar options. Both drive the decision-maker to choose between outcomes with varying degrees of uncertainty. To understand their commonalities, we approach both through a combined reinforcement learning and evidence accumulation framework. This model is subsequently combined in a joint model using fMRI data collected with a tailored ultra-high field 7 T fMRI imaging protocol. 
 \end{abstract}
 
-% Use if graphical abstract is present
-% \begin{graphicalabstract}
-% \includegraphics{figs/grabs.pdf}
-% \end{graphicalabstract}
 
-% Keywords
-% Each keyword is seperated by \sep
 \begin{keywords}
-Joint modelling \sep fMRI \sep Hierarchical Bayes \sep evidence accumulation models
+  Risky Decision Making \sep
+Joint Modelling \sep Ultra-High Field fMRI \sep Hierarchical Bayes \sep Evidence Accumulation Models
 \end{keywords}
 
 \maketitle
 
 \section{Introduction}
-Decision-making frequently involves navigating uncertainty. In psychology, a key distinction is drawn between uncertainty arising from \emph{novelty}, where an option's value is unknown and must be learned, and \emph{economic risk}, where decision-makers balance probabilities and returns of outcomes. In this paper, we integrate these perspectives using a novel paradigm, modelled using a combined reinforcement learning and evidence accumulation framework \citep{mileticNewModel2021,mileticMutualBenefits2020,fontanesiReinforcementLearning2019,turnerCommonRepresentational2019,pedersenDriftDiffusion2017, mcdougleModelingInfluence2021}. Furthermore, we collect ultra-high field fMRI data which is analyzed in conjunction with behavior in a hierarchical joint model of brain and behavior \citep{turnerApproachesAnalysis2017,turnerBayesianFramework2013,turnerInformingCognitive2015,stevensonUsingGroup2024,mileticJointModels2025}. 
+Decision-making frequently involves navigating uncertainty. In psychology, a key distinction is drawn between uncertainty arising from \emph{novelty}, where an option's value is unknown and must be learned, and \emph{risk}, where decision-makers balance probabilities and returns of outcomes. In this paper, we integrate these perspectives using a novel learning paradigm that manipulates risk and novelty orthogonally,  by varying the probability of success and the reward magnitude, as well as the famiarity of the presented stimuli. We propose a new decision-making model that combines the reinforcement learning and evidence accumulation framework \citep{mileticNewModel2021,mileticMutualBenefits2020,fontanesiReinforcementLearning2019,turnerCommonRepresentational2019,pedersenDriftDiffusion2017, mcdougleModelingInfluence2021}. Furthermore, we collect ultra-high field 7 Tesla (T) functional magnetic resonance imaging (fMRI) data which is analyzed in conjunction with the decision-making data in a Bayesian hierarchical joint model of brain and behavior \citep{turnerApproachesAnalysis2017,turnerBayesianFramework2013,turnerInformingCognitive2015,stevensonUsingGroup2024,mileticJointModels2025}. 
 
+\subsection{Cognitive Modelling}
+Different models of risky and novelty-driven decision-making have been proposed. Cumulative prospect theory  \citep[CPT;][]{barberisThirtyYears2013, kahnemanProspectTheory1979} accounts for systematic deviations from expected-value or expected-utility maximization by proposing that people subjectively transform both outcomes and probabilities, rather than evaluating them objectively. However, CPT is largely agnostic about the cognitive mechanisms that generate individual tendencies \citep{zilkerAttentionalTurn2022}.  In parallel, the reinforcement-learning framework \citep[RL;][]{frankCarrotStick2004,dayanDecisionTheory2008, suttonReinforcementLearning2018} provides a principled account of how internal representations of stimulus values are acquired from experience, and what value is attributed to novel stimuli. However, they typically rely on simple choice rules such as softmax. More importantly, both CPT and RL ignore the other component of choice: response times \citep{pedersenDriftDiffusion2017,mileticMutualBenefits2020}. 
 
-Neuroimaging work indicates partially overlapping yet dissociable circuits for novelty and risk.  Choices of novel options engage the substantia nigra/ventral tegmental area (SN/VTA), whose activity mirrors a reward prediction error that treats novelty itself as valuable \citep{schultzDopamineSignals2010,bunzeckAbsoluteCoding2006, sethiNeurocomputationalAccount2018, costaDopamineModulates2014,wangDopamineEncoding2024}.  The hippocampus partners with the SN/VTA in a loop that detects novelty \citep{bunzeckAbsoluteCoding2006,krebsNoveltyIncreases2011,kafkasHowMemory2018}.  By contrast, economic risk consistently elicits activation of the anterior insula and amygdala, regions associated with aversive arousal and loss anticipation \citep{Kuhnen2005,Hsu2005,Mohr2010}.  Ventral striatal activity precedes risk-seeking gambles, suggesting competing appetitive and aversive drives mediated by striatum and insula, respectively \citep{Kuhnen2005}.  Meta-analytic evidence corroborates this double dissociation: novelty manipulations cluster in SN/VTA–hippocampal circuits, whereas risk manipulations cluster in insula–amygdala circuits, with ventral striatum acting as a common reward hub \citep{Bartra2013,Bach2012}.
+Sophisticated models of decision-making have been developed that jointly account for choices and the response time distribution through an evidence accumulation framework \citep[EAM;][]{ratcliffDiffusionDecision2008,ratcliffTheoryMemory1978,brownSimplestComplete2008,donkinResponseTimes2018}. However, these models commonly ignore the non-stationarities present in learning tasks. Recently, hybrid reinforcement learning–evidence-accumulation (RL-EAM) models have been proposed that address this limitation by using RL to update internal response probabilities across trials while an evidence accumulation process serves as the choice rule \citep{mileticNewModel2021,mileticMutualBenefits2020,fontanesiReinforcementLearning2019,turnerCommonRepresentational2019,pedersenDriftDiffusion2017, mcdougleModelingInfluence2021}. Not only can the combined RL-EAM framework provide additional insights into the cognitive mechanisms underlying choice through the joint consideration of both choice and RT, but the richer source of information present in RTs can also help constrain and inform the parameters for reliable inference \citep{mileticMutualBenefits2020,mileticNewModel2021,ballardJointModeling2019,shaharImprovingReliability2019}, which is especially helpful, since both RL and CPT models to have identifiability issues \citep{nilssonHierarchicalBayesian2011,spektorRelativeMerit2018}. 
 
+Although combined reinforcement-learning CPT models exist \citep{prashanthCumulativeProspect2015,tymulaDynamicProspect2023}, the integration with EAMs is less straightforward, since both EAMs and CPT dictate how input values translate to choice outcomes.  However, recent papers suggest that the non-linearities captured by CPT can naturally emerge from the EAM framework \citep{johnsonComputationalModel2016, zilkerAttentionalTurn2022,huIntuitionDecision2025}. Here we draw on these recent advances and propose a model that captures the dynamics of learning response probabilities through a reinforcement learning model, while using an evidence accumulation model that can account for individual differences in probability weighting, reward magnitude weighting and choice consistency. 
+
+\subsection{Neural Perspectives}
+% I mostly focus on non-cortical contributions here, maybe some explanation here already why
+Neuroimaging evidence indicates that novelty seeking and risk taking rely on partially overlapping yet dissociable neural circuits. Choices involving novel options recruit the substantia nigra/ventral tegmental area (SN/VTA), generating dopaminergic activity that functions as a reward prediction error to treat novelty as intrinsically valuable \citep{schultzDopamineSignals2010,sethiNeurocomputationalAccount2018,costaDopamineModulates2014,wangDopamineEncoding2024}. Similarly, SN and VTA regulate risky choices by tracking reward valence \citep{carterActivationVTA2009}, where dopaminergic signaling actively modulates risk preferences by adjusting sensitivity to potential losses and punishments \citep{orsiniNeuralMechanisms2015, poissonDopamineCircuit2021}. These regions project to the nucleus accumbens, which integrates these signals and guides action selection in reward-motivated choices \citep{cockburnNoveltyUncertainty2022,schreudersContributionsReward2018,kohnoRiskyDecision2014}.
+
+However, novelty and risk also engage separate circuits. Various studies highlight the hippocampus in novelty detection, operating in close interaction with the SN/VTA circuit \citep{krebsNoveltyIncreases2011,kafkasHowMemory2018,bunzeckAbsoluteCoding2006}. Similarly in risky decison-making, the amygdala and anterior insula encode risk-associated variance, signaling caution during choices that trade probable low rewards against improbable high rewards \citep{smithNeuralSubstrates2009,jungAmygdalaFunctional2018,fengBrainNetworks2022,kimSocialRisk2025,timashkovNeuralCorrelates2025}.
 
 %Steve-o this is a minor rewrite of yours please check
-Additionally, these smaller and deeper, iron rich nuclei, including subcortical structures, are difficult to map with conventional 3T fMRI \citep{Forstmann2017}. To that end, we employed an ultra-high field 7 T fMRI protocol specifically optimized for subcortical imaging \citep{CITE_HOLLANDER_2017,CITE_GROOT_2023,CITE_GROOT_2024,CITE_ISHERWOOD_2023,CITE_LLOYD_2024,CITE_MILETIC_BAZIN_2020,CITE_MILETIC_KEUKEN_2022,CITE_TRUTTI_2024}. This protocol features a short echo time to account for the low T2* of iron-rich structures, small voxels to minimize partial volume effects, and a relatively high repetition time. In addition, we acquired multimodal quantitative anatomical MRI data to allow for the automated delineation of individual subcortical nuclei \citep{CITE_BAZIN_2020}. Leveraging these advances, we acquired 7T data with a short echo time, small voxels, and individualised segmentations of REGIONS.
-
-
-
-%\subsection{Novelty}
-%Computationally, novelty is often captured by assigning an intrinsic \emph{bonus} or optimistic prior value to unseen stimulus–action pairs, thereby promoting exploration \citep{Kakade2002}.  Directed exploration further scales with the decision horizon, indicating a prospective evaluation of information gain \citep{Daw2006,Cockburn2022}.  In contrast, economic risk is modelled by a subjective utility that discounts outcome variance or by probability-weighting functions that overweight small probabilities \citep{Hsu2005,Mohr2010}.  Individual differences in the size of the novelty bonus and in risk sensitivity are stable, heritable, and predictive of real-world behaviour \citep{Frank2009,Lee2018}.  Our task manipulates these two constructs orthogonally by introducing new symbols whose reward probabilities must be learned (novelty) and colour cues that vary reward magnitude at fixed probabilities (risk).
-
-%\subsection{Risk}
-
-%\subsection{Combined}
-%Previous work has investigated the interplay between novelty and risk, suggesting partially overlapping behavioral or trait \citep{mitchellRoleSocial2016, vandenbosAdolescentsDisplay2017,norburyDopamineModulates2013, macphersonChangesSensation2010}, and neural \citep{zhangNeuralCorrelates2024,wuBetterDevil2021,botelhoUncertaintyDeconstructed2023,timashkovNeuralCorrelates2025,fengBrainNetworks2022} signatures. 
-
-
-
-%\subsection{Subcortical contributions}
-%Something something dopamine
-
-
-%Tasks that manipulated both \citep{zhangNeuralCorrelates2024}
-
-
-\subsection{Computational modelling}
-Many models of reinforcement learning, CPT. Combining reinforcement learning with evidence accumulation models. CPT acts as the choice rule, whereas reinforcement learning models the value of the stimulus. In RL-EAM the EAM acts as the choice rule, whereas the reinforcement learning model the value of the stimulus. The combination of both is therefore not straightforward. Here we propose a model that maps latent constructs associated with risk taking to latent parameters of the model while keeping the RL framework to model stimulus value, and the EAM framework to model choice.
-
-\subsection{fMRI}
-
-
-Despite this convergence, the precise neural mechanisms of novelty and risk in humans remain elusive. 
+Unfortunately, these smaller and deeper, iron rich nuclei, including subcortical structures, are difficult to map with conventional 3T fMRI \citep{forstmannMechanisticUnderstanding2017}. To that end, we employed an ultra-high field 7 T fMRI protocol \citep{mileticFMRIProtocol2020} specifically optimized for subcortical imaging \citep{dehollanderComparingFunctional2017, grootHighresolution72024, isherwoodInvestigatingIntraIndividual2023,truttiInvestigatingWorking2025}. This protocol features a short echo time to account for the low T2* of iron-rich structures, small voxels to minimize partial volume effects, and a relatively high repetition time. In addition, we acquired multimodal quantitative anatomical MRI data to allow for the automated delineation of individual subcortical nuclei \citep{bazinMulticontrastAnatomical2020}. Leveraging these advances, we acquired 7T data with a short echo time, small voxels, and individualised segmentations of multiple subcortical nuclei.
 
 \subsection{Joint modelling}
-A second obstacle is statistical: standard two-stage model-based fMRI fits behavioural parameters first and then regresses them against neural data, ignoring parameter uncertainty and the reciprocal influence of the brain on behaviour.  Such attenuation biases effect sizes and undermines power, especially when neural signals are weak \citep{Gelman2006}.  To overcome this limitation we employ a fully Bayesian, hierarchical joint model that estimates cognitive and neural parameters simultaneously \citep{Turner2019a}.  Trial-wise latent variables from the reinforcement-learning model (novelty bonus, reward prediction error, subjective value) drive within-subject BOLD responses, while between-subject correlations quantify whether individuals with larger novelty bonuses or risk-aversion parameters show corresponding differences in subcortical activation.
+Signal quality is not the only challenge in linking brain and behavior: standard two-stage model-based fMRI fits behavioural parameters first and then regresses them against neural parameters, ignoring parameter uncertainty and the reciprocal influence of the brain on behaviour.  This unaccounted for uncertainty attenuates effect sizes and undermines power, especially with low signal-to-noise \citep{GelmanBayesianMeasures2006, rouderPsychometricsIndividual2019}, typical in fMRI data \citep{chenIntraclassCorrelation2017}.  To overcome this limitation we employ a Bayesian hierarchical joint model that estimates cognitive and neural parameters simultaneously \citep{stevensonUsingGroup2024,turnerBayesianFramework2013,turnerInformingCognitive2015,turnerJointModels2019,palestroTutorialJoint2018}.  Latent cognitive processes such as probability weighting, magnitude weighting, novelty weighting, and choice consistency are estimated using the RL-EAM, while neural parameters are estimated using the canonical HRF convolved GLM \citep{fristonEventRelatedFMRI1998,gloverDeconvolutionImpulse1999} from differences in BOLD signal as a function of experimental manipulations.
 
-This framework allows us to test three hypotheses.  First, we ask whether individual propensities for novelty seeking and risk taking are behaviourally correlated or independent.  Second, we examine whether these propensities map onto dissociable subcortical networks—SN/VTA–hippocampus for novelty, insula–amygdala for risk—or converge on shared hubs such as ventral striatum.  Finally, we assess how variability in subcortical coupling (e.g., SN/VTA–hippocampus connectivity) modulates exploration and gambling behaviour.  By uniting high-resolution imaging with joint computational modelling, this study investigates the relationships between risk-taking and novelty-seeking. 
-
-
-
+This joint model allows us to test the main effects of interest (e.g., is the VTA on average more active during trials with large magnitude differences?) that are typically of interest in fMRI analysis, as well as testing the relationship between the neural and cognitive parameters (e.g., do people that weight rewards more heavily show greater activation in the VTA?) through a shared hierarchical structure.
 
 \section{Methods}
 \subsection{Participants}
 \subsubsection{Pilot data}
 \subsubsection{Main Experiment}
 \subsection{Paradigm}
-The experimental paradigm employed an instrumental learning task. Participants completed two sessions each of 330 trials across six experimental blocks. The first block contained 30 trials, while subsequent blocks comprised 60 trials each. 
+We used an instrumental learning task. Participants completed two sessions each of 330 trials across six experimental blocks. The first block contained 30 trials, while subsequent blocks comprised 60 trials each. 
 
 The two sessions used different types of stimulus identities (Figure \ref{fig:trial_structure}). The ``symbol'' session used abstract symbols from the Agathodaimon font and the ``grid'' session used a 4×4 grid on which the location of a filled square was varied. Session order was counterbalanced across participants. Other experimental settings were identical across sessions.
 
-In each trial, participants chose between two stimuli that varied along two orthogonal dimensions: reward probability and reward magnitude. The reward probability associated with each stimulus was represented by the identity of the stimulus, while the reward magnitude was represented by the color of the stimulus. Each session comprised 12 unique stimulus identities that were associated with a fixed probability of reward (between 0.2 and 0.9). The magnitude of the reward was encoded by the color of the stimulus, which varied between 20 and 100 points, in steps of 5 (see Figure \ref{fig:stim_colors}). After each choice, the selected stimulus was highlighted and feedback (if reward was obtained and if so how much) was presented for the selected stimulus only. Both identity-probability and color-magnitude mappings were counterbalanced across participants. 
+In each trial, participants chose between two stimuli that varied along two orthogonal dimensions: reward probability and reward magnitude. The reward probability associated with each stimulus was represented by the identity of the stimulus, while the reward magnitude was represented by the color of the stimulus. Each session comprised 12 unique stimulus identities that were associated with a fixed probability of reward (between 0.2 and 0.9). The magnitude of the reward was encoded by the color of the stimulus, which varied between 20 and 100 points, in steps of 5 (see Figure \ref{fig:trial_structure}). After each choice, the selected stimulus was highlighted and feedback (if reward was obtained and if so how much) was presented for the selected stimulus only. Both identity-probability and color-magnitude mappings were counterbalanced across participants. 
 
-This design required participants to integrate both probability and magnitude information when making decisions. Additionally, the experiment comprised a structured introduction of novel stimuli to create varying levels of uncertainty. In the first (30 trials), participants encountered only two distinct stimuli, allowing them to establish stable probability estimates for these initial stimuli. The second block introduced two novel stimuli, making the total set of stimuli 4, of which 2 were presented on each trial. In blocks 3-6 (60 trials each), two previously encountered stimuli were replaced with two novel stimuli in each new block. This design systematically manipulated stimulus novelty as well as economic risk. Participants chose between stimuli that varied in novelty, probability and magnitude.
+This design required participants to integrate both probability and magnitude information when making decisions. Additionally, the experiment comprised a structured introduction of novel stimuli to create varying levels of famiarity. In the first (30 trials), participants encountered only two distinct stimuli, allowing them to establish stable probability estimates for these initial stimuli. The second block introduced two novel stimuli, making the total set of stimuli 4, of which 2 were presented on each trial. In blocks 3-6 (60 trials each), two previously encountered stimuli were replaced with two novel stimuli in each new block. 
 
 \begin{figure}[pos = H]
 \centering
@@ -200,7 +174,8 @@ This design required participants to integrate both probability and magnitude in
 \label{fig:trial_structure}
 \end{figure}
 
-Each trial took 8.28s. Event timing was jittered to decorrelate the BOLD response design matrix, by pseudo-randomly sampling the duration of each fixation cross from 0.5s, 1s, 1.5s and 2s. Additionally, 10\% null trials were included, during which the screen remained empty for an additional 8.28 s.
+
+Each trial took 8.28s, equal to 6 TRs. Event timing was jittered to decorrelate the BOLD response design matrix, by pseudo-randomly sampling the duration of each fixation cross from 0.5s, 1s, 1.5s and 2s. Additionally, 10\% null trials were included, during which the screen remained empty for an additional 8.28 s.
 
 \subsection{Cognitive Model}
 We used the pilot data for out of sample model development. We compared four alternative versions of the reinforcement learning advantage racing diffusion model (RL-ARD) developed by \cite{mileticNewModel2021}. Here we only describe the winning model, but the full set of models as well as model comparison results are available in the supplementary material.
@@ -224,7 +199,7 @@ v_R &= V_0 + B_m (M_R - M_L) + B_q (Q_t(s_R) - Q_t(s_L))
 \end{equation}
 Here, $V_0$ is the baseline drift rate, $B_M$ and $B_Q$ weight the contribution of magnitude and probability differences, respectively. Lastly, the evidence accumulation process is subject to diffusion noise $s$.
 
-EAMs are only identifiable if one parameter is constrained for scaling constraints \citep{donkinOverconstraintResponse2009}. The choice of constrained parameter, only influences model interpretability (model quality is the same). Here, we fixed the threshold level of evidence required for a response to 1. Typically, diffusion noise ($s$) is constrained instead, however, in our model $s$ can be interpreted as an exploration parameter, similar to how the inverse-temperature parameter $\beta$ in the softmax function is interpreted in RL models \citep{mileticMutualBenefits2020,tuerlinckxTwoInterpretations2005}. The higher $s$, the less deterministic the decision-maker is based on current evidence, leading to more exploration.
+EAMs are only identifiable if one parameter is constrained for scaling constraints \citep{donkinOverconstraintResponse2009}. The choice of constrained parameter, only influences model interpretability (model quality is the same). Here, we fixed the threshold level of evidence required for a response to a fixed value of 1. Typically, diffusion noise ($s$) is constrained instead, however, $s$ can be interpreted as a choice consistency parameter, similar to how the inverse-temperature parameter $\beta$ in the softmax function is interpreted in RL models \citep{mileticMutualBenefits2020,tuerlinckxTwoInterpretations2005}. The higher $s$, the less deterministic the decision-maker is based on current evidence, leading to more exploration. 
 
 To account for differences in stimulus processing between the 'symbols' and 'grids' sessions, we allowed the learning rate $\alpha$, and the weighting parameters $B_M$ and $B_Q$ to vary between sessions. This was implemented by estimating a base parameter and a difference parameter for each, such that for a parameter $\theta \in \{\alpha, B_M, B_Q\}$:
 \begin{equation}
@@ -234,7 +209,7 @@ To account for differences in stimulus processing between the 'symbols' and 'gri
 \theta_{\text{symbols}} &= \theta_{\text{base}} - \frac{1}{2}\theta_{\delta}
 \end{aligned}
 \end{equation}
-Lastly we estimated the non-decision time $t_0$, yielding a total of 10 free parameters ($Q_0$, $V_0$, $B_M$, $B_Q$, $\alpha$, $t_0$, $s$, $B_Q{_{\delta}}$, $B_M{_{\delta}}$, $\alpha{_{\delta}}$).
+Lastly we estimated the non-decision time $t_0$, yielding a total of 10 free parameters for the behavioral model ($Q_0$, $V_0$, $B_M$, $B_Q$, $\alpha$, $t_0$, $s$, $B_Q{_{\delta}}$, $B_M{_{\delta}}$, $\alpha{_{\delta}}$).
 
 \subsection{Neural Model}
 We used the general linear modelling (GLM) framework \citep{fristonStatisticalParametric1994,fristonEventRelatedFMRI1998} to model the BOLD response to experimental events.
@@ -248,69 +223,77 @@ We used the general linear modelling (GLM) framework \citep{fristonStatisticalPa
 
 Here, $y_r$ is the BOLD signal for ROI $r$, $x_{intercept}$ is the intercept term, with $\beta_{0_r}$ as the intercept parameter.
 
-The novelty (N), magnitude (M) and internal representation of probability (Q) differences between the two presented stimuli on a trial are modelled using contrast regressors $x_{M_{\Delta}}$, $x_{Q_{\Delta}}$, $x_{N_{\Delta}}$, with associated contrast parameters $\beta_{M_{\Delta_r}}$, $\beta_{Q_{\Delta_r}}$, $\beta_{N_{\Delta_r}}$. Lastly we accounted for task differences using a contrast regressor $x_{task_{\Delta}}$, which was constructed as in eq. \ref{eq:theta_diff}, and estimated  with task contrast parameter $\beta_{task_{\Delta_r}}$.
+The novelty (N), magnitude (M) and internal representation of probability (Q) differences between the two presented stimuli on a trial are modelled using contrast regressors $x_{M_{\Delta}}$, $x_{Q_{\Delta}}$, $x_{N_{\Delta}}$, with associated contrast parameters $\beta_{M_{\Delta_r}}$, $\beta_{Q_{\Delta_r}}$, $\beta_{N_{\Delta_r}}$.  Here $\epsilon_{r}$ was assumed to follow a normal distribution with mean 0 and standard deviation $\sigma_r$.
+
+Lastly we accounted for task differences using a contrast regressor $x_{task_{\Delta}}$, which was constructed as in eq. \ref{eq:theta_diff}, and estimated  with task contrast parameter $\beta_{task_{\Delta_r}}$.
 
 
 \subsection{Joint Model}
-
-
-
+Details about the hierarchical structure and the blocked covariance matrix
 
 
 
 
 
 \section{Results}
+There's also some pretty interesting effects in the neural ROIs as well, will dive in later. 
+
 
 \subsection{Behavioral main effects}
-The model was selected based on the pilot data, we then checked whether the winning model was able to predict the behavior of the main experiment using visual inspection of the model fit (Figure \ref{fig:behavioral_model_fit}).
-
-\begin{figure*}[pos = H]
+The model was selected based on the pilot data, we then checked whether the winning model was able to predict the behavior of the main experiment using inspection of the model fit (Figure \ref{fig:behavioral_model_fit}). !!!!These plots are slighlty oudated and also need a version of famiarity!!!!
+\begin{figure}[pos = H]
   \centering
-  \begin{subfigure}{\textwidth}
+  \begin{subfigure}{.5\textwidth}
     \centering
     \includegraphics[width=\textwidth]{figs/post_predict_rt.pdf}
-    \label{fig:behavioral_model_fit}
   \end{subfigure}
   
-  \begin{subfigure}{\textwidth}
+  \begin{subfigure}{.5\textwidth}
     \centering
     \includegraphics[width=\textwidth, trim=0 0 0 2cm, clip]{figs/post_predict_choice.pdf}
-    \label{fig:choice_model_fit}
   \end{subfigure}
   \caption{Model fit to the main experiment data. The top row shows the response time on the y-axis, the x-axis encodes the magnitude (left) and probability (right) of the chosen stimulus. The bottom row shows the proportion chosen (y-axis) as a function of the magnitude (left) and probability (right) of the stimulus. The model was able to capture the main effects of the experimental design.}
-\end{figure*}
+  \label{fig:behavioral_model_fit}
+\end{figure}
 
 \subsection{Neural main effects}
+SN and VTA behave as expected, higher for higher Q-values and lower for higher N differences (lower novelty, less interesting)
 
 
+\begin{figure}[pos = H]
+  \centering
+  \includegraphics[width=.5\textwidth]{figs/neural_main_effects.pdf}
+  \caption{Main effects of the experimental design on the BOLD signal in the neural ROIs.}
+  \label{fig:neural_main_effects}
+\end{figure}
 
-
+\newpage
 \subsection{Brain-Behavior correlations}
-We found a correlation between the following parameters:
-\begin{itemize}
-  \item $B_m$ and $s$: $(0.325, 0.598, 0.786)$
-  \item $B_m$ and VTA$|{M_\Delta}$: $(0.046, 0.484, 0.761)$
-  \item $B_m$ and THA$|{M_\Delta}$: $(0.064, 0.450, 0.722)$
-\end{itemize}
+We found credible correlations between the $Q_0$ parameter (see Figure \ref{fig:Q0_correlations}) and the $B_m$ parameter (see Figure \ref{fig:BM_correlations})
+ADD TABLE AND INTERPRETATION
 
-The correlation between the exploration parameter $s$ and the sensitivity to magnitude differences $B_m$ suggests that individuals that are more exploratory also tend to be more driven by the magnitude of the reward. Additionally, the correlation between $B_m$ and the sensitivity to magnitude differences in the VTA and THA suggests that individuals that are more sensitive to magnitude differences show increased VTA and THA activity as a response to the magnitude of the reward.
-
-
-We also found a correlation between the $B_q$ and the following regions:
-\begin{itemize}
-  \item Amg$|Q_\Delta$: $(0.128, 0.489, 0.756)$
-  \item Ca1$|Q_\Delta$: $(0.129, 0.498, 0.750)$
-  \item Ca23$|Q_\Delta$: $(0.130, 0.501, 0.754)$
-  \item Pu$|Q_\Delta$: $(0.003, 0.409, 0.710)$
-  \item Cau$|Q_\Delta$: $(0.047, 0.431, 0.705)$
-\end{itemize}
-
-These results suggest that individuals that are more sensitive to the difference in associated reward probability of the stimulus identity show increased activity in the Amg, Ca1, Ca23, Pu, and Cau in response to increased reward probability differences.
+\begin{figure*}[pos = H]
+    \centering
+    \includegraphics[width=\textwidth]{figs/beh|Bm.pdf}
+    \label{fig:BM_correlations}
+    \caption{Credible correlations between the magnitude weighting parameter and the other behavioral and neural parameters.}
+  \end{figure*}
+  
 
 
+
+
+The correlation between the exploration parameter $s$ and the sensitivity to magnitude differences $B_m$ suggests that individuals that are more exploratory also tend to be more driven by the magnitude of the reward. 
+
+\newpage
 \section{Discussion}
 
+  \begin{figure}[pos = H]
+    \centering
+    \includegraphics[width=.5\textwidth]{figs/beh|Q0.pdf}
+    \label{fig:Q0_correlations}
+    \caption{Credible correlations between the  internal representation of initial probability parameter and the other behavioral and neural parameters.}
+\end{figure}
 
 %% Loading bibliography style file
 %\bibliographystyle{model1-num-names}
@@ -343,7 +326,14 @@ The uniform prior on the correlations is appropriate when we do not have prior i
 
 Increasing \(A_p\) weakens the prior on the variances. Increasing \(v\) leads to more zero centered priors on the correlations whereas decreasing \(v\) leads to more prior support for correlations away from 0 in both directions.
 
+\section{Estimating Q-value differences}
+Note that the $\beta_{Q_{\Delta_r}}$ was constructed in two steps. First a joint model of brain and behavior was run that estimated the Q-values for each stimulus on each trial. The Q-values were then used to construct the contrast regressor $x_{Q_{\Delta}}$ in a second joint model. This unfortunately attenuates any correlation involving $\beta_{Q_{\Delta_r}}$, as measurement uncertainty in $Q$ values is ignored in the construction of the neural design matrix.  
 
+However, the alternative, using an on-the-fly estimate of Q in the MCMC sampling of the joint model requires reconstructing the design matrix for the neural model for each different MCMC sample (and particle see \citep{stevensonEMC2Package2024}). This becomes extremely computationally costly. Additionally, \textbf{EMC2} factorizes the likelihood landscape, such that individual-level neural and behavioral parameters are estimated using blockwise MCMC, the joint brain-behavior constraints are introduced through the group-level which serves as a dynamic prior for the individual-level parameter estimates. Breaking the block-wise MCMC update would substantially increase computational cost, and make it less likely to converge to a stable solution.
+
+
+\section{Priors}
+details about the priors
 
 \printcredits
 

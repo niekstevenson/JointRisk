@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.5.1)  5 JAN 2026 04:12
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.5.1)  6 JAN 2026 12:14
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -945,135 +945,81 @@ Package caption Info: End \AtBeginDocument code.
 \verbatim@out=\write5
 \openout5 = `main.abs'.
 
-LaTeX Font Info:    Trying to load font information for LS1+stixscr on input line 129.
+LaTeX Font Info:    Trying to load font information for LS1+stixscr on input line 124.
 (/usr/local/texlive/2025/texmf-dist/tex/latex/stix/ls1stixscr.fd
 File: ls1stixscr.fd 2015/04/17 v1.1.2-latex STIX script LS1 font definitions
 )
-LaTeX Font Info:    Trying to load font information for LS2+stixex on input line 129.
+LaTeX Font Info:    Trying to load font information for LS2+stixex on input line 124.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/stix/ls2stixex.fd
 File: ls2stixex.fd 2015/04/17 v1.1.2-latex STIX extentions LS2 font definitions
 )
-LaTeX Font Info:    Trying to load font information for U+msa on input line 129.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 124.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 129.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 124.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for LS1+stixfrak on input line 129.
+LaTeX Font Info:    Trying to load font information for LS1+stixfrak on input line 124.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/stix/ls1stixfrak.fd
 File: ls1stixfrak.fd 2015/04/17 v1.1.2-latex STIX fraktur LS1 font definitions
 )
-LaTeX Font Info:    Trying to load font information for LS1+stixbb on input line 129.
+LaTeX Font Info:    Trying to load font information for LS1+stixbb on input line 124.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/stix/ls1stixbb.fd
 File: ls1stixbb.fd 2015/04/17 v1.1.2-latex STIX blackboard LS1 font definitions
 )
-LaTeX Font Info:    Trying to load font information for LS2+stixcal on input line 129.
+LaTeX Font Info:    Trying to load font information for LS2+stixcal on input line 124.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/stix/ls2stixcal.fd
 File: ls2stixcal.fd 2015/04/17 v1.1.2-latex STIX calligraphic LS2 font definitions
 )
-LaTeX Font Info:    Trying to load font information for LS1+stixsf on input line 129.
+LaTeX Font Info:    Trying to load font information for LS1+stixsf on input line 124.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/stix/ls1stixsf.fd
 File: ls1stixsf.fd 2015/04/17 v1.1.2-latex STIX sans-serif LS1 font definitions
 )
-LaTeX Font Info:    Trying to load font information for LS2+stixtt on input line 129.
+LaTeX Font Info:    Trying to load font information for LS2+stixtt on input line 124.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/stix/ls2stixtt.fd
 File: ls2stixtt.fd 2015/04/17 v1.1.2-latex STIX typewriter LS2 font definitions
 )
-Overfull \hbox (123.62721pt too wide) detected at line 129
+Overfull \hbox (123.62721pt too wide) detected at line 124
 []
  []
 
 (./main.abs)
 
-Package hyperref Warning: Ignoring empty anchor on input line 129.
+Package hyperref Warning: Ignoring empty anchor on input line 124.
 
 
-Package hyperref Warning: Ignoring empty anchor on input line 129.
+Package hyperref Warning: Ignoring empty anchor on input line 124.
 
 
-Package hyperref Warning: Ignoring empty anchor on input line 129.
+Package hyperref Warning: Ignoring empty anchor on input line 124.
 
 <thumbnails/cas-email.jpeg, id=7, 225.84375pt x 225.84375pt>
 File: thumbnails/cas-email.jpeg Graphic file (type jpg)
 <use thumbnails/cas-email.jpeg>
-Package pdftex.def Info: thumbnails/cas-email.jpeg  used on input line 129.
+Package pdftex.def Info: thumbnails/cas-email.jpeg  used on input line 124.
 (pdftex.def)             Requested size: 7.99838pt x 8.0pt.
-LaTeX Font Info:    Trying to load font information for T1+zi4 on input line 129.
+LaTeX Font Info:    Trying to load font information for T1+zi4 on input line 124.
 (/usr/local/texlive/2025/texmf-dist/tex/latex/inconsolata/t1zi4.fd
 File: t1zi4.fd 2018/01/14 T1/zi4 (Inconsolata)
 )
 LaTeX Font Info:    Font shape `T1/zi4/m/n' will be
-(Font)              scaled to size 6.80005pt on input line 129.
+(Font)              scaled to size 6.80005pt on input line 124.
 
 
-Package hyperref Warning: Ignoring empty anchor on input line 129.
-
-
-Package natbib Warning: Citation `Kuhnen2005' on page 1 undefined on input line 135.
-
-
-Package natbib Warning: Citation `Hsu2005' on page 1 undefined on input line 135.
-
-
-Package natbib Warning: Citation `Mohr2010' on page 1 undefined on input line 135.
-
-
-Package natbib Warning: Citation `Kuhnen2005' on page 1 undefined on input line 135.
-
-
-Package natbib Warning: Citation `Bartra2013' on page 1 undefined on input line 135.
-
-
-Package natbib Warning: Citation `Bach2012' on page 1 undefined on input line 135.
-
-
-Package natbib Warning: Citation `Forstmann2017' on page 1 undefined on input line 139.
-
-
-Package natbib Warning: Citation `CITE_HOLLANDER_2017' on page 1 undefined on input line 139.
-
-
-Package natbib Warning: Citation `CITE_GROOT_2023' on page 1 undefined on input line 139.
-
-
-Package natbib Warning: Citation `CITE_GROOT_2024' on page 1 undefined on input line 139.
-
-
-Package natbib Warning: Citation `CITE_ISHERWOOD_2023' on page 1 undefined on input line 139.
-
-
-Package natbib Warning: Citation `CITE_LLOYD_2024' on page 1 undefined on input line 139.
-
-
-Package natbib Warning: Citation `CITE_MILETIC_BAZIN_2020' on page 1 undefined on input line 139.
-
-
-Package natbib Warning: Citation `CITE_MILETIC_KEUKEN_2022' on page 1 undefined on input line 139.
-
-
-Package natbib Warning: Citation `CITE_TRUTTI_2024' on page 1 undefined on input line 139.
-
-
-Package natbib Warning: Citation `CITE_BAZIN_2020' on page 1 undefined on input line 139.
+Package hyperref Warning: Ignoring empty anchor on input line 124.
 
 
 
 
-Package natbib Warning: Citation `Gelman2006' on page 1 undefined on input line 169.
-
-
-Package natbib Warning: Citation `Turner2019a' on page 1 undefined on input line 169.
-
-
-Overfull \hbox (4.08708pt too wide) in paragraph at lines 169--170
-[]\T1/stix/m/n/10 A sec-ond ob-sta-cle is sta-tis-ti-cal: stan-dard two-stage model-
+Underfull \hbox (badness 1629) in paragraph at lines 132--133
+[]\T1/stix/m/n/10 Sophisticated mod-els of decision-making have been
  []
 
 
-Underfull \hbox (badness 1062) in paragraph at lines 169--170
-\T1/stix/m/n/10 tify whether in-di-vid-u-als with larger nov-elty bonuses or
+Overfull \hbox (9.39632pt too wide) in paragraph at lines 132--133
+\T1/stix/m/n/10 How-ever, these mod-els com-monly ig-nore the non-stationarities
  []
 
 
@@ -1082,119 +1028,159 @@ Underfull \hbox (badness 1062) in paragraph at lines 169--170
 
 
 {/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/inconsolata/i4-t1-0.enc}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc} <./thumbnails/cas-email.jpeg>]
-Overfull \hbox (0.36629pt too wide) in paragraph at lines 171--172
-\T1/stix/m/n/10 for nov-elty, in-sula^^Uamygdala for risk^^Vor con-verge on shared
- []
 
-
-Overfull \hbox (3.09554pt too wide) in paragraph at lines 171--172
-\T1/stix/m/n/10 con-nec-tiv-ity) mod-u-lates ex-plo-ration and gam-bling be-haviour.
- []
-
-LaTeX Font Info:    Trying to load font information for TS1+stix on input line 183.
+LaTeX Font Info:    Trying to load font information for TS1+stix on input line 157.
 (/usr/local/texlive/2025/texmf-dist/tex/latex/stix/ts1stix.fd
 File: ts1stix.fd 2015/04/17 v1.1.2-latex STIX TS1 font definitions
 )
-
-LaTeX Warning: Reference `fig:stim_colors' on page 2 undefined on input line 185.
-
-
-
-<figs/symbols_design.pdf, id=78, 650.43pt x 216.81pt>
+<figs/symbols_design.pdf, id=196, 650.43pt x 216.81pt>
 File: figs/symbols_design.pdf Graphic file (type pdf)
 <use figs/symbols_design.pdf>
-Package pdftex.def Info: figs/symbols_design.pdf  used on input line 193.
+Package pdftex.def Info: figs/symbols_design.pdf  used on input line 167.
 (pdftex.def)             Requested size: 247.25444pt x 70.97139pt.
-<figs/grids_design.pdf, id=80, 650.43pt x 216.81pt>
+<figs/grids_design.pdf, id=198, 650.43pt x 216.81pt>
 File: figs/grids_design.pdf Graphic file (type pdf)
 <use figs/grids_design.pdf>
-Package pdftex.def Info: figs/grids_design.pdf  used on input line 197.
+Package pdftex.def Info: figs/grids_design.pdf  used on input line 171.
 (pdftex.def)             Requested size: 247.25444pt x 51.893pt.
 
-Overfull \hbox (9.0pt too wide) in paragraph at lines 191--199
+Overfull \hbox (9.0pt too wide) in paragraph at lines 165--173
  [][] 
  []
 
 
-Overfull \hbox (9.0pt too wide) in paragraph at lines 191--199
+Overfull \hbox (9.0pt too wide) in paragraph at lines 165--173
  [] 
  []
 
 
-Underfull \hbox (badness 1540) in paragraph at lines 203--204
-[]\T1/stix/m/n/10 Each trial took 8.28s. Event tim-ing was jit-tered to
+
+[2{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/stix/stix-ts1.enc}]
+
+
+
+[3 <./figs/symbols_design.pdf> <./figs/grids_design.pdf>]
+<figs/post_predict_rt.pdf, id=288, 821.0675pt x 454.69875pt>
+File: figs/post_predict_rt.pdf Graphic file (type pdf)
+<use figs/post_predict_rt.pdf>
+Package pdftex.def Info: figs/post_predict_rt.pdf  used on input line 248.
+(pdftex.def)             Requested size: 247.25444pt x 136.92409pt.
+
+Overfull \hbox (9.0pt too wide) in paragraph at lines 246--250
+ [][] 
+ []
+
+<figs/post_predict_choice.pdf, id=289, 821.0675pt x 454.69875pt>
+File: figs/post_predict_choice.pdf Graphic file (type pdf)
+<use figs/post_predict_choice.pdf>
+Package pdftex.def Info: figs/post_predict_choice.pdf  used on input line 253.
+(pdftex.def)             Requested size: 247.25444pt x 119.78806pt.
+
+Overfull \hbox (9.0pt too wide) in paragraph at lines 251--255
+ [][] 
+ []
+
+<figs/neural_main_effects.pdf, id=291, 289.08pt x 722.7pt>
+File: figs/neural_main_effects.pdf Graphic file (type pdf)
+<use figs/neural_main_effects.pdf>
+Package pdftex.def Info: figs/neural_main_effects.pdf  used on input line 265.
+(pdftex.def)             Requested size: 247.25444pt x 618.13547pt.
+
+Overfull \hbox (9.0pt too wide) in paragraph at lines 265--266
+ [][] 
  []
 
 
 
-[2{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/stix/stix-ts1.enc} <./figs/symbols_design.pdf> <./figs/grids_design.pdf>]
 
 
-Package caption Warning: \label without proper reference on input line 273.
+[4 <./figs/post_predict_rt.pdf> <./figs/neural_main_effects.pdf> <./figs/post_predict_choice.pdf>]
+
+Package caption Warning: \label without proper reference on input line 294.
 See the caption package documentation for explanation.
 
 
-LaTeX Warning: Reference `fig:behavioral_model_fit' on page 3 undefined on input line 266.
+LaTeX Warning: Reference `fig:Q0_correlations' on page 5 undefined on input line 272.
 
-<figs/post_predict_rt.pdf, id=119, 821.0675pt x 454.69875pt>
-File: figs/post_predict_rt.pdf Graphic file (type pdf)
-<use figs/post_predict_rt.pdf>
-Package pdftex.def Info: figs/post_predict_rt.pdf  used on input line 272.
-(pdftex.def)             Requested size: 494.50888pt x 273.84819pt.
-<figs/post_predict_choice.pdf, id=120, 821.0675pt x 454.69875pt>
-File: figs/post_predict_choice.pdf Graphic file (type pdf)
-<use figs/post_predict_choice.pdf>
-Package pdftex.def Info: figs/post_predict_choice.pdf  used on input line 278.
-(pdftex.def)             Requested size: 494.50888pt x 239.57611pt.
-(./main.bbl
 
-[3]
-Underfull \hbox (badness 1173) in paragraph at lines 34--39
+Package caption Warning: \label without proper reference on input line 278.
+See the caption package documentation for explanation.
+
+
+LaTeX Warning: Reference `fig:BM_correlations' on page 5 undefined on input line 272.
+
+<figs/beh|Bm.pdf, id=328, 849.1725pt x 813.0375pt>
+File: figs/beh|Bm.pdf Graphic file (type pdf)
+<use figs/beh|Bm.pdf>
+Package pdftex.def Info: figs/beh|Bm.pdf  used on input line 277.
+(pdftex.def)             Requested size: 494.50888pt x 473.4726pt.
+
+
+<figs/beh|Q0.pdf, id=329, 415.5525pt x 379.4175pt>
+File: figs/beh|Q0.pdf Graphic file (type pdf)
+<use figs/beh|Q0.pdf>
+Package pdftex.def Info: figs/beh|Q0.pdf  used on input line 293.
+(pdftex.def)             Requested size: 247.25444pt x 225.75331pt.
+
+Overfull \hbox (9.0pt too wide) in paragraph at lines 293--295
+ [][] 
+ []
+
+
+
+[5 <./figs/beh|Bm.pdf>] (./main.bbl
+
+
+Underfull \hbox (badness 1173) in paragraph at lines 99--104
 []\T1/stix/m/n/8 Fontanesi, L., Gluth, S., Spek-tor, M.S., Rieskamp, J., 2019.  A re-
  []
 
 
+Underfull \hbox (badness 3954) in paragraph at lines 165--170
+\T1/stix/m/n/8 Tse, D.H.Y., Heath-cote, A., Matzke, D., Innes, R.J., Habli, S.,
+ []
 
 
 
-[4 <./figs/post_predict_rt.pdf> <./figs/post_predict_choice.pdf>]
-Underfull \hbox (badness 1668) in paragraph at lines 118--122
+[6 <./figs/beh|Q0.pdf>]
+
+
+Underfull \hbox (badness 1668) in paragraph at lines 336--340
 []\T1/stix/m/n/8 Stevenson, N., Innes, R.J., Gronau, Q.F., Mileti¢, S., Heath-cote, A.,
  []
 
 
-Underfull \hbox (badness 1348) in paragraph at lines 123--128
+Underfull \hbox (badness 1348) in paragraph at lines 358--363
 []\T1/stix/m/n/8 Tuerlinckx, F., Boeck, P.D., 2005.  Two In-ter-pre-ta-tions of the Dis-
  []
 
 
-Underfull \hbox (badness 1173) in paragraph at lines 129--134
+Underfull \hbox (badness 1173) in paragraph at lines 364--369
 []\T1/stix/m/n/8 Turner, B.M., 2019.  To-ward a com-mon rep-re-sen-ta-tional frame-work
  []
 
-
-
 )
-Overfull \hbox (0.65549pt too wide) in paragraph at lines 333--334
+
+[7]
+Overfull \hbox (0.65549pt too wide) in paragraph at lines 316--317
 \T1/stix/m/n/10 ture weights given by an inverse-Gamma dis-tri-bu-tion ([][]Huang
  []
 
 
-Overfull \hbox (4.32114pt too wide) detected at line 339
+Overfull \hbox (4.32114pt too wide) detected at line 322
  $[][]$  
  []
 
 
-Underfull \hbox (badness 1389) in paragraph at lines 348--349
+
+
+Underfull \hbox (badness 1389) in paragraph at lines 338--339
 \T1/stix/b/n/10 Tad-deini: \T1/stix/m/n/10 Filler. \T1/stix/b/n/10 Max Keuken: \T1/stix/m/n/10 Filler. \T1/stix/b/n/10 Steven Miletic:
  []
 
 
-Package natbib Warning: There were undefined citations.
 
-
-
-[5] (./main.aux)
+[8] (./main.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -1207,18 +1193,18 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 31111 strings out of 473190
- 580054 string characters out of 5715801
- 980058 words of memory out of 5000000
- 53738 multiletter control sequences out of 15000+600000
+ 31310 strings out of 473190
+ 586554 string characters out of 5715801
+ 995433 words of memory out of 5000000
+ 53886 multiletter control sequences out of 15000+600000
  664368 words of font info for 173 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 90i,13n,131p,1314b,653s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 90i,13n,131p,1492b,651s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/inconsolata/Inconsolata-zi4r.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/stix/STIXGeneral-Bold.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/stix/STIXGeneral-BoldItalic.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/stix/STIXGeneral-Italic.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/stix/STIXGeneral-Regular.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfss0900.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsx0900.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/stix/stix-mathcal.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/stix/stix-mathex.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/stix/stix-mathit-bold.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/stix/stix-mathit.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/stix/stix-mathrm-bold.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/stix/stix-mathrm.pfb>
-Output written on main.pdf (5 pages, 444027 bytes).
+Output written on main.pdf (8 pages, 501707 bytes).
 PDF statistics:
- 299 PDF objects out of 1000 (max. 8388607)
- 250 compressed objects within 3 object streams
- 59 named destinations out of 1000 (max. 500000)
- 56 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 564 PDF objects out of 1000 (max. 8388607)
+ 503 compressed objects within 6 object streams
+ 110 named destinations out of 1000 (max. 500000)
+ 71 words of extra memory for PDF output out of 10000 (max. 10000000)
 

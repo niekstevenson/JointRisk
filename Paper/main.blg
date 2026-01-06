@@ -3,63 +3,47 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: main.aux
 The style file: cas-model2-names.bst
 Database file #1: cas-refs.bib
-Warning--I didn't find a database entry for "Kuhnen2005"
-Warning--I didn't find a database entry for "Hsu2005"
-Warning--I didn't find a database entry for "Mohr2010"
-Warning--I didn't find a database entry for "Bartra2013"
-Warning--I didn't find a database entry for "Bach2012"
-Warning--I didn't find a database entry for "Forstmann2017"
-Warning--I didn't find a database entry for "CITE_HOLLANDER_2017"
-Warning--I didn't find a database entry for "CITE_GROOT_2023"
-Warning--I didn't find a database entry for "CITE_GROOT_2024"
-Warning--I didn't find a database entry for "CITE_ISHERWOOD_2023"
-Warning--I didn't find a database entry for "CITE_LLOYD_2024"
-Warning--I didn't find a database entry for "CITE_MILETIC_BAZIN_2020"
-Warning--I didn't find a database entry for "CITE_MILETIC_KEUKEN_2022"
-Warning--I didn't find a database entry for "CITE_TRUTTI_2024"
-Warning--I didn't find a database entry for "CITE_BAZIN_2020"
-Warning--I didn't find a database entry for "Gelman2006"
-Warning--I didn't find a database entry for "Turner2019a"
 Reallocated singl_function (elt_size=4) to 100 items from 50.
-You've used 25 entries,
+Warning--empty pages in prashanthCumulativeProspect2015
+You've used 68 entries,
             2990 wiz_defined-function locations,
-            979 strings with 13518 characters,
-and the built_in function-call counts, 18491 in all, are:
-= -- 1413
-> -- 810
-< -- 8
-+ -- 322
-- -- 285
-* -- 2150
-:= -- 2689
-add.period$ -- 99
-call.type$ -- 25
-change.case$ -- 220
-chr.to.int$ -- 25
-cite$ -- 25
-duplicate$ -- 1301
-empty$ -- 1273
-format.name$ -- 364
-if$ -- 3375
-int.to.chr$ -- 1
+            1267 strings with 25352 characters,
+and the built_in function-call counts, 51381 in all, are:
+= -- 3856
+> -- 2400
+< -- 24
++ -- 947
+- -- 849
+* -- 6055
+:= -- 7479
+add.period$ -- 266
+call.type$ -- 68
+change.case$ -- 621
+chr.to.int$ -- 66
+cite$ -- 69
+duplicate$ -- 3585
+empty$ -- 3476
+format.name$ -- 1075
+if$ -- 9375
+int.to.chr$ -- 3
 int.to.str$ -- 1
-missing$ -- 267
-newline$ -- 164
-num.names$ -- 100
-pop$ -- 418
+missing$ -- 747
+newline$ -- 417
+num.names$ -- 272
+pop$ -- 1190
 preamble$ -- 1
-purify$ -- 195
+purify$ -- 555
 quote$ -- 0
-skip$ -- 355
+skip$ -- 967
 stack$ -- 0
-substring$ -- 836
-swap$ -- 1016
-text.length$ -- 0
+substring$ -- 2174
+swap$ -- 2840
+text.length$ -- 1
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 225
-warning$ -- 0
-while$ -- 116
+type$ -- 606
+warning$ -- 1
+while$ -- 305
 width$ -- 0
-write$ -- 412
-(There were 17 warnings)
+write$ -- 1090
+(There was 1 warning)
